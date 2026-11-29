@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T04:35:19.233199Z",
+  "generated_utc": "2026-11-29T16:35:15.261925Z",
   "note": "REAL numbers pulled by the desktop for the blind cloud loop. See docs/OS/ledger/KPIS.md for interpretation.",
   "gsc": {
     "generated": "2026-11-29",
@@ -72,36 +72,36 @@
     "citation_floor_alerts": []
   },
   "supabase": {
-    "leads_total": 1821,
+    "leads_total": 1949,
     "leads_by_context": {
-      "unsub": 41,
-      "drip:3": 223,
-      "drip:1": 268,
-      "sys:lastrun": 8,
-      "sponsor-offer": 243,
-      "drip:2": 214,
+      "unsub": 38,
+      "drip:3": 265,
+      "drip:2": 242,
+      "drip:1": 221,
+      "sys:lastrun": 7,
+      "sponsor-offer": 225,
       "sponsor-skip": 1,
-      "quotes": 2
+      "quotes": 1
     },
-    "real_human_leads": 246,
+    "real_human_leads": 227,
     "api_keys": 0,
-    "real_human_leads_strict": 246,
+    "real_human_leads_strict": 227,
     "bot_lead_share": 0.0,
     "bot_leads": 0,
     "last_strict_human_lead_utc": "2026-11-27T14:11:31",
     "real_human_leads_strict_7d": 227,
-    "real_human_leads_strict_28d": 246,
+    "real_human_leads_strict_28d": 227,
     "bot_lead_fleets": [],
-    "real_human_leads_note": "real_human_leads (246) is the ORIGINAL field and still counts every lead-context row regardless of who sent it. real_human_leads_strict (246) additionally drops every row whose user_agent is shared across >=5 distinct ip_hash values, i.e. a bot fleet. 0.0% of the headline was that fleet. Quote the strict number as the conversion KPI; the gross number is kept only so the two can be compared over time.",
+    "real_human_leads_note": "real_human_leads (227) is the ORIGINAL field and still counts every lead-context row regardless of who sent it. real_human_leads_strict (227) additionally drops every row whose user_agent is shared across >=5 distinct ip_hash values, i.e. a bot fleet. 0.0% of the headline was that fleet. Quote the strict number as the conversion KPI; the gross number is kept only so the two can be compared over time.",
     "build_intent_count": 0,
     "drip_stages": {
-      "drip:1": 268,
-      "drip:2": 214,
-      "drip:3": 223
+      "drip:1": 221,
+      "drip:2": 242,
+      "drip:3": 265
     },
     "affiliate_clicks": {
       "total": 384,
-      "last7d": 21,
+      "last7d": 19,
       "by_slug": {
         "fiverr": 207,
         "shopify": 115,
