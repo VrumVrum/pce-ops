@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-30T04:35:16.491203Z",
+  "generated_utc": "2026-11-30T16:35:15.121156Z",
   "note": "REAL numbers pulled by the desktop for the blind cloud loop. See docs/OS/ledger/KPIS.md for interpretation.",
   "gsc": {
     "generated": "2026-11-30",
@@ -72,55 +72,54 @@
     "citation_floor_alerts": []
   },
   "supabase": {
-    "leads_total": 1949,
+    "leads_total": 2126,
     "leads_by_context": {
-      "unsub": 38,
-      "drip:3": 265,
-      "drip:2": 242,
-      "drip:1": 221,
+      "unsub": 42,
+      "sponsor-offer": 270,
+      "drip:3": 250,
+      "drip:2": 210,
+      "drip:1": 220,
       "sys:lastrun": 7,
-      "sponsor-offer": 225,
-      "sponsor-skip": 1,
-      "quotes": 1
+      "sponsor-skip": 1
     },
-    "real_human_leads": 227,
+    "real_human_leads": 271,
     "api_keys": 0,
-    "real_human_leads_strict": 227,
+    "real_human_leads_strict": 271,
     "bot_lead_share": 0.0,
     "bot_leads": 0,
-    "last_strict_human_lead_utc": "2026-11-27T14:11:31",
+    "last_strict_human_lead_utc": "2026-11-30T14:11:30",
     "real_human_leads_strict_7d": 226,
-    "real_human_leads_strict_28d": 227,
+    "real_human_leads_strict_28d": 271,
     "bot_lead_fleets": [],
-    "real_human_leads_note": "real_human_leads (227) is the ORIGINAL field and still counts every lead-context row regardless of who sent it. real_human_leads_strict (227) additionally drops every row whose user_agent is shared across >=5 distinct ip_hash values, i.e. a bot fleet. 0.0% of the headline was that fleet. Quote the strict number as the conversion KPI; the gross number is kept only so the two can be compared over time.",
+    "real_human_leads_note": "real_human_leads (271) is the ORIGINAL field and still counts every lead-context row regardless of who sent it. real_human_leads_strict (271) additionally drops every row whose user_agent is shared across >=5 distinct ip_hash values, i.e. a bot fleet. 0.0% of the headline was that fleet. Quote the strict number as the conversion KPI; the gross number is kept only so the two can be compared over time.",
     "build_intent_count": 0,
     "drip_stages": {
-      "drip:1": 221,
-      "drip:2": 242,
-      "drip:3": 265
+      "drip:1": 220,
+      "drip:2": 210,
+      "drip:3": 250
     },
     "affiliate_clicks": {
-      "total": 385,
-      "last7d": 20,
+      "total": 387,
+      "last7d": 18,
       "by_slug": {
-        "fiverr": 207,
+        "fiverr": 209,
         "shopify": 116,
         "wix": 56,
         "hostinger": 6
       },
-      "rows_before_bot_filter": 464,
+      "rows_before_bot_filter": 466,
       "excluded_by_is_bot_flag": 79,
       "residual_bot_ua_after_filter": 0,
-      "distinct_ip_hashes": 335,
-      "ip_hash_coverage_pct": 86.6,
-      "note": "user_ip_hash is NULL on 62 of 464 rows (87% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 79 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
+      "distinct_ip_hashes": 337,
+      "ip_hash_coverage_pct": 86.7,
+      "note": "user_ip_hash is NULL on 62 of 466 rows (87% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 79 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
     },
     "scopebit_clicks": {
-      "total": 6,
+      "total": 7,
       "last7d": 1,
-      "last28d": 6,
+      "last28d": 7,
       "by_placement": {
-        "footer": 6
+        "footer": 7
       },
       "excluded_by_is_bot_flag": 1
     },
