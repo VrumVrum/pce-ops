@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T14:32:10.514620Z",
+  "generated_utc": "2026-12-01T16:35:15.572069Z",
   "note": "REAL numbers pulled by the desktop for the blind cloud loop. See docs/OS/ledger/KPIS.md for interpretation.",
   "gsc": {
     "generated": "2026-12-01",
@@ -72,11 +72,11 @@
     "citation_floor_alerts": []
   },
   "supabase": {
-    "leads_total": 2219,
+    "leads_total": 2220,
     "leads_by_context": {
+      "unsub": 42,
       "sponsor-offer": 270,
-      "unsub": 41,
-      "drip:2": 251,
+      "drip:2": 250,
       "sys:lastrun": 7,
       "drip:3": 210,
       "drip:1": 220,
@@ -95,12 +95,12 @@
     "build_intent_count": 0,
     "drip_stages": {
       "drip:1": 220,
-      "drip:2": 251,
+      "drip:2": 250,
       "drip:3": 210
     },
     "affiliate_clicks": {
       "total": 392,
-      "last7d": 19,
+      "last7d": 18,
       "by_slug": {
         "fiverr": 212,
         "shopify": 118,
