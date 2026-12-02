@@ -19,7 +19,10 @@ OUT = os.environ.get('METRICS_OUT', os.path.join(ROOT, 'docs', 'OS', 'ledger', '
 
 # system-bookkeeping contexts that are NOT real human leads
 NON_LEAD = {'sys:lastrun', 'unsub'}
-DRIP = re.compile(r'^drip:')
+# Rows the site writes for itself, by prefix: drip stages, any `sys:` state row (the provider link map
+# is `sys:provlinks`), and the sponsor lane's own ledger (`sponsor-offer`, `sponsor-skip`). The sponsor
+# rows were being counted as people: on 2026-12-02 "real_human_leads" was 288, of which 286 were these.
+DRIP = re.compile(r'^(drip:|sys:|sponsor-)')
 
 # Owner/agent test rows never count as leads (F18 — 14 test rows polluted the
 # human-lead count until the 2026-08-08 purge).
