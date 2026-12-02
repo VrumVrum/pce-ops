@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T04:36:25.342Z",
+  "generated_utc": "2026-12-02T16:36:24.453Z",
   "status": "red",
   "threshold_pct": 5,
   "viewport": "1280x800",
@@ -8,7 +8,7 @@
     {
       "page": "/website-cost",
       "diff_pct": 8.06,
-      "ts": "2026-12-02T04:36:25.342Z"
+      "ts": "2026-12-02T16:36:24.453Z"
     }
   ],
   "pages": [
@@ -16,13 +16,13 @@
       "page": "/",
       "name": "home",
       "seeded": false,
-      "diff_pct": 0
+      "diff_pct": 0.72
     },
     {
       "page": "/calculator",
       "name": "calculator",
       "seeded": false,
-      "diff_pct": 0
+      "diff_pct": 0.7
     },
     {
       "page": "/website-cost",
