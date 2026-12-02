@@ -1,41 +1,34 @@
 {
   "property": "532181981",
-  "generated_utc": "2026-12-01T18:21:03Z",
+  "generated_utc": "2026-12-02T04:35:31Z",
   "channels_7d": [
     {
       "channel": "Direct",
       "sessions": "374",
       "users": "346",
-      "engagementRate": "0.3502673796791444",
-      "avgDuration": "78.2478106737968"
+      "engagementRate": "0.35294117647058826",
+      "avgDuration": "82.978334951871659"
     },
     {
       "channel": "Organic Search",
       "sessions": "94",
       "users": "81",
-      "engagementRate": "0.52127659574468088",
-      "avgDuration": "85.895449276595741"
+      "engagementRate": "0.53191489361702127",
+      "avgDuration": "90.295227468085116"
     },
     {
       "channel": "Email",
       "sessions": "55",
       "users": "55",
       "engagementRate": "0.29090909090909089",
-      "avgDuration": "4.6275350727272722"
+      "avgDuration": "4.627535072727273"
     },
     {
       "channel": "AI Assistant",
       "sessions": "7",
       "users": "6",
       "engagementRate": "0.7142857142857143",
-      "avgDuration": "188.45997271428573"
-    },
-    {
-      "channel": "Unassigned",
-      "sessions": "5",
-      "users": "5",
-      "engagementRate": "0.2",
-      "avgDuration": "360.86737580000005"
+      "avgDuration": "188.4599727142857"
     },
     {
       "channel": "Referral",
@@ -43,6 +36,13 @@
       "users": "2",
       "engagementRate": "0.33333333333333331",
       "avgDuration": "7.3373863333333338"
+    },
+    {
+      "channel": "Unassigned",
+      "sessions": "3",
+      "users": "3",
+      "engagementRate": "0.33333333333333331",
+      "avgDuration": "486.60881700000004"
     },
     {
       "channel": "Organic Social",
@@ -55,17 +55,17 @@
   "channels_28d": [
     {
       "channel": "Direct",
-      "sessions": "2190",
+      "sessions": "2191",
       "users": "2011",
-      "engagementRate": "0.27123287671232876",
-      "avgDuration": "46.946102618264838"
+      "engagementRate": "0.27202190780465541",
+      "avgDuration": "47.732168331355545"
     },
     {
       "channel": "Organic Search",
       "sessions": "324",
       "users": "261",
-      "engagementRate": "0.49382716049382713",
-      "avgDuration": "111.67671658950619"
+      "engagementRate": "0.49691358024691357",
+      "avgDuration": "112.95319544753086"
     },
     {
       "channel": "Email",
@@ -90,10 +90,10 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": "15",
-      "users": "15",
-      "engagementRate": "0.26666666666666666",
-      "avgDuration": "317.50591433333341"
+      "sessions": "13",
+      "users": "13",
+      "engagementRate": "0.30769230769230771",
+      "avgDuration": "339.85217592307697"
     },
     {
       "channel": "Organic Social",
@@ -129,8 +129,8 @@
   "top_sources_28d": [
     {
       "source": "(direct)",
-      "sessions": "2190",
-      "engagementRate": "0.27123287671232876"
+      "sessions": "2191",
+      "engagementRate": "0.27202190780465541"
     },
     {
       "source": "google",
@@ -145,7 +145,7 @@
     {
       "source": "bing",
       "sessions": "66",
-      "engagementRate": "0.33333333333333331"
+      "engagementRate": "0.34848484848484851"
     },
     {
       "source": "chatgpt.com",
@@ -163,14 +163,14 @@
       "engagementRate": "0.58333333333333337"
     },
     {
-      "source": "(not set)",
-      "sessions": "6",
-      "engagementRate": "0"
-    },
-    {
       "source": "ecosia.org",
       "sessions": "6",
       "engagementRate": "0.5"
+    },
+    {
+      "source": "(not set)",
+      "sessions": "4",
+      "engagementRate": "0"
     },
     {
       "source": "perplexity",
@@ -206,6 +206,11 @@
     },
     {
       "source": "chatgpt.com",
+      "landing": "(not set)",
+      "sessions": "2"
+    },
+    {
+      "source": "chatgpt.com",
       "landing": "/calculator",
       "sessions": "2"
     },
@@ -223,16 +228,6 @@
       "source": "claude.ai",
       "landing": "/blog/ghost-cms-cost-2026",
       "sessions": "2"
-    },
-    {
-      "source": "chatgpt.com",
-      "landing": "",
-      "sessions": "1"
-    },
-    {
-      "source": "chatgpt.com",
-      "landing": "(not set)",
-      "sessions": "1"
     },
     {
       "source": "chatgpt.com",
@@ -308,8 +303,8 @@
     },
     {
       "landing": "(not set)",
-      "sessions": "98",
-      "engagementRate": "0.030612244897959183"
+      "sessions": "101",
+      "engagementRate": "0.0297029702970297"
     },
     {
       "landing": "/?subject=hafhcfdevcf",
@@ -324,7 +319,7 @@
     {
       "landing": "/freelance-website-cost",
       "sessions": "62",
-      "engagementRate": "0.29032258064516131"
+      "engagementRate": "0.30645161290322581"
     },
     {
       "landing": "/blog/wp-engine-cost-2026",
@@ -354,7 +349,7 @@
     {
       "landing": "/rate-database",
       "sessions": "28",
-      "engagementRate": "0.25"
+      "engagementRate": "0.2857142857142857"
     },
     {
       "landing": "/web-app-development-cost",
