@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Invoice {{NUMBER}}</title>
+<style>
+/* US Letter 215.9 x 279.4 mm, no bleed (sent as a PDF, printed in an office at most).
+   Margins 18 mm sides, 17 mm top, 15 mm bottom. Type: Instrument Sans 9.5 pt body, 8 pt labels, 30 pt title.
+   Ink #1b1f2a, grey #6b7280, rule #e3e6ee, panel #f4f5f9, header bar #1b1f2a, brand #7C3AED -> #3B82F6.
+   Filled by scripts/sponsor_invoice.py; the layout follows the owner's own invoices (Downloads\PDFs\Invoice NNN.pdf). */
+@font-face { font-family: 'Instrument Sans'; font-weight: 400; src: url('file:///C:/Users/Flo/.claude/skills/canvas-design/canvas-fonts/InstrumentSans-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'Instrument Sans'; font-weight: 700; src: url('file:///C:/Users/Flo/.claude/skills/canvas-design/canvas-fonts/InstrumentSans-Bold.ttf') format('truetype'); }
+@page { size: 215.9mm 279.4mm; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: 'Instrument Sans', 'Segoe UI', sans-serif; font-size: 9.5pt; line-height: 1.5; color: #1b1f2a; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-variant-numeric: tabular-nums; }
+.page { width: 215.9mm; height: 279.4mm; padding: 17mm 18mm 15mm; position: relative; overflow: hidden; background: #fff; }
+.top { display: flex; justify-content: space-between; align-items: flex-start; }
+.brand { display: flex; align-items: center; gap: 3.5mm; }
+.mark { width: 13mm; height: 13mm; border-radius: 3mm; background: linear-gradient(135deg, #7C3AED, #3B82F6); color: #fff; font-weight: 700; font-size: 11pt; letter-spacing: -0.02em; display: flex; align-items: center; justify-content: center; }
+.brand b { font-size: 13pt; letter-spacing: -0.01em; }
+.title { text-align: right; }
+.title h1 { margin: 0; font-size: 30pt; font-weight: 400; letter-spacing: 0.04em; line-height: 1; }
+.title .no { margin-top: 2.5mm; color: #6b7280; font-size: 10.5pt; }
+.meta { display: flex; justify-content: space-between; align-items: flex-start; margin-top: 13mm; }
+.who b { font-size: 10.5pt; }
+.label { color: #6b7280; font-size: 8pt; text-transform: uppercase; letter-spacing: 0.09em; margin-bottom: 1.5mm; }
+.facts { width: 78mm; }
+.facts .row { display: flex; justify-content: space-between; padding: 1.6mm 4mm; }
+.facts .row span:first-child { color: #6b7280; }
+.facts .due { background: #f4f5f9; border-radius: 1.5mm; font-weight: 700; font-size: 11.5pt; padding: 2.6mm 4mm; margin-top: 1mm; }
+.facts .due span:first-child { color: #1b1f2a; }
+.bill { margin-top: 10mm; }
+table { width: 100%; border-collapse: separate; border-spacing: 0; margin-top: 12mm; }
+thead tr { background: #1b1f2a; }
+thead th { background: #1b1f2a; color: #fff; font-weight: 400; font-size: 9pt; text-align: right; padding: 2.6mm 4mm; }
+thead th:first-child { text-align: left; border-radius: 1.5mm 0 0 1.5mm; }
+thead th:last-child { border-radius: 0 1.5mm 1.5mm 0; }
+tbody td { padding: 4mm; text-align: right; vertical-align: top; border-bottom: 0.3mm solid #e3e6ee; white-space: nowrap; }
+tbody td:first-child { text-align: left; white-space: normal; }
+tbody td b { display: block; font-size: 10.5pt; }
+tbody td small { display: block; color: #6b7280; font-size: 8.8pt; margin-top: 0.8mm; }
+.sums { width: 78mm; margin: 6mm 0 0 auto; }
+.sums .row { display: flex; justify-content: space-between; padding: 1.5mm 4mm; }
+.sums .row span:first-child { color: #6b7280; }
+.sums .total { border-top: 0.3mm solid #1b1f2a; margin-top: 1.5mm; padding-top: 2.6mm; font-weight: 700; font-size: 11.5pt; }
+.sums .total span:first-child { color: #1b1f2a; }
+.pay { margin-top: 14mm; border: 0.3mm solid #e3e6ee; border-radius: 2mm; padding: 5mm 6mm; display: flex; justify-content: space-between; align-items: center; gap: 8mm; }
+.pay .how b { display: block; font-size: 12pt; margin-top: 0.5mm; }
+.pay .how p { margin: 1.5mm 0 0; color: #6b7280; font-size: 8.8pt; }
+.pay .amt { text-align: right; white-space: nowrap; }
+.pay .amt b { display: block; font-size: 15pt; }
+.foot { position: absolute; left: 18mm; right: 18mm; bottom: 12mm; border-top: 0.3mm solid #e3e6ee; padding-top: 3mm; color: #6b7280; font-size: 8pt; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<section class="page">
+  <div class="top">
+    <div class="brand"><div class="mark">PCE</div><b>Project Cost Estimator</b></div>
+    <div class="title"><h1>INVOICE</h1><div class="no"># {{NUMBER}}</div></div>
+  </div>
+
+  <div class="meta">
+    <div class="who">
+      <div class="label">From</div>
+      <b>Florin Florea</b><br>
+      Project Cost Estimator<br>
+      Aleea Tudor Neculai 90A<br>
+      Iasi, Romania<br>
+      hello@projectcostestimator.com
+    </div>
+    <div class="facts">
+      <div class="row"><span>Date</span><span>{{DATE}}</span></div>
+      <div class="row"><span>Payment</span><span>Due on receipt</span></div>
+      <div class="row due"><span>Balance due</span><span>{{AMOUNT}}</span></div>
+    </div>
+  </div>
+
+  <div class="bill who">
+    <div class="label">Bill to</div>
+    {{BILL_TO}}
+  </div>
+
+  <table>
+    <thead><tr><th>Item</th><th>Quantity</th><th>Rate</th><th>Amount</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>
+          <b>{{ITEM}}</b>
+          {{ITEM_LINES}}
+        </td>
+        <td>1</td><td>{{AMOUNT}}</td><td>{{AMOUNT}}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="sums">
+    <div class="row"><span>Subtotal</span><span>{{AMOUNT}}</span></div>
+    <div class="row"><span>Tax (0%)</span><span>$0.00</span></div>
+    <div class="row total"><span>Total</span><span>{{AMOUNT}} USD</span></div>
+  </div>
+
+  <div class="pay">
+    <div class="how">
+      <div class="label">How to pay</div>
+      PayPal, to this account:
+      <b>{{PAYPAL}}</b>
+      <p>Please put the invoice number, {{NUMBER}}, in the payment note.</p>
+    </div>
+    <div class="amt"><div class="label">Amount</div><b>{{AMOUNT}} USD</b></div>
+  </div>
+
+  <div class="foot"><span>Project Cost Estimator · projectcostestimator.com</span><span>Invoice {{NUMBER}} · page 1 of 1</span></div>
+</section>
+</body>
+</html>
