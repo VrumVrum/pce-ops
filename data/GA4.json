@@ -1,27 +1,27 @@
 {
   "property": "532181981",
-  "generated_utc": "2026-12-02T16:35:31Z",
+  "generated_utc": "2026-12-03T04:35:36Z",
   "channels_7d": [
     {
       "channel": "Direct",
       "sessions": "377",
       "users": "346",
-      "engagementRate": "0.32360742705570295",
-      "avgDuration": "79.286530758620685"
+      "engagementRate": "0.32625994694960214",
+      "avgDuration": "84.930536472148546"
     },
     {
       "channel": "Organic Search",
       "sessions": "89",
       "users": "75",
       "engagementRate": "0.5056179775280899",
-      "avgDuration": "89.173485539325839"
+      "avgDuration": "89.173485539325853"
     },
     {
       "channel": "Email",
       "sessions": "61",
       "users": "58",
       "engagementRate": "0.31147540983606559",
-      "avgDuration": "6.5360921639344269"
+      "avgDuration": "6.536092163934426"
     },
     {
       "channel": "AI Assistant",
@@ -31,18 +31,18 @@
       "avgDuration": "201.7003445"
     },
     {
-      "channel": "Unassigned",
-      "sessions": "5",
-      "users": "5",
-      "engagementRate": "0.2",
-      "avgDuration": "675.3829594"
-    },
-    {
       "channel": "Referral",
       "sessions": "3",
       "users": "2",
       "engagementRate": "0.33333333333333331",
       "avgDuration": "7.3373863333333338"
+    },
+    {
+      "channel": "Unassigned",
+      "sessions": "3",
+      "users": "3",
+      "engagementRate": "0.33333333333333331",
+      "avgDuration": "486.60881700000004"
     },
     {
       "channel": "Organic Social",
@@ -55,10 +55,10 @@
   "channels_28d": [
     {
       "channel": "Direct",
-      "sessions": "2107",
+      "sessions": "2105",
       "users": "1925",
-      "engagementRate": "0.27906976744186046",
-      "avgDuration": "49.888186075462748"
+      "engagementRate": "0.27980997624703086",
+      "avgDuration": "50.94641245368171"
     },
     {
       "channel": "Organic Search",
@@ -90,10 +90,10 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": "15",
-      "users": "15",
-      "engagementRate": "0.26666666666666666",
-      "avgDuration": "422.34444220000006"
+      "sessions": "13",
+      "users": "13",
+      "engagementRate": "0.30769230769230771",
+      "avgDuration": "339.85217592307697"
     },
     {
       "channel": "Organic Social",
@@ -129,8 +129,8 @@
   "top_sources_28d": [
     {
       "source": "(direct)",
-      "sessions": "2107",
-      "engagementRate": "0.27906976744186046"
+      "sessions": "2105",
+      "engagementRate": "0.27980997624703086"
     },
     {
       "source": "google",
@@ -163,14 +163,14 @@
       "engagementRate": "0.63636363636363635"
     },
     {
-      "source": "(not set)",
-      "sessions": "6",
-      "engagementRate": "0"
-    },
-    {
       "source": "ecosia.org",
       "sessions": "6",
       "engagementRate": "0.5"
+    },
+    {
+      "source": "(not set)",
+      "sessions": "4",
+      "engagementRate": "0"
     },
     {
       "source": "perplexity",
@@ -298,13 +298,13 @@
     },
     {
       "landing": "(not set)",
-      "sessions": "94",
-      "engagementRate": "0.031914893617021274"
+      "sessions": "100",
+      "engagementRate": "0.03"
     },
     {
       "landing": "/calculator",
-      "sessions": "82",
-      "engagementRate": "0.48780487804878048"
+      "sessions": "81",
+      "engagementRate": "0.49382716049382713"
     },
     {
       "landing": "/?subject=hafhcfdevcf",
@@ -329,7 +329,7 @@
     {
       "landing": "/for-agencies",
       "sessions": "37",
-      "engagementRate": "0.56756756756756754"
+      "engagementRate": "0.59459459459459463"
     },
     {
       "landing": "/blog/klaviyo-cost-2026",
