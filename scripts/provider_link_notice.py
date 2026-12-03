@@ -69,9 +69,21 @@ latest = rest('leads', {'select': 'user_agent', 'context': 'eq.sys:provlinks', '
 linking = set(json.loads(latest[0]['user_agent']).keys()) if latest and latest[0].get('user_agent') else set()
 unsub = {(r.get('email') or '').strip().lower() for r in rest('leads', {'select': 'email', 'context': 'eq.unsub', 'limit': '5000'})}
 
-todo = [p for p in providers
-        if p['id'] not in state['sent'] and p['id'] not in linking
-        and (p.get('contact_email') or '').strip().lower() not in unsub and '@' in (p.get('contact_email') or '')]
+
+
+def same_inbox_same_site(p):
+    return ((p.get('contact_email') or '').strip().lower(),
+            re.sub(r'^https?://(www\.)?', '', (p.get('website') or '').split('?')[0]).rstrip('/').lower())
+
+
+# A provider listed twice with the same address and the same site gets the notice once.
+told = {same_inbox_same_site(p) for p in providers if p['id'] in state['sent']}
+todo = []
+for p in providers:
+    if (p['id'] in state['sent'] or p['id'] in linking or '@' not in (p.get('contact_email') or '')
+            or (p.get('contact_email') or '').strip().lower() in unsub or same_inbox_same_site(p) in told):
+        continue
+    told.add(same_inbox_same_site(p)); todo.append(p)
 print(f"listed: {len(providers)} | already told: {len(state['sent'])} | site links to us: {len(linking)} | to tell: {len(todo)} | this run: {min(MAX, len(todo))}")
 
 sent = 0
