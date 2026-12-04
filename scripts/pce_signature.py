@@ -4,37 +4,20 @@
   from pce_signature import with_signature
   text, html = with_signature(body)      # body = the message as written, ending "Florin Florea / founder, Project Cost Estimator"
 
-Owner, 4 Dec 2026: "fa si tu o semnatura profesionista, nu mizeria de acum" (two bare lines of text until then).
-The plain-text part keeps a short text signature; the HTML part carries the designed one: logo, name, role, site
-and address, on a thin rule. Table layout and inline styles only, because that is what mail programs render.
+Owner, 4 Dec 2026: "fa si tu o semnatura profesionista, nu mizeria de acum", then picked the design himself from
+three ("2 · Card cu buton"): a bordered card with the logo, name and role, one line on what the site is, a button
+to the site, the address underneath. The HTML of the card is in pce_signature.html next to this file; the same
+block is in scopebit/src/lib/sponsorSignature.ts for the offers. Keep the two in step.
+Table layout and inline styles only, because that is what mail programs render.
 
   python scripts/pce_signature.py --preview out.html     writes a sample message to look at in a browser
 """
-import html as _html, re, sys
+import html as _html, os, re, sys
 
-SITE = 'https://projectcostestimator.com'
-LOGO = SITE + '/logo-256.png'
-MAIL = 'hello@projectcostestimator.com'
-POSTAL = 'Aleea Tudor Neculai 90A, Iasi, Romania'
 PLAIN_SIG = re.compile(r'\s*Florin Florea\s*\n\s*founder, Project Cost Estimator\s*$', re.I)
 SIG_TEXT = 'Florin Florea\nFounder, Project Cost Estimator\nprojectcostestimator.com'
 FONT = "font-family:Arial,Helvetica,sans-serif"
-
-SIG_HTML = f'''<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:26px;border-top:1px solid #e5e7eb;padding-top:0;">
-  <tr>
-    <td style="padding:16px 14px 0 0;vertical-align:top;">
-      <a href="{SITE}" style="text-decoration:none;"><img src="{LOGO}" width="46" height="46" alt="PCE" style="display:block;border:0;border-radius:11px;width:46px;height:46px;"></a>
-    </td>
-    <td style="padding:15px 0 0 0;vertical-align:top;{FONT};">
-      <div style="font-size:15px;line-height:20px;font-weight:bold;color:#111827;">Florin Florea</div>
-      <div style="font-size:13px;line-height:19px;color:#4b5563;">Founder, Project Cost Estimator</div>
-      <div style="font-size:13px;line-height:20px;padding-top:4px;"><a href="{SITE}" style="color:#4f46e5;text-decoration:none;">projectcostestimator.com</a></div>
-      <div style="font-size:13px;line-height:20px;"><a href="mailto:{MAIL}" style="color:#4f46e5;text-decoration:none;">{MAIL}</a></div>
-      <div style="font-size:11px;line-height:17px;color:#9ca3af;padding-top:3px;">{POSTAL}</div>
-    </td>
-  </tr>
-</table>'''
-
+SIG_HTML = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pce_signature.html'), encoding='utf-8').read().strip()
 URL = re.compile(r'(https?://[^\s<>"]+[^\s<>".,;:!?)])')
 
 
