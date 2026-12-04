@@ -60,7 +60,18 @@ def today_health():
     return c['n'], c['bounced'], c['complained'], c['failed']
 
 
-st, d = call({'dry': '1', 'limit': '2500'})
+# One run at a time: two runs would call the route at the same moment and write to the same companies twice.
+LOCK = os.path.join(HERE, '..', 'data', '.sponsor-extra.lock')
+if os.path.exists(LOCK):
+    other = open(LOCK).read().strip()
+    alive = other.isdigit() and other in subprocess.run(['tasklist', '/FI', f'PID eq {other}', '/NH'], capture_output=True, text=True).stdout
+    if alive:
+        sys.exit(f'another run is in progress (process {other}); nothing sent')
+open(LOCK, 'w').write(str(os.getpid()))
+import atexit
+atexit.register(lambda: os.path.exists(LOCK) and open(LOCK).read().strip() == str(os.getpid()) and os.remove(LOCK))
+
+st, d = call({'dry': '1', 'limit': '6000'})
 if st != 200:
     sys.exit(f'the route did not answer: {st} {d}')
 start = d['sentToday']; target = start + MORE
