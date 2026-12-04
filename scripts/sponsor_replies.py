@@ -187,45 +187,10 @@ def original_offer(to):
 
 
 def ask_model(row, inbound, history, offer_body):
-    p12, p6 = prices(row['page_slug'])
-    url = 'https://projectcostestimator.com/' + ('' if row['page_slug'] in ROOT_PAGES else 'blog/') + row['page_slug']
-    six = f"If they want a shorter trial: ${p6} for 6 months. " if p6 else "No shorter option on this page. "
-    prompt = f"""You answer one email for Florin Florea, founder of Project Cost Estimator (projectcostestimator.com), about a sponsor card on one article. Output ONLY a JSON object, no prose around it.
-
-THE OFFER (fixed, do not change any of it)
-- Page: {url}  (topic: {row['topic']})
-- One sponsor card on that page: logo, headline (up to 70 characters), two short lines of copy, a button, a link to their site. Labelled "Sponsored"; the link carries rel="sponsored". One sponsor per page.
-- Price: ${p12} for 12 months. {six}Flat fee, nothing else.
-- Payment: by PayPal invoice, sent AFTER the card is live. Card goes live within one working day of receiving the material.
-- To go live we need: a square logo (PNG or SVG), headline, two lines of copy, button text, destination URL, and the email address the invoice should go to.
-- Live example of a card: https://projectcostestimator.com/blog/klaviyo-cost-2026
-
-HARD RULES
-- Never state or estimate any audience figure (visitors, traffic, impressions, page views, clicks, rankings). If they ask for one, say plainly that we do not share audience figures for the site and that this is why the fee is flat and payable only after the card is live, so they can judge it running; they can cancel before paying.
-- Never offer a discount, a different price, extra placements, do-follow links, guest posts, link exchanges or anything not in THE OFFER. If they push on price, the only move allowed is a longer term at the same price (15 months instead of 12).
-- Never invent facts about the site, its readers or other sponsors beyond the live example.
-- Plain, short, first person singular ("I"), no marketing language, no exclamation marks, no emoji. At most 110 words. Sign exactly:
-Florin Florea
-founder, Project Cost Estimator
-- If the message is a refusal or asks to stop: do not reply (reply = null), stage "declined".
-- If it is an auto-reply or a bounce: reply = null, stage "auto" or "bounced".
-- If they accept or say yes/let's do it: thank them in one line, list the material needed, stage "accepted".
-- If they send the material (logo/copy/URL): confirm receipt and that the card goes up within one working day, stage "assets".
-- If they ask the price or how it works: answer with the price and the payment rule, stage "quoted".
-- Anything you cannot answer strictly from THE OFFER (contracts, legal terms, invoices with tax details, complaints, proposals of their own, questions about the company): reply = null, needs_owner = true, stage "held".
-
-JSON shape:
-{{"stage": "quoted|accepted|assets|declined|auto|bounced|held|replied", "needs_owner": true|false, "reply": "text or null", "summary": "one sentence in Romanian: what they wrote and what you did"}}
-
-OUR FIRST MESSAGE TO THEM
-{offer_body[:1800]}
-
-EARLIER MESSAGES IN THIS THREAD
-{history or '(none)'}
-
-THEIR NEW MESSAGE (from {inbound['from']}, subject "{inbound['subject']}")
-{inbound['text']}
-"""
+    # The rules the model answers by live in sponsor_desk_brief.py (4 Dec 2026), where they can be tried on a
+    # sample message without sending anything.
+    import sponsor_desk_brief
+    prompt = sponsor_desk_brief.build_prompt(row, inbound, history, offer_body)
     try:
         p = subprocess.run([CLAUDE, '-p', '--model', 'sonnet', '--max-turns', '1', '--output-format', 'json', '--no-session-persistence'],
                            input=prompt.encode('utf-8'), capture_output=True, timeout=240)
