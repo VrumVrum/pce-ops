@@ -23,6 +23,10 @@ STATE = os.path.join(ROOT, 'data', 'desk-attention.json')
 BOX = os.path.join(os.environ['APPDATA'], 'Thunderbird', 'Profiles', '3vcu35zk.default-release', 'Mail', 'ProjectCostEstimator', 'Inbox')
 NOISE = re.compile(r'(?i)(mailer-daemon|postmaster|no-?reply|noreply|notifications?@|out of (the )?office|automatic reply|auto-?reply|delivery status|undeliver)')
 
+MACHINE = re.compile(r"(?i)(\bticket\b|\bsolicitud\b|bevestiging ontvangst|palvelupyynt|pedido .{0,60}recebido|request (has been |was )?(received|created|opened)|"
+                     r"(service|support) request|we(.ve| have) received your|thank you for (contacting|reaching out to)|thanks for getting in touch|"
+                     r"automatic reply|auto-?reply|automatische antwort|respuesta autom|out of (the )?office|abwesenheit|couldn.t be created|user activation|"
+                     r"am primit mesajul|recebemos (seu|sua)|vi har mottatt)")
 state = json.load(open(STATE, encoding='utf-8')) if os.path.exists(STATE) else {'acked': []}
 if '--ack' in sys.argv:
     ids = sys.argv[sys.argv.index('--ack') + 1:]
@@ -83,6 +87,9 @@ for raw in re.split(rb'\r?\n(?=From - )', data)[1:]:
             except Exception:
                 body = ''
             break
+    # help-desk receipts and other machine answers to our own mail need nobody (dozens a day at 4 Dec 2026 volumes)
+    if MACHINE.search(subj) or MACHINE.search(one(body, 400)):
+        continue
     items.append(('MAIL', short('mail' + mid), f"{d.astimezone():%d %b %H:%M} | {one(frm, 60)} | {one(subj, 70)} | {one(body, 220)}"))
 
 todo = [(k, i, t) for k, i, t in items if i not in acked]
