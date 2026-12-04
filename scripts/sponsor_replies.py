@@ -288,13 +288,20 @@ def main():
                 continue
             if d < SINCE:
                 continue
-            frm = dec(m.get('From', '')); addr = email.utils.parseaddr(frm)[1].lower(); subj = dec(m.get('Subject', ''))
+            # the subject on one line: a long one arrives folded, and a line break in it makes the mail service refuse the reply (422)
+            frm = dec(m.get('From', '')); addr = email.utils.parseaddr(frm)[1].lower(); subj = ' '.join(dec(m.get('Subject', '')).split())
             text = body_of(m)
             row = by_addr.get(addr) or by_dom.get(addr.split('@')[-1])
             if not row and BOUNCE.search(frm + ' ' + subj):
                 hit = next((r for r in sent if r['email'].lower() in text.lower()), None)
                 row = hit
             if not row:
+                continue
+            # A message older than our first mail to that company is not a reply to it. On 4 Dec 2026 thousands of
+            # companies joined the list in one day; some had written to hello@ weeks before about other things, and
+            # the desk took those old messages for new replies.
+            first = (row.get('sent') or '')[:10]
+            if first and d.astimezone(datetime.timezone.utc).strftime('%Y-%m-%d') < first:
                 continue
             done.add(mid)
             new.append({'row': row, 'mid': mid, 'from': frm, 'addr': addr, 'subject': subj, 'date': d.isoformat(), 'text': fresh_part(text), 'full': text,
