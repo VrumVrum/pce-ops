@@ -57,7 +57,7 @@ def probe(address):
     last = ''
     for host in hosts[:2]:
         try:
-            s = smtplib.SMTP(timeout=15)
+            s = smtplib.SMTP(timeout=9)
             s.connect(host, 25)
             s.ehlo(HELO)
             code, msg = s.mail(MAIL_FROM)
@@ -147,7 +147,7 @@ def main():
     queue = cron_order(json.load(open(LIST, encoding='utf-8')), done_addresses())
     todo = [p for p in queue[:n] if p['email'].strip().lower() not in state]
     print(f'queue: {len(queue)} | looking at the next {n} | not asked yet: {len(todo)}')
-    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=24) as ex:
         results = list(ex.map(lambda p: probe(p['email']), todo))
     today = datetime.date.today().isoformat()
     dead = []
