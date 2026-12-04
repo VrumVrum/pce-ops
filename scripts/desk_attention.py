@@ -26,7 +26,7 @@ NOISE = re.compile(r'(?i)(mailer-daemon|postmaster|no-?reply|noreply|notificatio
 MACHINE = re.compile(r"(?i)(\bticket\b|\bsolicitud\b|bevestiging ontvangst|palvelupyynt|pedido .{0,60}recebido|request (has been |was )?(received|created|opened)|"
                      r"(service|support) request|we(.ve| have) received your|thank you for (contacting|reaching out to)|thanks for getting in touch|"
                      r"automatic reply|auto-?reply|automatische antwort|respuesta autom|out of (the )?office|abwesenheit|couldn.t be created|user activation|"
-                     r"am primit mesajul|recebemos (seu|sua)|vi har mottatt)")
+                     r"am primit mesajul|recebemos (seu|sua)|vi har mottatt|casenummer|\bcase \d{5,}|in goede orde ontvangen)")
 state = json.load(open(STATE, encoding='utf-8')) if os.path.exists(STATE) else {'acked': []}
 if '--ack' in sys.argv:
     ids = sys.argv[sys.argv.index('--ack') + 1:]
