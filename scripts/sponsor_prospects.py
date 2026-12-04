@@ -43,6 +43,13 @@ VENDOR_PAGES = {  # every article about the product; bulk partners are dealt acr
     'klaviyo': ['mailchimp-vs-klaviyo-cost-2026'],
     'mailchimp': ['mailchimp-cost-2026', 'mailchimp-vs-klaviyo-cost-2026'],
     'notion': ['notion-cost-2026', 'notion-vs-wordpress-cost-2026'],
+    # 4 Dec 2026: the directories harvested that day (HubSpot, BigCommerce, Magento, WooCommerce, Wix, Squarespace)
+    'hubspot': ['hubspot-cost-2026', 'crm-cost-calculator'],
+    'bigcommerce': ['shopify-vs-bigcommerce-cost-2026', 'bigcommerce-cost-calculator'],
+    'magento': ['magento-website-cost-2026', 'magento-vs-shopify-cost-2026'],
+    'woocommerce': ['woocommerce-vs-shopify-cost-2026', 'woocommerce-dropshipping-cost-2026', 'woocommerce-fee-calculator'],
+    'wix': ['wix-website-cost-calculator', 'squarespace-vs-wix-cost-2026', 'wix-fee-calculator'],
+    'squarespace': ['squarespace-website-cost-calculator', 'squarespace-vs-wix-cost-2026', 'squarespace-fee-calculator'],
 }
 SLUG_TOPIC = {'seo-services-cost-2026': 'SEO services', 'content-marketing-cost-2026': 'content marketing', 'calendly-cost-2026': 'Calendly',
               'chatbot-development-cost-2026': 'chatbot development', 'headless-commerce-cost-2026': 'headless commerce',
@@ -51,7 +58,8 @@ SLUG_TOPIC = {'seo-services-cost-2026': 'SEO services', 'content-marketing-cost-
               'website-security-cost-2026': 'website security', 'ghost-cms-cost-2026': 'Ghost', 'astro-website-cost-2026': 'Astro',
               'progressive-web-app-cost-2026': 'progressive web app', 'idx-website-cost-2026': 'IDX website', 'how-much-does-an-mvp-cost-2026': 'MVP',
               'saas-development-cost-2026': 'SaaS development', 'multi-vendor-marketplace-cost-2026': 'multi-vendor marketplace',
-              'cost-to-build-online-marketplace-2026': 'online marketplace', 'ecommerce-website-cost-by-platform-2026': 'ecommerce platform'}
+              'cost-to-build-online-marketplace-2026': 'online marketplace', 'ecommerce-website-cost-by-platform-2026': 'ecommerce platform',
+              'crm-cost-calculator': 'CRM software'}
 BAD_LOCAL = ('noreply', 'no-reply', 'donotreply', 'example', 'sentry', 'wixpress', 'privacy', 'legal', 'abuse', 'postmaster', 'webmaster',
              'careers', 'jobs', 'recruit', 'hr@', 'billing', 'invoice', 'support', 'help@', 'press', 'security', 'dpo', 'gdpr', 'unsubscribe')
 ROLE_ORDER = ('partnership', 'marketing', 'hello', 'hi@', 'hey', 'contact', 'info', 'sales', 'team', 'office', 'enquir', 'inquir', 'studio', 'mail@')
@@ -109,7 +117,11 @@ def emails_on(page, dom):
 
 def market_of(dom, page, country=''):
     c = (country or '').lower()
-    for k, m in (('united kingdom', 'uk'), ('uk', 'uk'), ('england', 'uk'), ('australia', 'australia'), ('ireland', 'ireland'), ('canada', 'other'),
+    for k, m in (('gb', 'uk'), ('au', 'australia'), ('ie', 'ireland'), ('ca', 'other'), ('nz', 'other'), ('de', 'western_europe'), ('nl', 'western_europe'),
+                 ('fr', 'western_europe'), ('es', 'western_europe'), ('it', 'western_europe'), ('se', 'western_europe'), ('dk', 'western_europe'),
+                 ('be', 'western_europe'), ('ch', 'western_europe'), ('at', 'western_europe'), ('no', 'western_europe'), ('fi', 'western_europe'),
+                 ('pt', 'western_europe'), ('pl', 'eastern_europe'), ('ro', 'eastern_europe'), ('in', 'south_asia'), ('pk', 'south_asia'), ('us', 'us'),
+                 ('great britain', 'uk'), ('united kingdom', 'uk'), ('uk', 'uk'), ('england', 'uk'), ('australia', 'australia'), ('ireland', 'ireland'), ('canada', 'other'),
                  ('new zealand', 'other'), ('germany', 'western_europe'), ('netherlands', 'western_europe'), ('france', 'western_europe'),
                  ('spain', 'western_europe'), ('sweden', 'western_europe'), ('denmark', 'western_europe'), ('poland', 'eastern_europe'),
                  ('romania', 'eastern_europe'), ('india', 'south_asia'), ('united states', 'us'), ('usa', 'us')):
@@ -211,7 +223,8 @@ def main():
             slug = pages[turn.get(v, 0) % len(pages)]
             turn[v] = turn.get(v, 0) + 1
             tier = (r.get('tier') or '').strip()
-            items[dom] = {'dom': dom, 'name': (r.get('company') or '').strip(), 'website': 'https://' + dom, 'topic': lab, 'page_slug': slug,
+            # the topic is what the reader of THAT article is pricing (a CRM, not HubSpot, on the CRM calculator)
+            items[dom] = {'dom': dom, 'name': (r.get('company') or '').strip(), 'website': 'https://' + dom, 'topic': SLUG_TOPIC.get(slug, lab) if slug == 'crm-cost-calculator' else lab, 'page_slug': slug,
                           'partner_status': (f'{lab} {tier} partner' if tier else f'{lab} partner'), 'email': '', 'found_at': '',
                           'country': (r.get('country') or '').strip()}
     todo = [it for it in items.values() if it['dom'] not in cache][:max_fetch]
@@ -219,18 +232,23 @@ def main():
     with ThreadPoolExecutor(max_workers=16) as ex:
         list(ex.map(lambda it: discover(it, cache), todo))
     json.dump(cache, open(CACHE, 'w', encoding='utf-8'), indent=0)
+    # The fetch above can take half an hour and the reply desk writes this file every ten minutes: read it again
+    # now, so nothing the desk recorded in the meantime is written over.
+    existing = list(csv.DictReader(open(OUT, encoding='utf-8', newline=''))) if os.path.exists(OUT) else []
+    have_now = {domain(r['website']) for r in existing}
     rows = existing[:]
     added = with_email = 0
     for dom, it in items.items():
         c = cache.get(dom)
-        if not c:
+        if not c or dom in have_now:
             continue
         added += 1
         with_email += 1 if c['email'] else 0
         rows.append({'name': it['name'], 'email': c['email'], 'market': c['market'], 'website': it['website'], 'topic': it['topic'],
                      'page_slug': it['page_slug'], 'partner_status': it['partner_status'], 'found_at': c['found_at'], 'sent': ''})
-    with io.open(OUT, 'w', encoding='utf-8', newline='') as f:
+    with io.open(OUT + '.tmp', 'w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction='ignore'); w.writeheader(); w.writerows(rows)
+    os.replace(OUT + '.tmp', OUT)
     by = {}
     for r in rows:
         if r['email'] and not r['sent']:
