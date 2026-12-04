@@ -77,6 +77,7 @@ if st != 200:
 start = d['sentToday']; target = start + MORE
 print(f'start: {start} sent today, target {target}, queue {d["queue"]}', flush=True)
 sent_now = start
+seen_n, seen_b = today_health()[:2]
 while sent_now < target:
     if near_slot():
         print('stopped: a cron slot is near; run again later'); break
@@ -93,7 +94,13 @@ while sent_now < target:
     time.sleep(45)  # let the mail service report the first results
     n, b, comp, failed = today_health()
     rate = 100 * b / n if n else 0
-    print(f'round: sent {got} (today {sent_now}) | {vline} | today at the mail service: {n} offers, {b} bounced = {rate:.1f}%, {comp} marked as spam, {failed} failed | last stop: {why or "-"}', flush=True)
+    # this step on its own: the tail of the list is the lower directory tiers, and its addresses are worse
+    step_n, step_b = n - seen_n, b - seen_b
+    step_rate = 100 * step_b / step_n if step_n else 0
+    seen_n, seen_b = n, b
+    print(f'round: sent {got} (today {sent_now}) | {vline} | today at the mail service: {n} offers, {b} bounced = {rate:.1f}%, {comp} marked as spam, {failed} failed | this step: {step_b} of {step_n} bounced = {step_rate:.1f}% | last stop: {why or "-"}', flush=True)
+    if step_n >= 100 and step_rate > 5.0:
+        print('stopped: this step bounced above 5%; the addresses in this part of the list need another check before more goes out'); break
     if st != 200 or got == 0:
         print(f'stopped: the route sent nothing ({st} {why})'); break
     if comp > 0:
