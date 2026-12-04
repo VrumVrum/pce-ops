@@ -242,8 +242,15 @@ def main():
                           'partner_status': (f'{lab} {tier} partner' if tier else f'{lab} partner'), 'email': '', 'found_at': '',
                           'country': (r.get('country') or '').strip()}
     todo = [it for it in items.values() if it['dom'] not in cache][:max_fetch]
+    # --tail N: only the last N of the list. A second run can work from the end while a long first run is still
+    # going from the start, so part of a big list reaches the send queue before the whole search is over.
+    tail = int(sys.argv[sys.argv.index('--tail') + 1]) if '--tail' in sys.argv else 0
+    if tail:
+        todo = todo[-tail:]
+        keep = {it['dom'] for it in todo}
+        items = {d: it for d, it in items.items() if d in keep}
     print(f'{len(items)} new companies, {len(todo)} to fetch now ({len(items) - len(todo)} cached or over --max-fetch)', flush=True)
-    with ThreadPoolExecutor(max_workers=16) as ex:
+    with ThreadPoolExecutor(max_workers=int(sys.argv[sys.argv.index('--workers') + 1]) if '--workers' in sys.argv else 16) as ex:
         list(ex.map(lambda it: discover(it, cache), todo))
     json.dump(cache, open(CACHE, 'w', encoding='utf-8'), indent=0)
     # The fetch above can take half an hour and the reply desk writes this file every ten minutes: read it again
