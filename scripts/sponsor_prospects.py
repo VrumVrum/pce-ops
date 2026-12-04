@@ -67,6 +67,10 @@ PAGE_TOPIC = {k: v['topic'] for k, v in json.load(open(PAGE_WORDING, encoding='u
 BAD_LOCAL = ('noreply', 'no-reply', 'donotreply', 'example', 'sentry', 'wixpress', 'privacy', 'legal', 'abuse', 'postmaster', 'webmaster',
              'careers', 'jobs', 'recruit', 'hr@', 'billing', 'invoice', 'support', 'help@', 'press', 'security', 'dpo', 'gdpr', 'unsubscribe')
 ROLE_ORDER = ('partnership', 'marketing', 'hello', 'hi@', 'hey', 'contact', 'info', 'sales', 'team', 'office', 'enquir', 'inquir', 'studio', 'mail@')
+AGENCY = re.compile(r'(?i)\b(agency|agencies|agentur|agence|agencia|bureau|studio|web ?design\w*|webdesign\w*|web ?develop\w*|webentwicklung|software|app develop\w*|'
+                    r'mobile apps?|digital|marketing|e-?commerce|shopify|wordpress|magento|woocommerce|developers?|development|ux|ui|branding|seo|consult\w*|'
+                    r'it services|outsourc\w*|nearshor\w*|offshor\w*|websites?|online shops?|webshops?)\b')
+NOT_AGENCY = re.compile(r'(?i)(^|\.)(deloitte|accenture|pwc|ey|kpmg|capgemini|cognizant|infosys|tcs|wipro|ibm|hcltech|publicissapient|google|microsoft|amazon|adobe)\.')
 EMAIL_RE = re.compile(r'[A-Za-z0-9._%+-]{1,40}@[A-Za-z0-9.-]{2,60}\.[A-Za-z]{2,10}')
 
 
@@ -179,6 +183,10 @@ def discover(item, cache):
             res.update(email=found[0], found_at=u)
             break
     res['market'] = market_of(dom, home or '', item.get('country', ''))
+    # what the company says it is, in its own title and description: general agency lists also carry shops and
+    # brands, and an offer that says "you serve that reader" must not go to those
+    head = re.findall(r'(?is)<title[^>]*>(.*?)</title>', home)[:1] + re.findall(r'(?is)<meta[^>]+name=["\']description["\'][^>]+content=["\'](.*?)["\']', home)[:1]
+    res['what'] = ' '.join(html.unescape(' '.join(head)).split())[:240]
     cache[dom] = res
     return res
 
@@ -203,7 +211,9 @@ def main():
                 continue
             items[dom] = {'dom': dom, 'name': (r.get('company') or '').strip(), 'website': 'https://' + dom, 'topic': topic, 'page_slug': slug,
                           'partner_status': (r.get('partner_status') or '').strip(), 'email': (r.get('contact_email') or '').strip(),
-                          'found_at': (r.get('found_at') or '').strip(), 'country': ''}
+                          'found_at': (r.get('found_at') or '').strip(), 'country': '',
+                          # rows taken from a general agency list are kept only if the site itself says it is one
+                          'must_be_agency': 'sortlist.' in (r.get('found_at') or '')}
     bulk = D + 'sponsor-directory-bulk.csv'
     if os.path.exists(bulk):
         # The directories hold thousands of partners per product (11 Nov: 3,762 Shopify, 1,968 Webflow). Highest
@@ -241,10 +251,13 @@ def main():
     existing = list(csv.DictReader(open(OUT, encoding='utf-8', newline=''))) if os.path.exists(OUT) else []
     have_now = {domain(r['website']) for r in existing}
     rows = existing[:]
-    added = with_email = 0
+    added = with_email = not_agency = 0
     for dom, it in items.items():
         c = cache.get(dom)
         if not c or dom in have_now:
+            continue
+        if it.get('must_be_agency') and (not AGENCY.search(c.get('what', '')) or NOT_AGENCY.search(dom)):
+            not_agency += 1
             continue
         added += 1
         with_email += 1 if c['email'] else 0
@@ -257,6 +270,7 @@ def main():
     for r in rows:
         if r['email'] and not r['sent']:
             by[r['market']] = by.get(r['market'], 0) + 1
+    print(f'left out, the site does not describe itself as an agency or software company: {not_agency}')
     print(json.dumps({'rows': len(rows), 'added': added, 'added_with_email': with_email, 'unsent_with_email_by_market': by}))
 
 

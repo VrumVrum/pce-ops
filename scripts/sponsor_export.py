@@ -32,7 +32,8 @@ def clean_name(name, website):
     n = ''.join(ch if (ch.isalnum() or ch.isspace() or ch in "&.,'’+/()@!-|–—:") else ' ' for ch in (name or ''))
     n = re.split(r'\s+[|–—:]\s+|\s+-\s+|\s*[|]\s*', n.strip())[0]
     n = ' '.join(n.split()).strip(' .,-!')
-    if len(n) < 2 or len(n) > 45 or len(n.split()) > 5 or GENERIC.search(n):
+    # a street address in the name field ("93 George St, Edinburgh") is not a name either
+    if len(n) < 2 or len(n) > 45 or len(n.split()) > 5 or GENERIC.search(n) or re.match(r'^\d+\s', n):
         host = re.sub(r'^https?://(www\.)?', '', (website or '').lower()).split('/')[0]
         label = host.split('.')[0] if host else ''
         n = ' '.join(w.capitalize() for w in label.replace('_', '-').split('-') if w) or n
