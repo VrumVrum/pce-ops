@@ -23,6 +23,22 @@ REPO = r'C:\Users\Flo\Downloads\scopebit'
 OUT = os.path.join(REPO, 'src', 'data', 'sponsor-prospects.json')
 
 
+GENERIC = re.compile(r'(?i)\b(web ?developer|web ?designer|freelanc\w*|marketing expert|expert in|specialist in|agency for|services for|we (help|build|create))\b')
+
+
+def clean_name(name, website):
+    """The name a mail can open with ("Hi <name> team,"). Directories carry emojis, taglines and one-line
+    descriptions in the name field; when what is left is not a name, the site's own domain label is used."""
+    n = ''.join(ch if (ch.isalnum() or ch.isspace() or ch in "&.,'’+/()@!-|–—:") else ' ' for ch in (name or ''))
+    n = re.split(r'\s+[|–—:]\s+|\s+-\s+|\s*[|]\s*', n.strip())[0]
+    n = ' '.join(n.split()).strip(' .,-!')
+    if len(n) < 2 or len(n) > 45 or len(n.split()) > 5 or GENERIC.search(n):
+        host = re.sub(r'^https?://(www\.)?', '', (website or '').lower()).split('/')[0]
+        label = host.split('.')[0] if host else ''
+        n = ' '.join(w.capitalize() for w in label.replace('_', '-').split('-') if w) or n
+    return n
+
+
 def supa():
     e = open(os.path.join(REPO, '.env.local'), encoding='utf-8').read()
     url = re.search(r'^SUPABASE_URL="?([^"\r\n]+)"?', e, re.M).group(1).strip().rstrip('/')
@@ -62,7 +78,7 @@ def seed(rows_to_seed):
 def main():
     rows = list(csv.DictReader(open(LIST, encoding='utf-8', newline='')))
     fields = list(rows[0].keys())
-    out = [{'name': r['name'], 'email': r['email'].strip(), 'market': r['market'], 'topic': r['topic'], 'page_slug': r['page_slug'],
+    out = [{'name': clean_name(r['name'], r.get('website', '')), 'email': r['email'].strip(), 'market': r['market'], 'topic': r['topic'], 'page_slug': r['page_slug'],
             'partner_status': r.get('partner_status', '')} for r in rows if r.get('email')]
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with io.open(OUT, 'w', encoding='utf-8', newline='\n') as f:
