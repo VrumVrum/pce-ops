@@ -65,7 +65,7 @@ SLUG_TOPIC = {'seo-services-cost-2026': 'SEO services', 'content-marketing-cost-
 PAGE_WORDING = os.path.join(os.path.expanduser('~'), 'Downloads', 'scopebit', 'src', 'data', 'sponsor-page-wording.json')
 PAGE_TOPIC = {k: v['topic'] for k, v in json.load(open(PAGE_WORDING, encoding='utf-8')).items()} if os.path.exists(PAGE_WORDING) else {}
 BAD_LOCAL = ('noreply', 'no-reply', 'donotreply', 'example', 'sentry', 'wixpress', 'privacy', 'legal', 'abuse', 'postmaster', 'webmaster',
-             'careers', 'jobs', 'recruit', 'hr@', 'billing', 'invoice', 'support', 'help@', 'press', 'security', 'dpo', 'gdpr', 'unsubscribe')
+             'careers', 'jobs', 'recruit', 'hr@', 'benefits', 'payroll', 'billing', 'invoice', 'support', 'help@', 'press', 'security', 'dpo', 'gdpr', 'unsubscribe')
 ROLE_ORDER = ('partnership', 'marketing', 'hello', 'hi@', 'hey', 'contact', 'info', 'sales', 'team', 'office', 'enquir', 'inquir', 'studio', 'mail@')
 AGENCY = re.compile(r'(?i)\b(agency|agencies|agentur|agence|agencia|bureau|studio|web ?design\w*|webdesign\w*|web ?develop\w*|webentwicklung|software|app develop\w*|'
                     r'mobile apps?|digital|marketing|e-?commerce|shopify|wordpress|magento|woocommerce|developers?|development|ux|ui|branding|seo|consult\w*|'
