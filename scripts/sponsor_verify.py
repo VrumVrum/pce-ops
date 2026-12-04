@@ -157,6 +157,13 @@ def main():
             dead.append(p); print('  dead:', p['email'], '|', p['name'], '|', detail[:110])
     tally = {v: sum(1 for r in results if r[0] == v) for v in ('ok', 'dead', 'unknown')}
     print('verify:', ' | '.join(f'{k} {v}' for k, v in tally.items()))
+    # --strict-pages a,b,c : on these pages only a mailbox the server confirmed gets the offer. For pages whose
+    # list bounces far above the rest (4 Dec 2026: the India, Pakistan and offshore pages at 9-13% against 1-3%).
+    strict = set((a[a.index('--strict-pages') + 1]).split(',')) if '--strict-pages' in a else set()
+    unconfirmed = [p for p in queue[:n] if p['page_slug'] in strict and state.get(p['email'].strip().lower(), {}).get('v') != 'ok' and p not in dead]
+    if strict:
+        print(f'strict pages: {len(unconfirmed)} addresses not confirmed by their mail server, left out')
+        dead += unconfirmed
     if dry:
         print('dry run: nothing recorded'); return
     skip_markers(dead)
