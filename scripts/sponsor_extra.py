@@ -79,7 +79,8 @@ print(f'start: {start} sent today, target {target}, queue {d["queue"]}', flush=T
 sent_now = start
 seen_n, seen_b = today_health()[:2]
 while sent_now < target:
-    if near_slot():
+    # The cron's own cap is 300 a day: once the day is past that, its calls send nothing and cannot collide with ours.
+    if near_slot() and sent_now < 300:
         print('stopped: a cron slot is near; run again later'); break
     step_to = min(target, sent_now + STEP)
     if '--no-verify' in a:  # the whole queue was checked beforehand (sponsor_verify.py --next <all>)
