@@ -198,16 +198,21 @@ def ask_model(row, inbound, history, offer_body):
     # sample message without sending anything.
     import sponsor_desk_brief
     prompt = sponsor_desk_brief.build_prompt(row, inbound, history, offer_body)
-    try:
-        p = subprocess.run([CLAUDE, '-p', '--model', 'sonnet', '--max-turns', '1', '--output-format', 'json', '--no-session-persistence'],
-                           input=prompt.encode('utf-8'), capture_output=True, timeout=240)
-        out = json.loads(p.stdout.decode('utf-8', 'replace'))
-        txt = out.get('result') or ''
-        m = re.search(r'\{.*\}', txt, re.S)
-        return json.loads(m.group(0)) if m else None
-    except Exception as e:  # noqa: BLE001
-        print('model call failed:', str(e)[:120])
-        return None
+    # Two tries: on 4 Dec 2026 one answer came back as JSON that did not parse (a quote inside the reply text), the
+    # thread was held, and the company waited for a person. strict=False accepts a raw line break inside a string.
+    err = ''
+    for _attempt in (1, 2):
+        try:
+            p = subprocess.run([CLAUDE, '-p', '--model', 'sonnet', '--max-turns', '1', '--output-format', 'json', '--no-session-persistence'],
+                               input=prompt.encode('utf-8'), capture_output=True, timeout=240)
+            out = json.loads(p.stdout.decode('utf-8', 'replace'))
+            txt = out.get('result') or ''
+            m = re.search(r'\{.*\}', txt, re.S)
+            return json.loads(m.group(0), strict=False) if m else None
+        except Exception as e:  # noqa: BLE001
+            err = str(e)[:120]
+    print('model call failed:', err)
+    return None
 
 
 def allowed(reply, slug):
