@@ -82,8 +82,11 @@ while sent_now < target:
     if near_slot():
         print('stopped: a cron slot is near; run again later'); break
     step_to = min(target, sent_now + STEP)
-    v = subprocess.run([sys.executable, '-X', 'utf8', os.path.join(HERE, 'sponsor_verify.py'), '--next', str(step_to - sent_now + 40)], capture_output=True, text=True, encoding='utf-8', errors='replace')
-    vline = next((l for l in v.stdout.splitlines() if l.startswith('verify:')), 'verify: no result')
+    if '--no-verify' in a:  # the whole queue was checked beforehand (sponsor_verify.py --next <all>)
+        vline = 'verify: done beforehand'
+    else:
+        v = subprocess.run([sys.executable, '-X', 'utf8', os.path.join(HERE, 'sponsor_verify.py'), '--next', str(step_to - sent_now + 40)], capture_output=True, text=True, encoding='utf-8', errors='replace')
+        vline = next((l for l in v.stdout.splitlines() if l.startswith('verify:')), 'verify: no result')
     got = 0; why = ''
     for _ in range(12):
         st, d = call({'limit': str(step_to)})
