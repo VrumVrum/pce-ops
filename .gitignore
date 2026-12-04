@@ -17,3 +17,15 @@ gsc-key.json
 *.pem
 *.p12
 data/.sponsor-extra.lock
+
+# Private since 2026-12-04. This repo is PUBLIC, and until that day the sponsor lane committed its working
+# files here: the correspondence with sponsors, the invoices, and the company list with addresses, quotes and
+# notes. They stay on this PC (copied to the owner's private OneDrive by sponsor-replies.ps1) and are never
+# committed again. What was pushed before that date is still in the history of this repo.
+data/sponsor-threads.jsonl
+data/invoices/
+data/sponsor-prospects.csv
+data/sponsor-verify.json
+data/sponsor-email-cache.json
+data/sponsor-deep-cache.json
+data/desk-attention.json
