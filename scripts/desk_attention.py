@@ -52,7 +52,7 @@ for ck, es in by.items():
         items.append(('HELD', short('held' + str(last_in.get('message_id'))), f"{name} <{ck}> | {es[0].get('page_slug')} | {one(note, 200)} | they wrote: {one(last_in.get('text'), 260)}"))
     if 'assets' in stages and 'live' not in stages:
         items.append(('ACTIVATE', short('activate' + ck), f"{name} <{ck}> | {es[0].get('page_slug')} | material received, card not live yet"))
-    if 'live' in stages and 'invoice' not in stages and 'contra' not in stages:
+    if 'live' in stages and 'invoice' not in stages and 'contra' not in stages and 'free-card' not in stages:  # swaps and free cards have no invoice
         items.append(('INVOICE', short('invoice' + ck), f"{name} <{ck}> | {es[0].get('page_slug')} | card live, no invoice sent"))
 
 # 2. other mail to the project address
