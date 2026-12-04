@@ -107,7 +107,10 @@ def emails_on(page, dom):
     found = []
     base = dom.split('.')[-2] if dom.count('.') else dom
     for e in EMAIL_RE.findall(text):
-        e = e.strip('.').lower()
+        # "mailto:%20hello@site.com" gave "%20hello@site.com" (34 rows on 4 Dec 2026): the encoded space is not part of it
+        e = re.sub(r'^(?:%20|%3[ce]|u003[ce])+', '', e.strip('.').lower(), flags=re.I)
+        if '%' in e or '@' not in e or re.fullmatch(r'[0-9a-f]{20,}', e.split('@')[0]):
+            continue  # a tracking key such as 82cee525...@host is not a mailbox
         ed = e.split('@')[1]
         if any(b in e for b in BAD_LOCAL) or e.endswith(('.png', '.jpg', '.gif', '.webp', '.svg', '.js', '.css')):
             continue
