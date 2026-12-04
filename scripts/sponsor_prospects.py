@@ -60,6 +60,10 @@ SLUG_TOPIC = {'seo-services-cost-2026': 'SEO services', 'content-marketing-cost-
               'saas-development-cost-2026': 'SaaS development', 'multi-vendor-marketplace-cost-2026': 'multi-vendor marketplace',
               'cost-to-build-online-marketplace-2026': 'online marketplace', 'ecommerce-website-cost-by-platform-2026': 'ecommerce platform',
               'crm-cost-calculator': 'CRM software'}
+# Pages with hand-written offer wording (niche guides, per-country calculators): the topic is what the reader of
+# that page is pricing, and it wins over anything derived from the slug.
+PAGE_WORDING = os.path.join(os.path.expanduser('~'), 'Downloads', 'scopebit', 'src', 'data', 'sponsor-page-wording.json')
+PAGE_TOPIC = {k: v['topic'] for k, v in json.load(open(PAGE_WORDING, encoding='utf-8')).items()} if os.path.exists(PAGE_WORDING) else {}
 BAD_LOCAL = ('noreply', 'no-reply', 'donotreply', 'example', 'sentry', 'wixpress', 'privacy', 'legal', 'abuse', 'postmaster', 'webmaster',
              'careers', 'jobs', 'recruit', 'hr@', 'billing', 'invoice', 'support', 'help@', 'press', 'security', 'dpo', 'gdpr', 'unsubscribe')
 ROLE_ORDER = ('partnership', 'marketing', 'hello', 'hi@', 'hey', 'contact', 'info', 'sales', 'team', 'office', 'enquir', 'inquir', 'studio', 'mail@')
@@ -193,7 +197,7 @@ def main():
                 continue
             vs = re.match(r'^([a-z0-9-]+)-vs-([a-z0-9-]+?)-cost', slug)
             lab_of = lambda w: next((lab for v, (lab, _s) in VENDOR_PAGE.items() if v == w), w.replace('-', ' ').title())
-            topic = (f'{lab_of(vs.group(1))} vs {lab_of(vs.group(2))}' if vs else None) \
+            topic = PAGE_TOPIC.get(slug) or (f'{lab_of(vs.group(1))} vs {lab_of(vs.group(2))}' if vs else None) \
                 or next((lab for v, (lab, _s) in VENDOR_PAGE.items() if v in slug), None) or SLUG_TOPIC.get(slug)
             if not topic:
                 continue
