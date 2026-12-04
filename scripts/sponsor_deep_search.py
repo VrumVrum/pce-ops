@@ -90,6 +90,10 @@ def main():
     if '--apply' in sys.argv:
         taken = {r['email'].lower() for r in rows if r.get('email')}
         n = 0
+        for c in deep.values():
+            # the same clean-up emails_on does since 4 Dec 2026, for answers cached before it
+            e = re.sub(r'^(?:%20|%3[ce]|u003[ce])+', '', (c.get('email') or '').lower(), flags=re.I)
+            c['email'] = '' if ('%' in e or re.fullmatch(r'[0-9a-f]{20,}', e.split('@')[0])) else e
         for r in rows:
             c = deep.get(domain(r.get('website') or ''))
             if r.get('email') or not c or not c.get('email') or c['email'].lower() in taken:

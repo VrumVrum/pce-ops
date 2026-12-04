@@ -5,6 +5,7 @@ account above 4%).
 
   python scripts/sponsor_verify.py [--next N] [--dry]     check the next N unsent companies (default 150)
   python scripts/sponsor_verify.py --one someone@firm.com  one address, verdict printed, nothing recorded
+  ... --strict-pages a,b,c | --strict-all                 on those pages (or all) only a confirmed mailbox stays in the queue
 
 How: the address is offered to the domain's mail server as a recipient (SMTP RCPT TO) and the connection is
 closed before any message is sent. Nothing is delivered to anyone.
@@ -160,8 +161,11 @@ def main():
     # --strict-pages a,b,c : on these pages only a mailbox the server confirmed gets the offer. For pages whose
     # list bounces far above the rest (4 Dec 2026: the India, Pakistan and offshore pages at 9-13% against 1-3%).
     strict = set((a[a.index('--strict-pages') + 1]).split(',')) if '--strict-pages' in a else set()
-    unconfirmed = [p for p in queue[:n] if p['page_slug'] in strict and state.get(p['email'].strip().lower(), {}).get('v') != 'ok' and p not in dead]
-    if strict:
+    # --strict-all : the same on every page. 4 Dec 2026, 1,000 offers: unconfirmed mailboxes bounced at 10%, confirmed
+    # ones at 3.7%, with the account at 3.6% against a 4% limit. The daily lane runs with it.
+    strict_all = '--strict-all' in a
+    unconfirmed = [p for p in queue[:n] if (strict_all or p['page_slug'] in strict) and state.get(p['email'].strip().lower(), {}).get('v') != 'ok' and p not in dead]
+    if strict or strict_all:
         print(f'strict pages: {len(unconfirmed)} addresses not confirmed by their mail server, left out')
         dead += unconfirmed
     if dry:
