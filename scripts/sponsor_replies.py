@@ -322,6 +322,10 @@ def main():
             row['status'] = 'bounced'; print('bounced:', row['name']); continue
         if AUTO.search(it['subject']) or AUTO.search(it['text'][:300]):
             print('auto-reply, ignored:', row['name']); continue
+        if (row.get('note') or '').startswith('MANUAL'):
+            # a thread the owner priced or steered himself (a note that starts with MANUAL): the desk knows only the
+            # standard prices, so it leaves the answer to the owner's session and only marks the thread
+            row['status'] = 'held'; print('held:', row['name'], '- answered by hand (special terms)'); continue
         _subj, offer_body = original_offer(row['email'])
         ans = ask_model(row, it, thread_so_far(ck), offer_body)
         if not ans:
