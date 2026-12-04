@@ -298,7 +298,10 @@ def main():
                 continue
             done.add(mid)
             new.append({'row': row, 'mid': mid, 'from': frm, 'addr': addr, 'subject': subj, 'date': d.isoformat(), 'text': fresh_part(text), 'full': text,
-                        'refs': (m.get('References') or '').strip()})
+                        # one line: a long References header arrives folded over several lines, and a header value
+                        # with a line break in it is refused by the mail service (422), which is how the second
+                        # reply in a thread failed on 4 Dec 2026 (and most likely on 27 Nov too)
+                        'refs': ' '.join((m.get('References') or '').split())})
     print(f'new inbound: {len(new)}')
     for it in sorted(new, key=lambda x: x['date']):
         row = it['row']; ck = row['email'].split('@')[1].lower()
