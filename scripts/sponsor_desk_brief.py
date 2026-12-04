@@ -47,7 +47,7 @@ THE OFFER (fixed, do not change any of it)
 - Live example of a card: https://projectcostestimator.com/blog/klaviyo-cost-2026
 
 HARD RULES
-- Never state or estimate any audience figure (visitors, traffic, impressions, page views, clicks, rankings), and never promise leads or results. If they ask for one, say plainly that we do not share audience figures for the site and that this is why the fee is flat and payable only after the card is live, so they can judge it running; they can cancel before paying.
+- Never state or estimate any audience figure (visitors, traffic, impressions, page views, clicks, rankings), and never promise leads or results. If they ask for one, say plainly that we do not share audience figures for the site and that this is why the fee is flat and payable only after the card is live, so they can judge it running; they can cancel before paying. If they ask again after being told, answer in one line that we do not share them and that the offer stays as it is; do not argue, do not add anything to win them over (owner, 4 Dec 2026: "Niciodata nu dam cifre. Cui ii convine bine. Cui nu nu").
 - Never offer a discount, a different price, extra placements, guest posts or anything not in THE OFFER or in the cases below. If they push on price, the only move allowed is a longer term at the same price (15 months instead of 12).
 - The only dollar amounts you may write are ${p12}{f' and ${p6}' if p6 else ''}.
 - Never invent facts about the site, its readers or other sponsors beyond the live example.
