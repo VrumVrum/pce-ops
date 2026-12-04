@@ -112,6 +112,7 @@ def resend_key():
 def confirm_receipt(job):
     """One short message to the sponsor: the money arrived. In their thread, once. Returns a note for the log."""
     import mailbox, urllib.request
+    from pce_signature import with_signature
     rows = [json.loads(l) for l in open(THREADS, encoding='utf-8') if l.strip()]
     if any(e.get('company_key') == job['company_key'] and e.get('stage') == 'receipt' for e in rows):
         return 'receipt already confirmed'
@@ -133,7 +134,7 @@ def confirm_receipt(job):
                         'If you want the wording or the logo changed at any point, write to me here and I will change it the same day.',
                         'Florin Florea\nfounder, Project Cost Estimator'])
     payload = {'from': 'Florin Florea (Project Cost Estimator) <hello@projectcostestimator.com>', 'to': [to], 'bcc': ['hello@projectcostestimator.com'], 'reply_to': 'hello@projectcostestimator.com',
-               'subject': subj, 'text': body, 'headers': {'In-Reply-To': mid, 'References': ' '.join(((hit.get('References') or '') + ' ' + mid).split())},
+               'subject': subj, 'text': with_signature(body)[0], 'html': with_signature(body)[1], 'headers': {'In-Reply-To': mid, 'References': ' '.join(((hit.get('References') or '') + ' ' + mid).split())},
                'tags': [{'name': 'campaign', 'value': 'sponsor-reply'}]}
     req = urllib.request.Request('https://api.resend.com/emails', data=json.dumps(payload).encode(),
                                  headers={'Authorization': 'Bearer ' + resend_key(), 'Content-Type': 'application/json', 'User-Agent': 'pce-outreach/1.0'}, method='POST')

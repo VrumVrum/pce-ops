@@ -89,7 +89,9 @@ if mid not in {e.get('message_id') for e in entries}:
     with io.open(THREADS, 'a', encoding='utf-8') as f:
         f.write(json.dumps({'dir': 'in', 'company_key': dom, 'company': company, 'page_slug': slug, 'message_id': mid, 'from': str(hit['From']),
                             'subject': subj, 'text': their, 'ts': now()}, ensure_ascii=False) + '\n')
-payload = {'from': SENDER, 'to': [to], 'bcc': ['hello@projectcostestimator.com'], 'reply_to': 'hello@projectcostestimator.com', 'subject': subj, 'text': body,
+from pce_signature import with_signature  # the designed signature goes on the HTML part; the record keeps the text as written
+text_part, html_part = with_signature(body)
+payload = {'from': SENDER, 'to': [to], 'bcc': ['hello@projectcostestimator.com'], 'reply_to': 'hello@projectcostestimator.com', 'subject': subj, 'text': text_part, 'html': html_part,
            'headers': {'In-Reply-To': mid, 'References': ' '.join(((hit.get('References') or '') + ' ' + mid).split())},
            'tags': [{'name': 'campaign', 'value': 'desk-reply'}]}
 req = urllib.request.Request('https://api.resend.com/emails', data=json.dumps(payload).encode(),

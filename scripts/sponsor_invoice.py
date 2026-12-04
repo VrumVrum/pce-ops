@@ -111,7 +111,9 @@ for p in (r'C:\Users\Flo\Downloads\scopebit\.env.local', r'C:\Users\Flo\Download
             key = k.group(1).strip(); break
     except OSError:
         pass
-payload = {'from': SENDER, 'to': [to], 'bcc': ['hello@projectcostestimator.com'], 'reply_to': 'hello@projectcostestimator.com', 'subject': subj, 'text': body,
+from pce_signature import with_signature
+text_part, html_part = with_signature(body)
+payload = {'from': SENDER, 'to': [to], 'bcc': ['hello@projectcostestimator.com'], 'reply_to': 'hello@projectcostestimator.com', 'subject': subj, 'text': text_part, 'html': html_part,
            'headers': {'In-Reply-To': mid, 'References': refs}, 'tags': [{'name': 'campaign', 'value': 'sponsor-invoice'}],
            'attachments': [{'filename': 'Invoice-' + number + '.pdf', 'content': base64.b64encode(data).decode()}]}
 req = urllib.request.Request('https://api.resend.com/emails', data=json.dumps(payload).encode(),
