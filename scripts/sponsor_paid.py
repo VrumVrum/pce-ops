@@ -132,7 +132,7 @@ def confirm_receipt(job):
                         f"The ${job['amount_usd']:,} arrived, thank you. Invoice {job['number']} is paid in full{stays}.",
                         'If you want the wording or the logo changed at any point, write to me here and I will change it the same day.',
                         'Florin Florea\nfounder, Project Cost Estimator'])
-    payload = {'from': 'Florin Florea (Project Cost Estimator) <hello@projectcostestimator.com>', 'to': [to], 'reply_to': 'hello@projectcostestimator.com',
+    payload = {'from': 'Florin Florea (Project Cost Estimator) <hello@projectcostestimator.com>', 'to': [to], 'bcc': ['hello@projectcostestimator.com'], 'reply_to': 'hello@projectcostestimator.com',
                'subject': subj, 'text': body, 'headers': {'In-Reply-To': mid, 'References': ' '.join(((hit.get('References') or '') + ' ' + mid).split())},
                'tags': [{'name': 'campaign', 'value': 'sponsor-reply'}]}
     req = urllib.request.Request('https://api.resend.com/emails', data=json.dumps(payload).encode(),

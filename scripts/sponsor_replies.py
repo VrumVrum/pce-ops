@@ -69,6 +69,10 @@ def resend(to, subject, body, headers=None, tag='sponsor-reply'):
     payload = {'from': FROM, 'to': [to], 'reply_to': REPLY_TO, 'subject': subject, 'text': body, 'tags': [{'name': 'campaign', 'value': tag}]}
     if headers:
         payload['headers'] = headers
+    if tag == 'sponsor-reply':
+        # a copy to the project address, so the owner sees each answer in the same thread in his own mail
+        # (4 Dec 2026: replies leave through the mail service, so his inbox showed the threads as unanswered)
+        payload['bcc'] = [REPLY_TO]
     req = urllib.request.Request('https://api.resend.com/emails', data=json.dumps(payload).encode(),
                                  headers={'Authorization': 'Bearer ' + key(), 'Content-Type': 'application/json', 'User-Agent': 'pce-outreach/1.0'}, method='POST')
     with urllib.request.urlopen(req, timeout=30) as r:
