@@ -47,7 +47,7 @@ def today_health():
     """(offers today, bounced, complained, failed) as the mail service reports them."""
     day = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d')
     c, after = collections.Counter(), None
-    for _ in range(40):
+    for _ in range(300):  # 30,000 messages: the whole day, however large (40 pages undercounted on 4 Dec 2026)
         url = 'https://api.resend.com/emails?limit=100' + ('&after=' + after if after else '')
         j = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={'Authorization': 'Bearer ' + RESEND, 'User-Agent': 'pce-outreach/1.0'}), timeout=40).read())
         data = j.get('data') or []
@@ -103,8 +103,11 @@ while sent_now < target:
         print('stopped: this step bounced above 5%; the addresses in this part of the list need another check before more goes out'); break
     if st != 200 or got == 0:
         print(f'stopped: the route sent nothing ({st} {why})'); break
-    if comp > 0:
-        print('stopped: a recipient marked a message as spam'); break
+    # The mail service pauses an account above 0.08% spam complaints. Stop well before that: at 0.05% of the day's
+    # offers. (Until 10:23 on 4 Dec 2026 the rule was "any complaint", which stopped the run at 1 in 4,472 = 0.02%.)
+    comp_rate = 100 * comp / n if n else 0
+    if comp and comp_rate >= 0.05:
+        print(f'stopped: {comp} recipients marked a message as spam = {comp_rate:.3f}% of today (limit of the mail service 0.08%)'); break
     if rate > 4.0:
         print('stopped: bounces above 4% for today'); break
 print(f'done: {sent_now - start} extra sent, {sent_now} today')
