@@ -29,3 +29,8 @@ data/sponsor-verify.json
 data/sponsor-email-cache.json
 data/sponsor-deep-cache.json
 data/desk-attention.json
+
+# The sponsor lane's harvested company lists and the Sortlist working files: private, same reason as above.
+data/sortlist/
+data/sponsor-prospects-*.csv
+data/sponsor-directory-*.csv
