@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Start the sponsor-offer send on Vercel by hand (the cron does it on weekdays at 14:10 UTC).
+"""Start the sponsor-offer send on Vercel by hand (the cron does it on weekdays at 13:10, 13:40, 14:10 and 14:40 UTC,
+75 a call, 300 a day). Never start it within a few minutes of a cron slot: two calls at once write to the same companies.
   python scripts/sponsor_run.py --dry              what would go, nothing sent
   python scripts/sponsor_run.py --test you@x.com   one sample offer to that address, no marker
   python scripts/sponsor_run.py [--limit N]        send now; repeats the call until the day's cap or the queue ends
@@ -46,7 +47,8 @@ def main():
             print('  ', x['name'], '|', x['email'], '|', x['page'])
         for x in (d.get('skipped') or []):
             print('   skipped', x['email'], '-', x['why'])
-        if st != 200 or not sent or 'time budget' not in (d.get('stopped') or ''):
+        why = d.get('stopped') or ''
+        if st != 200 or not sent or not ('time budget' in why or 'slice done' in why):
             break
     print('total sent now:', total)
 
