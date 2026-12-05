@@ -35,12 +35,18 @@ CLASSES = (
 def lookup(dom):
     """-> class name; 'no_mx' when the domain publishes none, 'lookup_failed' when DNS did not answer."""
     try:
-        out = subprocess.run(['nslookup', '-type=mx', dom], capture_output=True, text=True, timeout=12).stdout
+        p = subprocess.run(['nslookup', '-type=mx', dom], capture_output=True, text=True, timeout=12)
+        out = (p.stdout or '') + '\n' + (p.stderr or '')
     except Exception:
         return 'lookup_failed'
     hosts = [h.rstrip('.').lower() for _p, h in sorted(re.findall(r'MX preference = (\d+), mail exchanger = (\S+)', out), key=lambda x: int(x[0]))]
     if not hosts:
-        return 'no_mx'
+        # "no MX" only when DNS really said so (the name does not exist, or it exists and has no MX: the answer then
+        # carries the zone's SOA). A resolver that timed out or refused says nothing about the domain: on 5 Dec 2026
+        # two searches ran at once, the router's DNS gave up, and 1,900 healthy domains were written down as no_mx.
+        if re.search(r'(?i)non-existent domain|primary name server', out) and not re.search(r'(?i)timed out|server failed|refused|no response', out):
+            return 'no_mx'
+        return 'lookup_failed'
     for name, rx in CLASSES:
         if re.search(rx, hosts[0]):
             return name
@@ -52,9 +58,10 @@ def load():
 
 
 def save(cache):
-    with io.open(CACHE + '.tmp', 'w', encoding='utf-8') as f:
+    tmp = f'{CACHE}.{os.getpid()}.tmp'   # its own temporary file: two runs at once must not write into each other's
+    with io.open(tmp, 'w', encoding='utf-8') as f:
         json.dump(cache, f, indent=0, sort_keys=True)
-    os.replace(CACHE + '.tmp', CACHE)
+    os.replace(tmp, CACHE)
 
 
 def ensure(domains, cache=None, workers=32):
