@@ -1,25 +1,25 @@
 {
-  "generated_utc": "2026-12-05T04:35:16.852954Z",
+  "generated_utc": "2026-12-05T16:35:13.196329Z",
   "note": "REAL numbers pulled by the desktop for the blind cloud loop. See docs/OS/ledger/KPIS.md for interpretation.",
   "gsc": {
     "generated": "2026-12-05",
     "totals_28d": {
-      "clicks": 188,
-      "impressions": 64568,
-      "ctr": 0.291,
-      "position": 15.47
+      "clicks": 199,
+      "impressions": 69516,
+      "ctr": 0.286,
+      "position": 15.59
     },
     "totals_7d": {
-      "clicks": 46,
-      "impressions": 23480,
-      "ctr": 0.196,
-      "position": 15.08
+      "clicks": 57,
+      "impressions": 28428,
+      "ctr": 0.201,
+      "position": 15.43
     },
     "totals_90d": {
-      "clicks": 581,
-      "impressions": 155455,
-      "ctr": 0.374,
-      "position": 14.81
+      "clicks": 592,
+      "impressions": 160403,
+      "ctr": 0.369,
+      "position": 14.88
     },
     "totals_28d_prev": {
       "clicks": 156,
@@ -56,7 +56,7 @@
       ]
     },
     "junk_28d": {
-      "impressions": 5066,
+      "impressions": 5263,
       "queries": 160,
       "sample": [
         "\"ai app development cost",
@@ -65,18 +65,17 @@
       ]
     },
     "totals_28d_clean": {
-      "clicks": 188,
-      "impressions": 59502,
-      "ctr": 0.316
+      "clicks": 199,
+      "impressions": 64253,
+      "ctr": 0.31
     },
     "citation_floor_alerts": []
   },
   "supabase": {
-    "leads_total": 25047,
+    "leads_total": 27807,
     "leads_by_context": {
-      "unsub": 11,
-      "sponsor-skip": 229,
-      "sponsor-offer": 760
+      "unsub": 9,
+      "sponsor-offer": 991
     },
     "real_human_leads": 0,
     "api_keys": 0,
@@ -90,31 +89,30 @@
     "real_human_leads_note": "real_human_leads (0) is the ORIGINAL field and still counts every lead-context row regardless of who sent it. real_human_leads_strict (0) additionally drops every row whose user_agent is shared across >=5 distinct ip_hash values, i.e. a bot fleet. 0.0% of the headline was that fleet. Quote the strict number as the conversion KPI; the gross number is kept only so the two can be compared over time.",
     "build_intent_count": 0,
     "drip_stages": {
-      "sponsor-offer": 760,
-      "sponsor-skip": 229
+      "sponsor-offer": 991
     },
     "affiliate_clicks": {
-      "total": 406,
-      "last7d": 23,
+      "total": 410,
+      "last7d": 27,
       "by_slug": {
-        "fiverr": 221,
-        "shopify": 122,
-        "wix": 57,
+        "fiverr": 223,
+        "shopify": 123,
+        "wix": 58,
         "hostinger": 6
       },
-      "rows_before_bot_filter": 487,
-      "excluded_by_is_bot_flag": 81,
+      "rows_before_bot_filter": 492,
+      "excluded_by_is_bot_flag": 82,
       "residual_bot_ua_after_filter": 0,
-      "distinct_ip_hashes": 358,
-      "ip_hash_coverage_pct": 87.3,
-      "note": "user_ip_hash is NULL on 62 of 487 rows (87% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 81 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
+      "distinct_ip_hashes": 363,
+      "ip_hash_coverage_pct": 87.4,
+      "note": "user_ip_hash is NULL on 62 of 492 rows (87% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 82 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
     },
     "scopebit_clicks": {
-      "total": 21,
-      "last7d": 15,
-      "last28d": 21,
+      "total": 23,
+      "last7d": 17,
+      "last28d": 23,
       "by_placement": {
-        "footer": 20,
+        "footer": 22,
         "get-it-built": 1
       },
       "excluded_by_is_bot_flag": 1
@@ -144,38 +142,38 @@
     },
     "/cost/hire/": {
       "pages_with_data": 10,
-      "impressions": 263,
+      "impressions": 282,
       "clicks": 1
     },
     "/cost/app-like/": {
-      "pages_with_data": 24,
-      "impressions": 56,
+      "pages_with_data": 25,
+      "impressions": 63,
       "clicks": 1
     },
     "/cost/industry/": {
-      "pages_with_data": 124,
-      "impressions": 1214,
+      "pages_with_data": 127,
+      "impressions": 1294,
       "clicks": 12
     },
     "/software-development-budget-2027": {
       "pages_with_data": 1,
-      "impressions": 52,
+      "impressions": 53,
       "clicks": 2
     },
     "/freelance-website-cost": {
       "pages_with_data": 1,
-      "impressions": 4866,
+      "impressions": 5179,
       "clicks": 17
     },
     "/restaurant-website-cost": {
       "pages_with_data": 1,
-      "impressions": 1386,
-      "clicks": 6
+      "impressions": 1464,
+      "clicks": 7
     },
     "/nonprofit-website-cost": {
       "pages_with_data": 1,
-      "impressions": 1563,
-      "clicks": 10
+      "impressions": 1683,
+      "clicks": 12
     }
   }
 }
