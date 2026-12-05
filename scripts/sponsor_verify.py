@@ -138,8 +138,25 @@ def cron_order(prospects, done):
         queue += row; rnd += 1
 
 
+def port_25_open():
+    """Can this PC reach other people's mail servers at all? Three large ones are tried; one answer is enough.
+    On 5 Dec 2026 port 25 was closed from this connection overnight (the day before, about 25,000 mailboxes had
+    been asked from it). Every address then came back 'unknown', and with --strict-all 372 good companies were
+    marked as skipped before anyone noticed. So: no reachable mail server, no verdicts and no markers."""
+    for host in ('gmail-smtp-in.l.google.com', 'mx1.improvmx.com', 'mx00.ionos.com'):
+        try:
+            socket.create_connection((host, 25), timeout=8).close()
+            return True
+        except OSError:
+            continue
+    return False
+
+
 def main():
     a = sys.argv[1:]
+    if not port_25_open():
+        print('verify: not possible - port 25 is closed from this connection; nothing asked, nothing marked')
+        return
     if '--one' in a:
         print(probe(a[a.index('--one') + 1])); return
     n = int(a[a.index('--next') + 1]) if '--next' in a else 150
