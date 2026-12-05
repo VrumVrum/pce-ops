@@ -76,15 +76,58 @@ def seed(rows_to_seed):
     return len(payload)
 
 
+# Which companies not yet written to go into the send list (5 Dec 2026). The offers of 4 Dec ended at 6.2% bounces
+# against the mail service's 4% limit, and the mailbox check stopped working the same night (port 25 closed from this
+# connection). What the day's 21,365 results say, by the provider of the domain (sponsor_mx.py):
+#   mailbox confirmed by the check: 2.6%   |  not confirmed: Microsoft 3.1%, Google 4.3% (3.0% in western Europe, 5.4% in
+#   the US), own and small hosts 5-11%, no MX 12.6%, Zoho 58.9%
+# So an unconfirmed address is written to only on Microsoft 365, or on Google Workspace outside the US and the UK.
+# Everything else waits in the csv (nothing is marked, nothing is lost) until its mailbox can be confirmed.
+#   --hold-worst-only   hold only Zoho, GoDaddy and domains without an MX record (about 5% bounces expected)
+#   --no-hold           hold nothing
+SAFE_ANY_MARKET = {'microsoft'}
+SAFE_MARKETS = {'google': {'western_europe', 'australia', 'other', 'ireland', 'eastern_europe'}}
+WORST = {'zoho', 'godaddy', 'no_mx'}
+
+
+def may_send(r, verdicts, mx, mode):
+    """-> (True, '') or (False, why it is held)."""
+    e = r['email'].strip().lower()
+    if mode == 'none' or (verdicts.get(e) or {}).get('v') == 'ok':
+        return True, ''
+    c = mx.get(e.split('@')[-1], 'not looked up')
+    if mode == 'worst':
+        return (c not in WORST), c
+    if c in SAFE_ANY_MARKET or r.get('market') in SAFE_MARKETS.get(c, ()):
+        return True, ''
+    return False, c + ('' if c != 'google' else ' (US, UK, south Asia)')
+
+
 def main():
+    import collections
+    import sponsor_mx
     rows = list(csv.DictReader(open(LIST, encoding='utf-8', newline='')))
     fields = list(rows[0].keys())
-    out = [{'name': clean_name(r['name'], r.get('website', '')), 'email': r['email'].strip(), 'market': r['market'], 'topic': r['topic'], 'page_slug': r['page_slug'],
-            'partner_status': r.get('partner_status', '')} for r in rows if r.get('email')]
+    mode = 'none' if '--no-hold' in sys.argv else 'worst' if '--hold-worst-only' in sys.argv else 'safe'
+    verdicts = json.load(open(D + 'sponsor-verify.json', encoding='utf-8')) if os.path.exists(D + 'sponsor-verify.json') else {}
+    mx = {} if mode == 'none' else sponsor_mx.ensure({r['email'].strip().lower().split('@')[-1] for r in rows if r.get('email') and not r.get('sent')})
+    out, held, waiting = [], collections.Counter(), 0
+    for r in rows:
+        if not r.get('email'):
+            continue
+        if not r.get('sent'):
+            ok, why = may_send(r, verdicts, mx, mode)
+            if not ok:
+                held[why] += 1
+                continue
+            waiting += 1
+        out.append({'name': clean_name(r['name'], r.get('website', '')), 'email': r['email'].strip(), 'market': r['market'], 'topic': r['topic'],
+                    'page_slug': r['page_slug'], 'partner_status': r.get('partner_status', '')})
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with io.open(OUT, 'w', encoding='utf-8', newline='\n') as f:
         json.dump(out, f, ensure_ascii=False, indent=0)
     print(f'json: {len(out)} companies with an address -> {OUT}')
+    print(f'not written to yet and in the list: {waiting} | held back, mailbox not confirmed ({sum(held.values())}): {dict(held.most_common())}')
     if '--no-seed' in sys.argv:
         return
     have = markers()
