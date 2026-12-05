@@ -161,11 +161,35 @@ def main():
         print(probe(a[a.index('--one') + 1])); return
     n = int(a[a.index('--next') + 1]) if '--next' in a else 150
     dry = '--dry' in a
+    # --workers N : how many mail servers are asked at once (24 by default). 24 at once, about 25,000 in a day, is
+    # what got port 25 closed on this connection on 4 Dec 2026; after that day the big runs use 6.
+    workers = int(a[a.index('--workers') + 1]) if '--workers' in a else 24
     state = json.load(open(STATE, encoding='utf-8')) if os.path.exists(STATE) else {}
+    if '--from-csv' in a:
+        # Since 5 Dec 2026 the send list holds only confirmed mailboxes (sponsor_export.py), so the companies still
+        # to be asked are not in it: they are taken from the csv, in file order. Verdicts only; no markers are
+        # written, because an unconfirmed address simply never reaches the send list.
+        import csv
+        rows = [r for r in csv.DictReader(open(D + 'sponsor-prospects.csv', encoding='utf-8', newline='')) if r.get('email') and not r.get('sent')]
+        waiting = [r for r in rows if r['email'].strip().lower() not in state]
+        todo = waiting[:n]
+        print(f'in the csv, not written to: {len(rows)} | never asked: {len(waiting)} | asking {len(todo)} now, {workers} at a time')
+        with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
+            results = list(ex.map(lambda r: probe(r['email']), todo))
+        if results and not any(d.isdigit() or d[:1].isdigit() for _v, d in results[:200] if d) and not port_25_open():
+            print('verify: port 25 closed during the run; these answers are not recorded'); return
+        today = datetime.date.today().isoformat()
+        for r, (verdict, detail) in zip(todo, results):
+            state[r['email'].strip().lower()] = {'v': verdict, 'd': detail, 'on': today}
+        print('verify:', ' | '.join(f'{k} {sum(1 for x in results if x[0] == k)}' for k in ('ok', 'dead', 'unknown')))
+        if not dry:
+            with io.open(STATE, 'w', encoding='utf-8', newline='\n') as f:
+                json.dump(state, f, ensure_ascii=False, indent=0, sort_keys=True)
+        return
     queue = cron_order(json.load(open(LIST, encoding='utf-8')), done_addresses())
     todo = [p for p in queue[:n] if p['email'].strip().lower() not in state]
     print(f'queue: {len(queue)} | looking at the next {n} | not asked yet: {len(todo)}')
-    with concurrent.futures.ThreadPoolExecutor(max_workers=24) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
         results = list(ex.map(lambda p: probe(p['email']), todo))
     today = datetime.date.today().isoformat()
     dead = []

@@ -37,3 +37,7 @@ data/sponsor-directory-*.csv
 
 # Provider class of each company domain (sponsor_mx.py): part of the private sponsor lists.
 data/sponsor-mx.json
+
+# Working files of the sponsor waves.
+data/sponsor-wave.log
+data/.sponsor-wave.stop
