@@ -81,9 +81,14 @@ def seed(rows_to_seed):
 # connection). What the day's 21,365 results say, by the provider of the domain (sponsor_mx.py):
 #   mailbox confirmed by the check: 2.6%   |  not confirmed: Microsoft 3.1%, Google 4.3% (3.0% in western Europe, 5.4% in
 #   the US), own and small hosts 5-11%, no MX 12.6%, Zoho 58.9%
-# So an unconfirmed address is written to only on Microsoft 365, or on Google Workspace outside the US and the UK.
-# Everything else waits in the csv (nothing is marked, nothing is lost) until its mailbox can be confirmed.
-#   --hold-worst-only   hold only Zoho, GoDaddy and domains without an MX record (about 5% bounces expected)
+# Those "not confirmed" figures flatter the providers: on 4 Dec the check had already taken the dead mailboxes out
+# before anything was sent. Tried for real on 5 Dec, 150 unconfirmed addresses on Microsoft 365 and on Google outside
+# the US and the UK bounced at 6.7%, and 300 with no selection at all at 6.0%. Without the mailbox check no group
+# stays under the limit.
+# So the default: only a company whose mailbox the check confirmed goes into the send list. Everything else waits in
+# the csv (nothing is marked, nothing is lost) until its mailbox can be confirmed.
+#   --providers         also unconfirmed addresses on Microsoft 365, or on Google outside the US and the UK (about 6-7%)
+#   --hold-worst-only   hold only Zoho, GoDaddy and domains without an MX record (about 6% and more)
 #   --no-hold           hold nothing
 SAFE_ANY_MARKET = {'microsoft'}
 SAFE_MARKETS = {'google': {'western_europe', 'australia', 'other', 'ireland', 'eastern_europe'}}
@@ -96,6 +101,8 @@ def may_send(r, verdicts, mx, mode):
     if mode == 'none' or (verdicts.get(e) or {}).get('v') == 'ok':
         return True, ''
     c = mx.get(e.split('@')[-1], 'not looked up')
+    if mode == 'confirmed':
+        return False, c
     if mode == 'worst':
         return (c not in WORST), c
     if c in SAFE_ANY_MARKET or r.get('market') in SAFE_MARKETS.get(c, ()):
@@ -108,7 +115,7 @@ def main():
     import sponsor_mx
     rows = list(csv.DictReader(open(LIST, encoding='utf-8', newline='')))
     fields = list(rows[0].keys())
-    mode = 'none' if '--no-hold' in sys.argv else 'worst' if '--hold-worst-only' in sys.argv else 'safe'
+    mode = 'none' if '--no-hold' in sys.argv else 'worst' if '--hold-worst-only' in sys.argv else 'safe' if '--providers' in sys.argv else 'confirmed'
     verdicts = json.load(open(D + 'sponsor-verify.json', encoding='utf-8')) if os.path.exists(D + 'sponsor-verify.json') else {}
     mx = {} if mode == 'none' else sponsor_mx.ensure({r['email'].strip().lower().split('@')[-1] for r in rows if r.get('email') and not r.get('sent')})
     out, held, waiting = [], collections.Counter(), 0
