@@ -90,6 +90,7 @@ def seed(rows_to_seed):
 #   --providers         also unconfirmed addresses on Microsoft 365, or on Google outside the US and the UK (about 6-7%)
 #   --hold-worst-only   hold only Zoho, GoDaddy and domains without an MX record (about 6% and more)
 #   --no-hold           hold nothing
+HOLD_PROVIDERS = set(sys.argv[sys.argv.index('--hold-providers') + 1].split(',')) if '--hold-providers' in sys.argv else {'zoho'}
 SAFE_ANY_MARKET = {'microsoft'}
 SAFE_MARKETS = {'google': {'western_europe', 'australia', 'other', 'ireland', 'eastern_europe'}}
 WORST = {'zoho', 'godaddy', 'no_mx'}
@@ -98,9 +99,15 @@ WORST = {'zoho', 'godaddy', 'no_mx'}
 def may_send(r, verdicts, mx, mode):
     """-> (True, '') or (False, why it is held)."""
     e = r['email'].strip().lower()
-    if mode == 'none' or (verdicts.get(e) or {}).get('v') == 'ok':
+    if mode == 'none':
         return True, ''
     c = mx.get(e.split('@')[-1], 'not looked up')
+    if (verdicts.get(e) or {}).get('v') == 'ok':
+        # --hold-providers a,b : a confirmed mailbox still waits when its provider is named here. 5 Dec 2026: of 300
+        # confirmed addresses, the 217 on Google Workspace bounced at 6.0% (hard bounce, no reason given) and the 83
+        # elsewhere not at all; on 4 Dec confirmed Google addresses had bounced at 3.3%, Microsoft at 1.5%. Zoho
+        # accepts the recipient and then rejects the message as content it does not allow.
+        return (c not in HOLD_PROVIDERS), c + ' (confirmed, provider held)'
     if mode == 'confirmed':
         return False, c
     if mode == 'worst':

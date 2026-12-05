@@ -69,7 +69,8 @@ def main():
         asked = re.search(r'asking (\d+) now', v)
         asked = int(asked.group(1)) if asked else 0
         if stopped(): break
-        e = py('sponsor_export.py')
+        hold = sys.argv[sys.argv.index('--hold-providers') + 1] if '--hold-providers' in sys.argv else ''
+        e = py('sponsor_export.py', *(['--hold-providers', hold] if hold else []))
         log('send list: ' + ' | '.join(l.strip()[:230] for l in e.split('\n') if l.startswith(('json:', 'not written to yet'))))
         if 'json:' not in e:
             log('export failed: ' + e.strip()[-300:]); break
