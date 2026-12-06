@@ -90,7 +90,13 @@ def seed(rows_to_seed):
 #   --providers         also unconfirmed addresses on Microsoft 365, or on Google outside the US and the UK (about 6-7%)
 #   --hold-worst-only   hold only Zoho, GoDaddy and domains without an MX record (about 6% and more)
 #   --no-hold           hold nothing
+#   --unconfirmed a,b   also unconfirmed addresses whose provider is one of these (sponsor_mx.py classes). 6 Dec 2026,
+#                       owner: "Cel putin 4 mii pe zi trimise". Of the 3,672 unconfirmed addresses in stock, 3,109 are
+#                       mail servers that do not answer this PC at all (59 of 60 timed out again over IPv4 with a 25 s
+#                       wait), so they cannot be confirmed from here. They go out provider by provider, best first, and
+#                       sponsor_extra.py stops the run when a step bounces above 5% or the day passes 4%.
 HOLD_PROVIDERS = set(sys.argv[sys.argv.index('--hold-providers') + 1].split(',')) if '--hold-providers' in sys.argv else {'zoho'}
+ALSO_UNCONFIRMED = set(sys.argv[sys.argv.index('--unconfirmed') + 1].split(',')) if '--unconfirmed' in sys.argv else set()
 SAFE_ANY_MARKET = {'microsoft'}
 SAFE_MARKETS = {'google': {'western_europe', 'australia', 'other', 'ireland', 'eastern_europe'}}
 WORST = {'zoho', 'godaddy', 'no_mx'}
@@ -108,6 +114,10 @@ def may_send(r, verdicts, mx, mode):
         # elsewhere not at all; on 4 Dec confirmed Google addresses had bounced at 3.3%, Microsoft at 1.5%. Zoho
         # accepts the recipient and then rejects the message as content it does not allow.
         return (c not in HOLD_PROVIDERS), c + ' (confirmed, provider held)'
+    if (verdicts.get(e) or {}).get('v') == 'dead':
+        return False, c + ' (mailbox does not exist)'
+    if c in ALSO_UNCONFIRMED:
+        return True, ''
     if mode == 'confirmed':
         return False, c
     if mode == 'worst':
