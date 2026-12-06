@@ -1,27 +1,20 @@
 {
   "property": "532181981",
-  "generated_utc": "2026-12-05T16:35:31Z",
+  "generated_utc": "2026-12-06T04:35:33Z",
   "channels_7d": [
     {
       "channel": "Direct",
-      "sessions": "2394",
+      "sessions": "2404",
       "users": "2265",
-      "engagementRate": "0.36131996658312449",
-      "avgDuration": "38.680660460317455"
+      "engagementRate": "0.36647254575707155",
+      "avgDuration": "48.53004870881864"
     },
     {
       "channel": "Organic Search",
       "sessions": "117",
       "users": "104",
       "engagementRate": "0.41880341880341881",
-      "avgDuration": "77.050197487179474"
-    },
-    {
-      "channel": "Unassigned",
-      "sessions": "56",
-      "users": "56",
-      "engagementRate": "0",
-      "avgDuration": "74.076899035714291"
+      "avgDuration": "92.307438008547"
     },
     {
       "channel": "Email",
@@ -34,8 +27,15 @@
       "channel": "Referral",
       "sessions": "23",
       "users": "20",
-      "engagementRate": "0.391304347826087",
-      "avgDuration": "41.519171347826088"
+      "engagementRate": "0.47826086956521741",
+      "avgDuration": "182.07783604347827"
+    },
+    {
+      "channel": "Unassigned",
+      "sessions": "21",
+      "users": "21",
+      "engagementRate": "0",
+      "avgDuration": "105.88529561904761"
     },
     {
       "channel": "AI Assistant",
@@ -48,17 +48,17 @@
   "channels_28d": [
     {
       "channel": "Direct",
-      "sessions": "3872",
+      "sessions": "3935",
       "users": "3711",
-      "engagementRate": "0.33367768595041325",
-      "avgDuration": "41.288765828770657"
+      "engagementRate": "0.33367217280813216",
+      "avgDuration": "46.7432877364676"
     },
     {
       "channel": "Organic Search",
       "sessions": "346",
       "users": "283",
       "engagementRate": "0.46820809248554912",
-      "avgDuration": "106.57024175722543"
+      "avgDuration": "111.72948204913294"
     },
     {
       "channel": "Email",
@@ -68,25 +68,25 @@
       "avgDuration": "5.9062920744680856"
     },
     {
-      "channel": "Unassigned",
-      "sessions": "66",
-      "users": "66",
-      "engagementRate": "0.045454545454545456",
-      "avgDuration": "106.34564918181819"
-    },
-    {
       "channel": "Referral",
       "sessions": "36",
       "users": "29",
-      "engagementRate": "0.44444444444444442",
-      "avgDuration": "49.096477444444446"
+      "engagementRate": "0.5",
+      "avgDuration": "138.89784655555556"
+    },
+    {
+      "channel": "Unassigned",
+      "sessions": "31",
+      "users": "31",
+      "engagementRate": "0.0967741935483871",
+      "avgDuration": "164.32573251612902"
     },
     {
       "channel": "AI Assistant",
       "sessions": "29",
       "users": "25",
       "engagementRate": "0.68965517241379315",
-      "avgDuration": "164.51244206896556"
+      "avgDuration": "164.51244206896553"
     },
     {
       "channel": "Organic Social",
@@ -122,8 +122,8 @@
   "top_sources_28d": [
     {
       "source": "(direct)",
-      "sessions": "3872",
-      "engagementRate": "0.33367768595041325"
+      "sessions": "3935",
+      "engagementRate": "0.33367217280813216"
     },
     {
       "source": "google",
@@ -142,7 +142,7 @@
     },
     {
       "source": "(not set)",
-      "sessions": "59",
+      "sessions": "24",
       "engagementRate": "0"
     },
     {
@@ -168,7 +168,7 @@
     {
       "source": "mail.google.com",
       "sessions": "8",
-      "engagementRate": "0.5"
+      "engagementRate": "0.625"
     },
     {
       "source": "scopebit.eu",
@@ -296,8 +296,8 @@
   "top_landing_28d": [
     {
       "landing": "/",
-      "sessions": "548",
-      "engagementRate": "0.46715328467153283"
+      "sessions": "546",
+      "engagementRate": "0.46886446886446886"
     },
     {
       "landing": "/?subject=hafhcfdevcf",
@@ -306,18 +306,18 @@
     },
     {
       "landing": "/blog/klaviyo-cost-2026",
-      "sessions": "219",
-      "engagementRate": "0.48401826484018262"
-    },
-    {
-      "landing": "/calculator",
-      "sessions": "99",
-      "engagementRate": "0.46464646464646464"
+      "sessions": "218",
+      "engagementRate": "0.50458715596330272"
     },
     {
       "landing": "(not set)",
+      "sessions": "142",
+      "engagementRate": "0.035211267605633804"
+    },
+    {
+      "landing": "/calculator",
       "sessions": "97",
-      "engagementRate": "0.051546391752577317"
+      "engagementRate": "0.4845360824742268"
     },
     {
       "landing": "/blog/Y3JtLWNvc3",
@@ -330,11 +330,6 @@
       "engagementRate": "0.32051282051282054"
     },
     {
-      "landing": "",
-      "sessions": "70",
-      "engagementRate": "0"
-    },
-    {
       "landing": "/blog/ZXJwLWNvc3",
       "sessions": "65",
       "engagementRate": "0.015384615384615385"
@@ -342,7 +337,7 @@
     {
       "landing": "/blog/crm-cost-calculator",
       "sessions": "56",
-      "engagementRate": "0.44642857142857145"
+      "engagementRate": "0.48214285714285715"
     },
     {
       "landing": "/blog/c2hvcGlmeS",
@@ -372,12 +367,12 @@
     {
       "landing": "/blog/webflow-vs-framer-cost-2026",
       "sessions": "37",
-      "engagementRate": "0.45945945945945948"
+      "engagementRate": "0.48648648648648651"
     },
     {
       "landing": "/blog/webflow-website-cost-calculator",
       "sessions": "35",
-      "engagementRate": "0.5714285714285714"
+      "engagementRate": "0.6"
     },
     {
       "landing": "/blog/ZWNvbW1lcm",
@@ -392,7 +387,12 @@
     {
       "landing": "/blog/webflow-vs-wordpress-cost-2026",
       "sessions": "33",
-      "engagementRate": "0.27272727272727271"
+      "engagementRate": "0.30303030303030304"
+    },
+    {
+      "landing": "/rate-database",
+      "sessions": "29",
+      "engagementRate": "0.27586206896551724"
     }
   ],
   "ai_wow_alerts": [
