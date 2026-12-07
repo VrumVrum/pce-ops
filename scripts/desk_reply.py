@@ -44,8 +44,10 @@ if not subj.lower().startswith('re:'):
     subj = 'Re: ' + subj
 entries = [json.loads(l) for l in open(THREADS, encoding='utf-8') if l.strip()]
 mine = [e for e in entries if e.get('company_key') == dom]
-if any(e.get('dir') == 'out' and e.get('in_reply_to') == mid for e in mine):
-    sys.exit('this message was already answered; nothing sent')
+# --again: a reminder on a message that already has an answer (one follow-up to a company that received the
+# price and went silent). Without it a second message on the same inbound is refused, so nothing goes out twice.
+if '--again' not in a and any(e.get('dir') == 'out' and e.get('in_reply_to') == mid for e in mine):
+    sys.exit('this message was already answered; nothing sent (a reminder needs --again)')
 company = get('--company') or (mine[0].get('company') if mine else dom)
 slug = get('--slug') or (mine[0].get('page_slug') if mine else '')
 print('to:', to, '| subject:', subj, '| answering the message of', hit['Date'], '| company:', company)

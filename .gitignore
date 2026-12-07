@@ -42,3 +42,9 @@ data/sponsor-mx.json
 data/sponsor-wave.log
 data/.sponsor-wave.stop
 data/.sponsor-wave.lock
+
+# What outreach_sync.py has already read (delivery state of each message, visits in the click log), so it does
+# not ask again on every run; and its lock.
+data/outreach-delivery-cache.json
+data/outreach-hits-cache.json
+data/.outreach-sync.lock
