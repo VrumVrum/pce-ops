@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T08:02:00.213Z",
+  "generated_utc": "2026-12-07T16:36:30.333Z",
   "passed": 15,
   "total": 15,
   "all_green": true,
@@ -7,7 +7,7 @@
     {
       "name": "load /",
       "ok": true,
-      "detail": "HTTP 200, 10850 chars, 0 JS err"
+      "detail": "HTTP 200, 10846 chars, 0 JS err"
     },
     {
       "name": "load /calculator",
