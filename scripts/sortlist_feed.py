@@ -5,6 +5,7 @@
 #                                                    data/sponsor-prospects-dev-country.csv, first the ones already
 #                                                    fetched and left out by the old 250-per-page cap, then new pages
 #   python scripts/sortlist_feed.py <plan> [...]     the original goal-driven run (small, big, software, europe)
+#   python scripts/sortlist_feed.py --products       agencies listed for one named product, into the partner file
 #
 # Owner, 4 Dec 2026: "Trimite 300 acum. Zilnic" - the whole list went out that day, so 300 a day needs new companies
 # every day. After this: sponsor_prospects.py (addresses), sponsor_export.py (send list) and a deploy.
@@ -325,7 +326,78 @@ def daily(n):
         keep()
     print(f"sortlist feed: {written + fetched} companies added ({written} from pages already read, {fetched} from new pages)", flush=True)
 
+# ---- product listings ----------------------------------------------------------
+# Sortlist also lists agencies by the product they work with ("HubSpot integration", "Odoo ERP"). Those go to the
+# product-partner file (data/sponsor-directory-bulk.csv), which sponsor_prospects.py deals across the articles about
+# that product, and not to a country calculator. Added on 7 Dec 2026, when the general listings had all been read.
+#
+#   python scripts/sortlist_feed.py --products      reads every listing below to its last page; a rerun continues
+PRODUCTS = {
+    "hubspot": ["hubspot-integration"], "salesforce": ["salesforce-consulting", "salesforce-integration"], "zoho": ["zoho-crm-consulting"],
+    "dynamics": ["microsoft-dynamics-crm-consulting"], "odoo": ["odoo-erp", "odoo-crm"], "sap": ["sap-implementation"],
+    "netsuite": ["netsuite-consulting"], "drupal": ["drupal-development"], "wix": ["wix-development"],
+    "bigcommerce": ["bigcommerce-development"], "webflow": ["webflow-development"], "magento": ["magento-development"],
+}
+BULK = lib.DATA + "/sponsor-directory-bulk.csv"
+
+def products():
+    if os.path.exists(STOP): raise SystemExit("STOP marker present: " + open(STOP).read())
+    import csv
+    state = load_state()
+    general = lib.read_out()[0]      # companies the general feed wrote: they keep the page they were given there
+    mine, total = set(), {}
+    f = open(BULK, "a", encoding="utf-8", newline="")
+    w = csv.writer(f)
+    try:
+        for vendor, listings in PRODUCTS.items():
+            for listing in listings:
+                key = "com|" + listing
+                if listing not in SM["com"]:
+                    print(f"[{vendor}] {listing}: not in the public sitemap, skipped", flush=True); continue
+                st = state.setdefault(key, {"page": 0})
+                while not st.get("done"):
+                    n = st["page"] + 1
+                    url, pp = fetch(key, n)
+                    time.sleep(PAUSE)
+                    if pp is None:
+                        st["done"] = True; save_state(state); break
+                    ags, records = parse(pp, url)
+                    cand = []
+                    for a in ags:
+                        h, _why = lib.pre_filter(a["name"], a["website"])   # name, own site, not already held by the sponsor lane
+                        if not h: continue
+                        k = lib.domain_key(h)
+                        if k in general or lib.reg_domain(k) in general or k in mine: continue
+                        cand.append((h, a))
+                    res = lib.dns_check([h for h, _ in cand])
+                    rows = []
+                    for h, a in cand:
+                        good = res.get(h)
+                        if not good: continue
+                        k = lib.domain_key(good)
+                        if k in mine or k in general or lib.is_known(good): continue
+                        mine.update((k, lib.domain_key(h)))
+                        parts = [p.strip() for p in (a["address"] or "").split(",")]
+                        country = lib.norm_country(parts[-1]) if parts and parts[-1] else ""
+                        rows.append([vendor, lib.clean_name(a["name"]), "https://" + good, "", country, url])
+                    w.writerows(rows); f.flush()
+                    total[vendor] = total.get(vendor, 0) + len(rows)
+                    st["page"] = n; st["records"] = records
+                    last = max(1, math.ceil(records / 20)) if records else 1
+                    print(f"[{vendor}] {listing} p{n}/{last} agencies={len(ags)} new={len(rows)}", flush=True)
+                    if n >= last or not ags: st["done"] = True
+                    save_state(state)
+    except Stop as e:
+        print("STOPPED on bot wall / rate limit:", e, flush=True)
+    finally:
+        f.close(); lib.dns_save(); save_state(state)
+    print("product listings: " + (", ".join(f"{v} {n}" for v, n in total.items()) or "nothing new")
+          + f" | {sum(total.values())} companies added to the partner file", flush=True)
+
 if __name__ == "__main__":
+    if "--products" in sys.argv:
+        products()
+        raise SystemExit(0)
     if "--daily" in sys.argv:
         daily(int(sys.argv[sys.argv.index("--daily") + 1]))
         raise SystemExit(0)

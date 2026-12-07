@@ -41,7 +41,7 @@ VENDOR_PAGES = {  # every article about the product; bulk partners are dealt acr
     'webflow': ['webflow-website-cost-2026', 'webflow-website-cost-calculator', 'webflow-vs-wordpress-cost-2026', 'webflow-vs-framer-cost-2026'],
     'framer': ['framer-website-cost-2026', 'webflow-vs-framer-cost-2026'],
     'klaviyo': ['mailchimp-vs-klaviyo-cost-2026'],
-    'mailchimp': ['mailchimp-cost-2026', 'mailchimp-vs-klaviyo-cost-2026'],
+    'mailchimp': ['mailchimp-vs-klaviyo-cost-2026'],   # mailchimp-cost-2026 was sold on 4 Dec 2026: nobody is offered it any more
     'notion': ['notion-cost-2026', 'notion-vs-wordpress-cost-2026'],
     # 4 Dec 2026: the directories harvested that day (HubSpot, BigCommerce, Magento, WooCommerce, Wix, Squarespace)
     'hubspot': ['hubspot-cost-2026', 'crm-cost-calculator'],
@@ -50,7 +50,21 @@ VENDOR_PAGES = {  # every article about the product; bulk partners are dealt acr
     'woocommerce': ['woocommerce-vs-shopify-cost-2026', 'woocommerce-dropshipping-cost-2026', 'woocommerce-fee-calculator'],
     'wix': ['wix-website-cost-calculator', 'squarespace-vs-wix-cost-2026', 'wix-fee-calculator'],
     'squarespace': ['squarespace-website-cost-calculator', 'squarespace-vs-wix-cost-2026', 'squarespace-fee-calculator'],
+    'odoo': ['erp-cost-calculator', 'crm-cost-calculator'],
+    'wpengine': ['wp-engine-cost-2026', 'wordpress-membership-site-cost-2026'],
 }
+# Products added on 7 Dec 2026. Most have no article of their own: their specialists are offered the calculator
+# their clients use, and the topic of the offer is that page's own wording (sponsor-page-wording.json). Kept apart
+# from VENDOR_PAGE because that table is also matched against page slugs as plain text, and "sap" is part of other
+# words. Stripe has one page here: the Stripe vs PayPal fees article has no offer wording yet.
+LISTED_PAGE = {
+    'salesforce': ('Salesforce', 'crm-cost-calculator'), 'zoho': ('Zoho', 'crm-cost-calculator'), 'dynamics': ('Microsoft Dynamics', 'crm-cost-calculator'),
+    'odoo': ('Odoo', 'erp-cost-calculator'), 'sap': ('SAP', 'erp-cost-calculator'), 'netsuite': ('NetSuite', 'erp-cost-calculator'),
+    'drupal': ('Drupal', 'wordpress-vs-drupal-cost-2026'), 'stripe': ('Stripe', 'stripe-integration-cost-2026'),
+    'wpengine': ('WP Engine', 'wp-engine-cost-2026'),
+}
+# What the site of a company taken from a product listing may say about itself instead of "agency".
+PRODUCT_SITE = re.compile(r'(?i)\b(crm|erp|partners?|integrat\w*|implement\w*|salesforce|hubspot|zoho|dynamics|odoo|sap|netsuite|drupal|wix|bigcommerce|webflow|magento)\b')
 SLUG_TOPIC = {'seo-services-cost-2026': 'SEO services', 'content-marketing-cost-2026': 'content marketing', 'calendly-cost-2026': 'Calendly',
               'chatbot-development-cost-2026': 'chatbot development', 'headless-commerce-cost-2026': 'headless commerce',
               'wp-engine-cost-2026': 'WP Engine', 'website-hosting-cost-2026': 'website hosting', 'wordpress-migration-cost-2026': 'WordPress migration',
@@ -231,19 +245,25 @@ def main():
         for r in bulk_rows:
             dom = domain(r.get('website') or '')
             v = (r.get('vendor') or '').strip().lower()
-            if not dom or v not in VENDOR_PAGE or dom in items or dom in have or 'stickydigital' in dom:
+            vp = VENDOR_PAGE.get(v) or LISTED_PAGE.get(v)
+            if not dom or not vp or dom in items or dom in have or 'stickydigital' in dom:
                 continue
             if 'freelanc' in (r.get('tier') or '').lower():
                 continue
-            lab = VENDOR_PAGE[v][0]
-            pages = VENDOR_PAGES.get(v) or [VENDOR_PAGE[v][1]]
+            lab = vp[0]
+            pages = VENDOR_PAGES.get(v) or [vp[1]]
             slug = pages[turn.get(v, 0) % len(pages)]
             turn[v] = turn.get(v, 0) + 1
             tier = (r.get('tier') or '').strip()
+            # A row from a general directory's product listing is a company listed for that product, not a partner in
+            # the vendor's own programme: it is recorded as such, and its own site has to bear the listing out.
+            listed = 'sortlist.' in (r.get('source_url') or '')
             # the topic is what the reader of THAT article is pricing (a CRM, not HubSpot, on the CRM calculator)
-            items[dom] = {'dom': dom, 'name': (r.get('company') or '').strip(), 'website': 'https://' + dom, 'topic': SLUG_TOPIC.get(slug, lab) if slug == 'crm-cost-calculator' else lab, 'page_slug': slug,
-                          'partner_status': (f'{lab} {tier} partner' if tier else f'{lab} partner'), 'email': '', 'found_at': '',
-                          'country': (r.get('country') or '').strip()}
+            topic = (PAGE_TOPIC.get(slug) or lab) if v in LISTED_PAGE else (SLUG_TOPIC.get(slug, lab) if slug == 'crm-cost-calculator' else lab)
+            items[dom] = {'dom': dom, 'name': (r.get('company') or '').strip(), 'website': 'https://' + dom, 'topic': topic, 'page_slug': slug,
+                          'partner_status': (f'{lab} agency (Sortlist listing)' if listed else f'{lab} {tier} partner' if tier else f'{lab} partner'),
+                          'email': '', 'found_at': '', 'country': (r.get('country') or '').strip(),
+                          'must_be_agency': listed, 'product': True}
     todo = [it for it in items.values() if it['dom'] not in cache][:max_fetch]
     # --tail N: only the last N of the list. A second run can work from the end while a long first run is still
     # going from the start, so part of a big list reaches the send queue before the whole search is over.
@@ -266,7 +286,8 @@ def main():
         c = cache.get(dom)
         if not c or dom in have_now:
             continue
-        if it.get('must_be_agency') and (not AGENCY.search(c.get('what', '')) or NOT_AGENCY.search(dom)):
+        what = c.get('what', '')
+        if it.get('must_be_agency') and (not (AGENCY.search(what) or (it.get('product') and PRODUCT_SITE.search(what))) or NOT_AGENCY.search(dom)):
             not_agency += 1
             continue
         added += 1
