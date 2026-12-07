@@ -1,34 +1,34 @@
 {
   "property": "532181981",
-  "generated_utc": "2026-12-06T16:35:34Z",
+  "generated_utc": "2026-12-07T07:55:19Z",
   "channels_7d": [
     {
       "channel": "Direct",
-      "sessions": "2757",
+      "sessions": "2755",
       "users": "2592",
-      "engagementRate": "0.36561479869423286",
-      "avgDuration": "45.072493636561482"
+      "engagementRate": "0.3662431941923775",
+      "avgDuration": "45.964647076225049"
     },
     {
       "channel": "Organic Search",
       "sessions": "123",
       "users": "104",
-      "engagementRate": "0.4065040650406504",
-      "avgDuration": "88.082083146341461"
-    },
-    {
-      "channel": "Unassigned",
-      "sessions": "31",
-      "users": "31",
-      "engagementRate": "0",
-      "avgDuration": "82.173117935483859"
+      "engagementRate": "0.41463414634146339",
+      "avgDuration": "101.4631319593496"
     },
     {
       "channel": "Referral",
       "sessions": "27",
       "users": "22",
       "engagementRate": "0.44444444444444442",
-      "avgDuration": "158.55931181481483"
+      "avgDuration": "158.55931181481481"
+    },
+    {
+      "channel": "Unassigned",
+      "sessions": "25",
+      "users": "25",
+      "engagementRate": "0",
+      "avgDuration": "90.41585076"
     },
     {
       "channel": "Email",
@@ -48,17 +48,17 @@
   "channels_28d": [
     {
       "channel": "Direct",
-      "sessions": "4170",
+      "sessions": "4227",
       "users": "3976",
-      "engagementRate": "0.34388489208633094",
-      "avgDuration": "46.024780598800959"
+      "engagementRate": "0.33972084220487342",
+      "avgDuration": "45.964294496333096"
     },
     {
       "channel": "Organic Search",
-      "sessions": "356",
+      "sessions": "357",
       "users": "290",
-      "engagementRate": "0.4691011235955056",
-      "avgDuration": "110.75310461516854"
+      "engagementRate": "0.47058823529411764",
+      "avgDuration": "115.0531491512605"
     },
     {
       "channel": "Email",
@@ -68,18 +68,18 @@
       "avgDuration": "5.9062920744680856"
     },
     {
-      "channel": "Unassigned",
-      "sessions": "41",
-      "users": "41",
-      "engagementRate": "0.073170731707317069",
-      "avgDuration": "132.14324770731707"
-    },
-    {
       "channel": "Referral",
       "sessions": "39",
       "users": "30",
       "engagementRate": "0.48717948717948717",
-      "avgDuration": "130.60599143589747"
+      "avgDuration": "130.60599143589744"
+    },
+    {
+      "channel": "Unassigned",
+      "sessions": "35",
+      "users": "35",
+      "engagementRate": "0.085714285714285715",
+      "avgDuration": "146.59722197142855"
     },
     {
       "channel": "AI Assistant",
@@ -122,13 +122,13 @@
   "top_sources_28d": [
     {
       "source": "(direct)",
-      "sessions": "4170",
-      "engagementRate": "0.34388489208633094"
+      "sessions": "4227",
+      "engagementRate": "0.33972084220487342"
     },
     {
       "source": "google",
       "sessions": "268",
-      "engagementRate": "0.503731343283582"
+      "engagementRate": "0.5074626865671642"
     },
     {
       "source": "drip",
@@ -142,7 +142,7 @@
     },
     {
       "source": "(not set)",
-      "sessions": "34",
+      "sessions": "28",
       "engagementRate": "0"
     },
     {
@@ -296,23 +296,23 @@
   "top_landing_28d": [
     {
       "landing": "/",
-      "sessions": "631",
-      "engagementRate": "0.45800316957210774"
+      "sessions": "626",
+      "engagementRate": "0.46166134185303515"
     },
     {
       "landing": "/?subject=hafhcfdevcf",
-      "sessions": "423",
-      "engagementRate": "0.39007092198581561"
+      "sessions": "422",
+      "engagementRate": "0.39099526066350709"
     },
     {
       "landing": "/blog/klaviyo-cost-2026",
       "sessions": "239",
-      "engagementRate": "0.49372384937238495"
+      "engagementRate": "0.497907949790795"
     },
     {
       "landing": "(not set)",
-      "sessions": "140",
-      "engagementRate": "0.035714285714285712"
+      "sessions": "154",
+      "engagementRate": "0.032467532467532464"
     },
     {
       "landing": "/calculator",

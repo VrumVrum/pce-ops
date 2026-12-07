@@ -1,0 +1,19 @@
+2026-12-06 18:51:52  start: waves of 1500, 6 mail servers at a time, sending in steps of 300 (pid 15220)
+2026-12-06 19:43:15  feed: sortlist feed: 6043 companies added (0 from pages already read, 6043 from new pages)
+2026-12-06 20:15:07  addresses: {"rows": 47684, "added": 3652, "added_with_email": 2623, "unsent_with_email_by_market": {"us": 2779, "uk": 942, "australia": 87, "western_europe": 2599, "south_asia": 147, "other": 62, "eastern_europe": 24, "ireland": 9}}
+2026-12-06 20:18:17  addresses, second search: done: 1029 looked at, 210 addresses found | addresses written into the list: 210 | companies with an address now: 34219
+2026-12-06 20:51:28  wave 1 mailbox check: in the csv, not written to: 6859 | never asked: 2823 | asking 1500 now, 6 at a time | verify: ok 831 | dead 21 | unknown 648
+2026-12-06 20:55:46  send list: json: 28475 companies with an address -> C:\Users\Flo\Downloads\scopebit\src\data\sponsor-prospects.json | not written to yet and in the list: 1115 | held back, mailbox not confirmed (5744): {'own': 1551, 'other_host': 1319, 'eu_host': 567, 'google': 509, 'zoho': 426, 'microsoft': 256, 'not looked up': 244, 'google (mailbox does not ex
+2026-12-06 20:55:49  send list pushed
+2026-12-06 20:57:23  live queue: 830
+2026-12-06 21:07:56  sent: round: sent 300 (today 3015) | verify: done beforehand | today at the mail service: 3015 offers, 87 bounced = 2.9%, 0 marked as spam, 0 failed | this step: 4 of 300 bounced = 1.3% | last stop: daily cap | round: sent 230 (today 3245) | verify: done beforehand | today at the mail service: 3245 offers, 90 bounced = 2.8%, 0 marked as spam, 0 failed | this step: 3 of 230 bounced = 1.3% | last stop: - | done: 830 extra sent, 3245 today
+2026-12-06 21:35:59  wave 2 mailbox check: in the csv, not written to: 6849 | never asked: 1322 | asking 1322 now, 6 at a time | verify: ok 838 | dead 15 | unknown 469
+2026-12-06 21:36:44  send list: json: 29316 companies with an address -> C:\Users\Flo\Downloads\scopebit\src\data\sponsor-prospects.json | not written to yet and in the list: 1946 | held back, mailbox not confirmed (4903): {'own': 1553, 'other_host': 1312, 'eu_host': 549, 'zoho': 428, 'google (mailbox does not exist)': 221, 'no_mx': 142, 'microsoft (mailbox does not 
+2026-12-06 21:36:48  send list pushed
+2026-12-06 21:38:24  live queue: 838
+2026-12-06 21:49:17  sent: round: sent 300 (today 3845) | verify: done beforehand | today at the mail service: 3845 offers, 101 bounced = 2.6%, 0 marked as spam, 0 failed | this step: 5 of 300 bounced = 1.7% | last stop: daily cap | round: sent 238 (today 4083) | verify: done beforehand | today at the mail service: 4083 offers, 104 bounced = 2.5%, 0 marked as spam, 0 failed | this step: 3 of 238 bounced = 1.3% | last stop: - | done: 838 extra sent, 4083 today
+2026-12-06 21:49:18  wave 3 mailbox check: in the csv, not written to: 6019 | never asked: 0 | asking 0 now, 6 at a time | verify: ok 0 | dead 0 | unknown 0
+2026-12-06 21:49:51  send list: json: 29316 companies with an address -> C:\Users\Flo\Downloads\scopebit\src\data\sponsor-prospects.json | not written to yet and in the list: 1116 | held back, mailbox not confirmed (4903): {'own': 1553, 'other_host': 1314, 'eu_host': 550, 'zoho': 428, 'google (mailbox does not exist)': 221, 'no_mx': 148, 'microsoft (mailbox does not 
+2026-12-06 21:49:59  live queue: 0
+2026-12-06 21:50:00  nobody left to ask: done
+2026-12-06 21:50:00  end
