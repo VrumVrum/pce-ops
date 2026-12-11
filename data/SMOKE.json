@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-11T08:41:34.031Z",
-  "passed": 11,
+  "generated_utc": "2026-12-11T16:36:27.047Z",
+  "passed": 15,
   "total": 15,
-  "all_green": false,
+  "all_green": true,
   "checks": [
     {
       "name": "load /",
@@ -46,18 +46,18 @@
     },
     {
       "name": "mobile menu iPhone SE /",
-      "ok": false,
-      "detail": "drawer=false links=14"
+      "ok": true,
+      "detail": "drawer=true links=14"
     },
     {
       "name": "mobile menu iPhone SE /calculator",
-      "ok": false,
-      "detail": "drawer=false links=14"
+      "ok": true,
+      "detail": "drawer=true links=14"
     },
     {
       "name": "mobile menu iPhone SE /cost/industry/dentist",
-      "ok": false,
-      "detail": "drawer=false links=14"
+      "ok": true,
+      "detail": "drawer=true links=14"
     },
     {
       "name": "mobile menu iPhone 14 /",
@@ -66,8 +66,8 @@
     },
     {
       "name": "mobile menu iPhone 14 /calculator",
-      "ok": false,
-      "detail": "drawer=false links=14"
+      "ok": true,
+      "detail": "drawer=true links=14"
     },
     {
       "name": "mobile menu iPhone 14 /cost/industry/dentist",
