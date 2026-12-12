@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T05:39:50.973216Z",
+  "generated_utc": "2026-12-12T16:35:15.450119Z",
   "note": "REAL numbers pulled by the desktop for the blind cloud loop. See docs/OS/ledger/KPIS.md for interpretation.",
   "gsc": {
     "generated": "2026-12-12",
@@ -72,12 +72,12 @@
     "citation_floor_alerts": []
   },
   "supabase": {
-    "leads_total": 35796,
+    "leads_total": 35798,
     "leads_by_context": {
-      "unsub": 24,
-      "sys:lastrun": 4,
+      "sys:lastrun": 5,
+      "unsub": 25,
       "quotes": 2,
-      "sponsor-offer": 970
+      "sponsor-offer": 968
     },
     "real_human_leads": 2,
     "api_keys": 0,
@@ -91,28 +91,28 @@
     "real_human_leads_note": "real_human_leads (2) is the ORIGINAL field and still counts every lead-context row regardless of who sent it. real_human_leads_strict (2) additionally drops every row whose user_agent is shared across >=5 distinct ip_hash values, i.e. a bot fleet. 0.0% of the headline was that fleet. Quote the strict number as the conversion KPI; the gross number is kept only so the two can be compared over time.",
     "build_intent_count": 0,
     "drip_stages": {
-      "sponsor-offer": 970,
-      "sys:lastrun": 4
+      "sponsor-offer": 968,
+      "sys:lastrun": 5
     },
     "affiliate_clicks": {
-      "total": 450,
+      "total": 454,
       "last7d": 44,
       "by_slug": {
-        "fiverr": 252,
-        "shopify": 133,
+        "fiverr": 254,
+        "shopify": 135,
         "wix": 59,
         "hostinger": 6
       },
-      "rows_before_bot_filter": 544,
+      "rows_before_bot_filter": 548,
       "excluded_by_is_bot_flag": 94,
       "residual_bot_ua_after_filter": 0,
-      "distinct_ip_hashes": 406,
-      "ip_hash_coverage_pct": 88.6,
-      "note": "user_ip_hash is NULL on 62 of 544 rows (89% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 94 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
+      "distinct_ip_hashes": 409,
+      "ip_hash_coverage_pct": 88.7,
+      "note": "user_ip_hash is NULL on 62 of 548 rows (89% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 94 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
     },
     "scopebit_clicks": {
       "total": 27,
-      "last7d": 6,
+      "last7d": 4,
       "last28d": 27,
       "by_placement": {
         "footer": 25,
