@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-14T14:31:55.334087Z",
+  "generated_utc": "2026-12-14T16:35:15.156546Z",
   "note": "REAL numbers pulled by the desktop for the blind cloud loop. See docs/OS/ledger/KPIS.md for interpretation.",
   "gsc": {
     "generated": "2026-12-14",
@@ -85,7 +85,7 @@
     "bot_lead_share": 0.0,
     "bot_leads": 0,
     "last_strict_human_lead_utc": "2026-12-10T07:04:49",
-    "real_human_leads_strict_7d": 2,
+    "real_human_leads_strict_7d": 1,
     "real_human_leads_strict_28d": 2,
     "bot_lead_fleets": [],
     "real_human_leads_note": "real_human_leads (2) is the ORIGINAL field and still counts every lead-context row regardless of who sent it. real_human_leads_strict (2) additionally drops every row whose user_agent is shared across >=5 distinct ip_hash values, i.e. a bot fleet. 0.0% of the headline was that fleet. Quote the strict number as the conversion KPI; the gross number is kept only so the two can be compared over time.",
@@ -103,12 +103,12 @@
         "wix": 59,
         "hostinger": 6
       },
-      "rows_before_bot_filter": 563,
-      "excluded_by_is_bot_flag": 94,
+      "rows_before_bot_filter": 565,
+      "excluded_by_is_bot_flag": 96,
       "residual_bot_ua_after_filter": 0,
-      "distinct_ip_hashes": 420,
+      "distinct_ip_hashes": 422,
       "ip_hash_coverage_pct": 89.0,
-      "note": "user_ip_hash is NULL on 62 of 563 rows (89% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 94 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
+      "note": "user_ip_hash is NULL on 62 of 565 rows (89% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 96 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
     },
     "scopebit_clicks": {
       "total": 27,
