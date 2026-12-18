@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T04:35:36Z",
+ "generated_utc": "2026-12-18T16:35:56Z",
  "site": "sc-domain:projectcostestimator.com",
  "method": {
   "source": "git history of data/gsc_dump.json in this repo (git-scraping)",
@@ -15,36 +15,36 @@
  "history": {
   "snapshots_used": [
    {
-    "sha": "36cff398acfc",
-    "generated": "2026-12-17"
+    "sha": "f7ede20e7f56",
+    "generated": "2026-12-18"
    },
    {
     "sha": "d7dcfb99f466",
     "generated": "2026-12-11"
    },
    {
-    "sha": "8fbba80bc8fd",
-    "generated": "2026-12-03"
+    "sha": "ae4499cb3156",
+    "generated": "2026-12-04"
    },
    {
-    "sha": "884a7a5c0543",
-    "generated": "2026-11-26"
+    "sha": "d9706cbf2246",
+    "generated": "2026-11-27"
    },
    {
-    "sha": "b6604cf4723f",
-    "generated": "2026-11-19"
+    "sha": "0a308c3fc656",
+    "generated": "2026-11-20"
    },
    {
-    "sha": "9b101134fe70",
-    "generated": "2026-11-12"
+    "sha": "1d754fe2fc9a",
+    "generated": "2026-11-13"
    },
    {
-    "sha": "80cfe020b60d",
-    "generated": "2026-11-05"
+    "sha": "74b9330fd8bd",
+    "generated": "2026-11-06"
    },
    {
-    "sha": "00997adeba9c",
-    "generated": "2026-10-29"
+    "sha": "43c1392526df",
+    "generated": "2026-10-30"
    }
   ],
   "span_days": 49
@@ -52,103 +52,103 @@
  "refit_candidates": [
   {
    "page": "https://projectcostestimator.com/woocommerce-website-cost",
-   "impressions_28d": 12576,
-   "position": 9.2,
+   "impressions_28d": 13985,
+   "position": 9.1,
    "ctr_pct": 0.02,
    "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 29.8
+   "headroom_clicks_28d_at_clean_ctr": 33.1
   },
   {
    "page": "https://projectcostestimator.com/web-app-development-cost",
-   "impressions_28d": 12455,
-   "position": 7.8,
-   "ctr_pct": 0.03,
+   "impressions_28d": 12767,
+   "position": 7.7,
+   "ctr_pct": 0.05,
    "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 28.3
+   "headroom_clicks_28d_at_clean_ctr": 26.4
   },
   {
    "page": "https://projectcostestimator.com/landing-page-cost",
-   "impressions_28d": 9822,
-   "position": 7.9,
+   "impressions_28d": 10455,
+   "position": 7.7,
    "ctr_pct": 0.05,
    "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 20.3
+   "headroom_clicks_28d_at_clean_ctr": 21.6
   },
   {
    "page": "https://projectcostestimator.com/freelance-website-cost",
-   "impressions_28d": 6140,
-   "position": 13.9,
-   "ctr_pct": 0.23,
+   "impressions_28d": 6291,
+   "position": 14.1,
+   "ctr_pct": 0.24,
    "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 1.7
+   "headroom_clicks_28d_at_clean_ctr": 1.1
   },
   {
    "page": "https://projectcostestimator.com/cost/wordpress/australia",
-   "impressions_28d": 3444,
-   "position": 11.2,
+   "impressions_28d": 3503,
+   "position": 11.1,
    "ctr_pct": 0.06,
    "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 6.8
+   "headroom_clicks_28d_at_clean_ctr": 6.9
   },
   {
    "page": "https://projectcostestimator.com/website-migration-cost",
-   "impressions_28d": 3016,
-   "position": 8.9,
+   "impressions_28d": 3022,
+   "position": 9.0,
    "ctr_pct": 0.13,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 3.8
   },
   {
    "page": "https://projectcostestimator.com/law-firm-website-cost",
-   "impressions_28d": 1700,
-   "position": 12.9,
-   "ctr_pct": 0.12,
+   "impressions_28d": 1710,
+   "position": 12.8,
+   "ctr_pct": 0.18,
    "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 2.3
+   "headroom_clicks_28d_at_clean_ctr": 1.3
   },
   {
    "page": "https://projectcostestimator.com/marketplace-cost-estimator",
-   "impressions_28d": 960,
+   "impressions_28d": 961,
    "position": 10.1,
-   "ctr_pct": 0.21,
+   "ctr_pct": 0.1,
    "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 0.5
+   "headroom_clicks_28d_at_clean_ctr": 1.5
   },
   {
    "page": "https://projectcostestimator.com/real-estate-website-cost",
-   "impressions_28d": 815,
-   "position": 7.7,
-   "ctr_pct": 0.25,
+   "impressions_28d": 832,
+   "position": 7.6,
+   "ctr_pct": 0.24,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 0.1
   },
   {
    "page": "https://projectcostestimator.com/blog/wcag-accessibility-cost-2026",
-   "impressions_28d": 753,
+   "impressions_28d": 749,
    "position": 13.8,
    "ctr_pct": 0.13,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 1.0
   },
   {
-   "page": "https://projectcostestimator.com/tools/vercel-cost-calculator",
-   "impressions_28d": 467,
-   "position": 11.7,
+   "page": "https://projectcostestimator.com/blog/progressive-web-app-cost-2026",
+   "impressions_28d": 468,
+   "position": 7.4,
    "ctr_pct": 0.21,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 0.2
   },
   {
-   "page": "https://projectcostestimator.com/blog/progressive-web-app-cost-2026",
+   "page": "https://projectcostestimator.com/tools/vercel-cost-calculator",
    "impressions_28d": 458,
-   "position": 7.4,
+   "position": 11.8,
    "ctr_pct": 0.22,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 0.2
   },
   {
    "page": "https://projectcostestimator.com/blog/canva-pro-cost-2026",
-   "impressions_28d": 420,
+   "impressions_28d": 413,
    "position": 9.3,
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
@@ -156,15 +156,15 @@
   },
   {
    "page": "https://projectcostestimator.com/blog/web-developer-hourly-rate-calculator-india",
-   "impressions_28d": 372,
+   "impressions_28d": 365,
    "position": 8.4,
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 1.0
+   "headroom_clicks_28d_at_clean_ctr": 0.9
   },
   {
    "page": "https://projectcostestimator.com/compare/webflow-vs-wordpress-cost",
-   "impressions_28d": 369,
+   "impressions_28d": 361,
    "position": 7.3,
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
@@ -188,31 +188,31 @@
   },
   {
    "page": "https://projectcostestimator.com/blog/website-hosting-cost-2026",
-   "impressions_28d": 274,
-   "position": 12.5,
-   "ctr_pct": 0,
-   "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 0.7
-  },
-  {
-   "page": "https://projectcostestimator.com/compare/wix-vs-shopify-cost",
-   "impressions_28d": 272,
-   "position": 9.5,
+   "impressions_28d": 281,
+   "position": 12.4,
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 0.7
   },
   {
    "page": "https://projectcostestimator.com/cost/wordpress/us",
-   "impressions_28d": 255,
-   "position": 11.0,
+   "impressions_28d": 273,
+   "position": 10.9,
+   "ctr_pct": 0,
+   "site_clean_ctr_pct": 0.257,
+   "headroom_clicks_28d_at_clean_ctr": 0.7
+  },
+  {
+   "page": "https://projectcostestimator.com/compare/wix-vs-shopify-cost",
+   "impressions_28d": 264,
+   "position": 9.5,
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 0.7
   },
   {
    "page": "https://projectcostestimator.com/blog/dashboard-development-cost-calculator",
-   "impressions_28d": 224,
+   "impressions_28d": 245,
    "position": 6.7,
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
@@ -220,40 +220,48 @@
   },
   {
    "page": "https://projectcostestimator.com/blog/website-builder-comparison-2026",
-   "impressions_28d": 204,
-   "position": 9.2,
+   "impressions_28d": 209,
+   "position": 9.5,
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 0.5
   },
   {
    "page": "https://projectcostestimator.com/blog/hvac-company-website-cost-2026",
-   "impressions_28d": 198,
-   "position": 9.1,
-   "ctr_pct": 0,
-   "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 0.5
-  },
-  {
-   "page": "https://projectcostestimator.com/compare/wordpress-vs-shopify-cost",
-   "impressions_28d": 197,
-   "position": 8.7,
+   "impressions_28d": 207,
+   "position": 9.0,
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 0.5
   },
   {
    "page": "https://projectcostestimator.com/blog/ai-website-builder-cost-2026",
-   "impressions_28d": 191,
+   "impressions_28d": 200,
    "position": 9.4,
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 0.5
   },
   {
+   "page": "https://projectcostestimator.com/compare/wordpress-vs-shopify-cost",
+   "impressions_28d": 192,
+   "position": 8.8,
+   "ctr_pct": 0,
+   "site_clean_ctr_pct": 0.257,
+   "headroom_clicks_28d_at_clean_ctr": 0.5
+  },
+  {
    "page": "https://projectcostestimator.com/rate-database",
-   "impressions_28d": 161,
-   "position": 11.7,
+   "impressions_28d": 166,
+   "position": 11.6,
+   "ctr_pct": 0,
+   "site_clean_ctr_pct": 0.257,
+   "headroom_clicks_28d_at_clean_ctr": 0.4
+  },
+  {
+   "page": "https://projectcostestimator.com/blog/wordpress-migration-cost-2026",
+   "impressions_28d": 158,
+   "position": 7.6,
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 0.4
@@ -267,81 +275,57 @@
    "headroom_clicks_28d_at_clean_ctr": 0.4
   },
   {
-   "page": "https://projectcostestimator.com/blog/mailchimp-vs-klaviyo-cost-2026",
-   "impressions_28d": 144,
-   "position": 7.8,
-   "ctr_pct": 0,
-   "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 0.4
-  },
-  {
-   "page": "https://projectcostestimator.com/cost/industry/hair-salon",
-   "impressions_28d": 143,
-   "position": 7.3,
-   "ctr_pct": 0,
-   "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 0.4
-  },
-  {
    "page": "https://projectcostestimator.com/blog/podcast-website-cost-2026",
-   "impressions_28d": 141,
+   "impressions_28d": 152,
    "position": 9.5,
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 0.4
   },
   {
+   "page": "https://projectcostestimator.com/blog/construction-company-website-cost-2026",
+   "impressions_28d": 145,
+   "position": 11.8,
+   "ctr_pct": 0,
+   "site_clean_ctr_pct": 0.257,
+   "headroom_clicks_28d_at_clean_ctr": 0.4
+  },
+  {
+   "page": "https://projectcostestimator.com/cost/industry/hair-salon",
+   "impressions_28d": 145,
+   "position": 7.3,
+   "ctr_pct": 0,
+   "site_clean_ctr_pct": 0.257,
+   "headroom_clicks_28d_at_clean_ctr": 0.4
+  },
+  {
    "page": "https://projectcostestimator.com/blog/stripe-vs-paypal-fees-2026",
-   "impressions_28d": 138,
+   "impressions_28d": 144,
    "position": 12.3,
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 0.4
   },
   {
-   "page": "https://projectcostestimator.com/blog/wordpress-migration-cost-2026",
-   "impressions_28d": 133,
-   "position": 8.3,
+   "page": "https://projectcostestimator.com/blog/mailchimp-vs-klaviyo-cost-2026",
+   "impressions_28d": 138,
+   "position": 7.9,
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 0.3
-  },
-  {
-   "page": "https://projectcostestimator.com/blog/construction-company-website-cost-2026",
-   "impressions_28d": 125,
-   "position": 12.1,
-   "ctr_pct": 0,
-   "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 0.3
-  },
-  {
-   "page": "https://projectcostestimator.com/blog/webflow-vs-framer-cost-2026",
-   "impressions_28d": 117,
-   "position": 11.2,
-   "ctr_pct": 0,
-   "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 0.3
+   "headroom_clicks_28d_at_clean_ctr": 0.4
   },
   {
    "page": "https://projectcostestimator.com/blog/shopify-developer-hourly-rate-calculator-india",
-   "impressions_28d": 115,
+   "impressions_28d": 112,
    "position": 9.3,
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 0.3
   },
   {
-   "page": "https://projectcostestimator.com/blog/website-cost-calculator-ireland",
-   "impressions_28d": 108,
-   "position": 8.5,
-   "ctr_pct": 0,
-   "site_clean_ctr_pct": 0.257,
-   "headroom_clicks_28d_at_clean_ctr": 0.3
-  },
-  {
-   "page": "https://projectcostestimator.com/blog/cost-estimator-tools-web-projects-2026",
-   "impressions_28d": 103,
-   "position": 8.4,
+   "page": "https://projectcostestimator.com/blog/webflow-vs-framer-cost-2026",
+   "impressions_28d": 112,
+   "position": 11.2,
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 0.3
@@ -353,157 +337,174 @@
    "ctr_pct": 0,
    "site_clean_ctr_pct": 0.257,
    "headroom_clicks_28d_at_clean_ctr": 0.3
+  },
+  {
+   "page": "https://projectcostestimator.com/blog/cost-estimator-tools-web-projects-2026",
+   "impressions_28d": 100,
+   "position": 8.5,
+   "ctr_pct": 0,
+   "site_clean_ctr_pct": 0.257,
+   "headroom_clicks_28d_at_clean_ctr": 0.3
   }
  ],
  "refit_note": "site clean avg CTR source: METRICS.json gsc.totals_28d_clean.ctr (junk-filtered)",
  "wow": {
   "status": "ok",
   "pair": {
-   "curr": "2026-12-17",
+   "curr": "2026-12-18",
    "prev": "2026-12-11",
-   "gap_days": 6
+   "gap_days": 7
   },
   "pages": [
    {
     "page": "https://projectcostestimator.com/woocommerce-website-cost",
     "impressions_prev_28d": 5303,
-    "impressions_curr_28d": 12576,
-    "impressions_delta_pct": 137.1,
+    "impressions_curr_28d": 13985,
+    "impressions_delta_pct": 163.7,
     "position_prev": 10.3,
-    "position_curr": 9.2,
-    "position_delta": -1.1
+    "position_curr": 9.1,
+    "position_delta": -1.2
+   },
+   {
+    "page": "https://projectcostestimator.com/wordpress-website-cost",
+    "impressions_prev_28d": 1735,
+    "impressions_curr_28d": 3991,
+    "impressions_delta_pct": 130.0,
+    "position_prev": 24.3,
+    "position_curr": 17.6,
+    "position_delta": -6.7
    },
    {
     "page": "https://projectcostestimator.com/cost/wordpress/uk",
     "impressions_prev_28d": 444,
-    "impressions_curr_28d": 987,
-    "impressions_delta_pct": 122.3,
+    "impressions_curr_28d": 1020,
+    "impressions_delta_pct": 129.7,
     "position_prev": 39.4,
-    "position_curr": 29.9,
-    "position_delta": -9.5
+    "position_curr": 29.7,
+    "position_delta": -9.7
    },
    {
     "page": "https://projectcostestimator.com/blog/dashboard-development-cost-calculator",
     "impressions_prev_28d": 108,
-    "impressions_curr_28d": 224,
-    "impressions_delta_pct": 107.4,
+    "impressions_curr_28d": 245,
+    "impressions_delta_pct": 126.9,
     "position_prev": 7.1,
     "position_curr": 6.7,
     "position_delta": -0.4
    },
    {
-    "page": "https://projectcostestimator.com/wordpress-website-cost",
-    "impressions_prev_28d": 1735,
-    "impressions_curr_28d": 3455,
-    "impressions_delta_pct": 99.1,
-    "position_prev": 24.3,
-    "position_curr": 18.8,
-    "position_delta": -5.5
-   },
-   {
     "page": "https://projectcostestimator.com/cost/shopify/uk",
     "impressions_prev_28d": 109,
-    "impressions_curr_28d": 202,
-    "impressions_delta_pct": 85.3,
+    "impressions_curr_28d": 246,
+    "impressions_delta_pct": 125.7,
     "position_prev": 36.7,
-    "position_curr": 33.9,
-    "position_delta": -2.8
+    "position_curr": 34.2,
+    "position_delta": -2.5
    },
    {
     "page": "https://projectcostestimator.com/blog/app-development-cost-calculator-per-month",
     "impressions_prev_28d": 136,
-    "impressions_curr_28d": 30,
-    "impressions_delta_pct": -77.9,
+    "impressions_curr_28d": 18,
+    "impressions_delta_pct": -86.8,
     "position_prev": 17.1,
-    "position_curr": 11.1,
-    "position_delta": -6.0
+    "position_curr": 6.8,
+    "position_delta": -10.3
    },
    {
     "page": "https://projectcostestimator.com/cost/wordpress/us",
     "impressions_prev_28d": 154,
-    "impressions_curr_28d": 255,
-    "impressions_delta_pct": 65.6,
+    "impressions_curr_28d": 273,
+    "impressions_delta_pct": 77.3,
     "position_prev": 11.3,
-    "position_curr": 11.0,
-    "position_delta": -0.3
-   },
-   {
-    "page": "https://projectcostestimator.com/about",
-    "impressions_prev_28d": 119,
-    "impressions_curr_28d": 47,
-    "impressions_delta_pct": -60.5,
-    "position_prev": 5.1,
-    "position_curr": 5.7,
-    "position_delta": 0.6
-   },
-   {
-    "page": "https://projectcostestimator.com/blog/web-developer-hourly-rate-calculator",
-    "impressions_prev_28d": 222,
-    "impressions_curr_28d": 88,
-    "impressions_delta_pct": -60.4,
-    "position_prev": 20.1,
-    "position_curr": 11.1,
-    "position_delta": -9.0
+    "position_curr": 10.9,
+    "position_delta": -0.4
    },
    {
     "page": "https://projectcostestimator.com/landing-page-cost",
     "impressions_prev_28d": 6171,
-    "impressions_curr_28d": 9822,
-    "impressions_delta_pct": 59.2,
+    "impressions_curr_28d": 10455,
+    "impressions_delta_pct": 69.4,
     "position_prev": 8.6,
+    "position_curr": 7.7,
+    "position_delta": -0.9
+   },
+   {
+    "page": "https://projectcostestimator.com/blog/app-development-cost-calculator-uk",
+    "impressions_prev_28d": 128,
+    "impressions_curr_28d": 41,
+    "impressions_delta_pct": -68.0,
+    "position_prev": 26.8,
+    "position_curr": 18.1,
+    "position_delta": -8.7
+   },
+   {
+    "page": "https://projectcostestimator.com/about",
+    "impressions_prev_28d": 119,
+    "impressions_curr_28d": 41,
+    "impressions_delta_pct": -65.5,
+    "position_prev": 5.1,
     "position_curr": 7.9,
-    "position_delta": -0.7
-   },
-   {
-    "page": "https://projectcostestimator.com/blog/ecommerce-website-cost-calculator-usa",
-    "impressions_prev_28d": 125,
-    "impressions_curr_28d": 55,
-    "impressions_delta_pct": -56.0,
-    "position_prev": 11.8,
-    "position_curr": 7.6,
-    "position_delta": -4.2
-   },
-   {
-    "page": "https://projectcostestimator.com/blog/hvac-company-website-cost-2026",
-    "impressions_prev_28d": 129,
-    "impressions_curr_28d": 198,
-    "impressions_delta_pct": 53.5,
-    "position_prev": 9.5,
-    "position_curr": 9.1,
-    "position_delta": -0.4
+    "position_delta": 2.8
    },
    {
     "page": "https://projectcostestimator.com/website-cost",
     "impressions_prev_28d": 2929,
-    "impressions_curr_28d": 4346,
-    "impressions_delta_pct": 48.4,
+    "impressions_curr_28d": 4810,
+    "impressions_delta_pct": 64.2,
     "position_prev": 24.2,
-    "position_curr": 25.6,
-    "position_delta": 1.4
+    "position_curr": 25.7,
+    "position_delta": 1.5
    },
    {
-    "page": "https://projectcostestimator.com/cost/industry/coffee-shop",
-    "impressions_prev_28d": 124,
-    "impressions_curr_28d": 177,
-    "impressions_delta_pct": 42.7,
-    "position_prev": 7.6,
-    "position_curr": 7.3,
-    "position_delta": -0.3
+    "page": "https://projectcostestimator.com/blog/hvac-company-website-cost-2026",
+    "impressions_prev_28d": 129,
+    "impressions_curr_28d": 207,
+    "impressions_delta_pct": 60.5,
+    "position_prev": 9.5,
+    "position_curr": 9.0,
+    "position_delta": -0.5
+   },
+   {
+    "page": "https://projectcostestimator.com/blog/web-developer-hourly-rate-calculator",
+    "impressions_prev_28d": 222,
+    "impressions_curr_28d": 97,
+    "impressions_delta_pct": -56.3,
+    "position_prev": 20.1,
+    "position_curr": 10.5,
+    "position_delta": -9.6
    },
    {
     "page": "https://projectcostestimator.com/saas-cost-estimator",
     "impressions_prev_28d": 815,
-    "impressions_curr_28d": 1148,
-    "impressions_delta_pct": 40.9,
+    "impressions_curr_28d": 1271,
+    "impressions_delta_pct": 56.0,
     "position_prev": 19.5,
-    "position_curr": 19.0,
-    "position_delta": -0.5
+    "position_curr": 18.9,
+    "position_delta": -0.6
+   },
+   {
+    "page": "https://projectcostestimator.com/blog/ecommerce-website-cost-calculator-usa",
+    "impressions_prev_28d": 125,
+    "impressions_curr_28d": 57,
+    "impressions_delta_pct": -54.4,
+    "position_prev": 11.8,
+    "position_curr": 7,
+    "position_delta": -4.8
+   },
+   {
+    "page": "https://projectcostestimator.com/cost/industry/coffee-shop",
+    "impressions_prev_28d": 124,
+    "impressions_curr_28d": 183,
+    "impressions_delta_pct": 47.6,
+    "position_prev": 7.6,
+    "position_curr": 7.2,
+    "position_delta": -0.4
    },
    {
     "page": "https://projectcostestimator.com/website-cost-calculator",
     "impressions_prev_28d": 1707,
-    "impressions_curr_28d": 2356,
-    "impressions_delta_pct": 38.0,
+    "impressions_curr_28d": 2481,
+    "impressions_delta_pct": 45.3,
     "position_prev": 25.3,
     "position_curr": 26.5,
     "position_delta": 1.2
@@ -511,128 +512,191 @@
    {
     "page": "https://projectcostestimator.com/shopify-store-cost",
     "impressions_prev_28d": 1366,
-    "impressions_curr_28d": 1799,
-    "impressions_delta_pct": 31.7,
+    "impressions_curr_28d": 1905,
+    "impressions_delta_pct": 39.5,
     "position_prev": 20.8,
-    "position_curr": 20.6,
-    "position_delta": -0.2
+    "position_curr": 20.9,
+    "position_delta": 0.1
    },
    {
     "page": "https://projectcostestimator.com/website-redesign-cost",
     "impressions_prev_28d": 2004,
-    "impressions_curr_28d": 2605,
-    "impressions_delta_pct": 30.0,
+    "impressions_curr_28d": 2767,
+    "impressions_delta_pct": 38.1,
     "position_prev": 19.3,
-    "position_curr": 17.9,
-    "position_delta": -1.4
+    "position_curr": 17.6,
+    "position_delta": -1.7
+   },
+   {
+    "page": "https://projectcostestimator.com/mobile-app-cost",
+    "impressions_prev_28d": 459,
+    "impressions_curr_28d": 633,
+    "impressions_delta_pct": 37.9,
+    "position_prev": 20.3,
+    "position_curr": 21.8,
+    "position_delta": 1.5
    },
    {
     "page": "https://projectcostestimator.com/blog/ai-website-builder-cost-2026",
     "impressions_prev_28d": 150,
-    "impressions_curr_28d": 191,
-    "impressions_delta_pct": 27.3,
+    "impressions_curr_28d": 200,
+    "impressions_delta_pct": 33.3,
     "position_prev": 8.9,
     "position_curr": 9.4,
     "position_delta": 0.5
    },
    {
-    "page": "https://projectcostestimator.com/blog/app-development-cost-calculator-uk",
-    "impressions_prev_28d": 128,
-    "impressions_curr_28d": 94,
-    "impressions_delta_pct": -26.6,
-    "position_prev": 26.8,
-    "position_curr": 20.7,
-    "position_delta": -6.1
-   },
-   {
-    "page": "https://projectcostestimator.com/mobile-app-cost",
-    "impressions_prev_28d": 459,
-    "impressions_curr_28d": 578,
-    "impressions_delta_pct": 25.9,
-    "position_prev": 20.3,
-    "position_curr": 21.1,
-    "position_delta": 0.8
-   },
-   {
     "page": "https://projectcostestimator.com/blog/ai-app-development-cost-calculator",
     "impressions_prev_28d": 392,
-    "impressions_curr_28d": 492,
-    "impressions_delta_pct": 25.5,
+    "impressions_curr_28d": 496,
+    "impressions_delta_pct": 26.5,
     "position_prev": 29.0,
-    "position_curr": 23.9,
-    "position_delta": -5.1
+    "position_curr": 23.7,
+    "position_delta": -5.3
    },
    {
     "page": "https://projectcostestimator.com/web-app-development-cost",
     "impressions_prev_28d": 10173,
-    "impressions_curr_28d": 12455,
-    "impressions_delta_pct": 22.4,
+    "impressions_curr_28d": 12767,
+    "impressions_delta_pct": 25.5,
     "position_prev": 8.2,
-    "position_curr": 7.8,
-    "position_delta": -0.4
+    "position_curr": 7.7,
+    "position_delta": -0.5
    },
    {
-    "page": "https://projectcostestimator.com/compare/magento-vs-shopify-cost",
-    "impressions_prev_28d": 123,
-    "impressions_curr_28d": 149,
-    "impressions_delta_pct": 21.1,
-    "position_prev": 13.8,
-    "position_curr": 13.1,
-    "position_delta": -0.7
+    "page": "https://projectcostestimator.com/calculator",
+    "impressions_prev_28d": 1955,
+    "impressions_curr_28d": 2401,
+    "impressions_delta_pct": 22.8,
+    "position_prev": 32.8,
+    "position_curr": 32.3,
+    "position_delta": -0.5
    },
    {
     "page": "https://projectcostestimator.com/compare/wix-vs-shopify-cost",
     "impressions_prev_28d": 341,
-    "impressions_curr_28d": 272,
-    "impressions_delta_pct": -20.2,
+    "impressions_curr_28d": 264,
+    "impressions_delta_pct": -22.6,
     "position_prev": 11.0,
     "position_curr": 9.5,
     "position_delta": -1.5
    },
    {
-    "page": "https://projectcostestimator.com/law-firm-website-cost",
-    "impressions_prev_28d": 1419,
-    "impressions_curr_28d": 1700,
-    "impressions_delta_pct": 19.8,
-    "position_prev": 14.9,
-    "position_curr": 12.9,
-    "position_delta": -2.0
-   },
-   {
-    "page": "https://projectcostestimator.com/calculator",
-    "impressions_prev_28d": 1955,
-    "impressions_curr_28d": 2338,
-    "impressions_delta_pct": 19.6,
-    "position_prev": 32.8,
-    "position_curr": 32.1,
-    "position_delta": -0.7
-   },
-   {
-    "page": "https://projectcostestimator.com/calculators",
-    "impressions_prev_28d": 782,
-    "impressions_curr_28d": 630,
-    "impressions_delta_pct": -19.4,
-    "position_prev": 26.1,
-    "position_curr": 33.1,
-    "position_delta": 7.0
-   },
-   {
-    "page": "https://projectcostestimator.com/cost/custom/australia",
-    "impressions_prev_28d": 239,
-    "impressions_curr_28d": 283,
-    "impressions_delta_pct": 18.4,
-    "position_prev": 16.5,
-    "position_curr": 15.3,
-    "position_delta": -1.2
+    "page": "https://projectcostestimator.com/compare/magento-vs-shopify-cost",
+    "impressions_prev_28d": 123,
+    "impressions_curr_28d": 150,
+    "impressions_delta_pct": 22.0,
+    "position_prev": 13.8,
+    "position_curr": 13.0,
+    "position_delta": -0.8
    },
    {
     "page": "https://projectcostestimator.com/cost/hire/poland",
     "impressions_prev_28d": 135,
-    "impressions_curr_28d": 159,
-    "impressions_delta_pct": 17.8,
+    "impressions_curr_28d": 163,
+    "impressions_delta_pct": 20.7,
     "position_prev": 18.9,
-    "position_curr": 20.3,
-    "position_delta": 1.4
+    "position_curr": 20.4,
+    "position_delta": 1.5
+   },
+   {
+    "page": "https://projectcostestimator.com/law-firm-website-cost",
+    "impressions_prev_28d": 1419,
+    "impressions_curr_28d": 1710,
+    "impressions_delta_pct": 20.5,
+    "position_prev": 14.9,
+    "position_curr": 12.8,
+    "position_delta": -2.1
+   },
+   {
+    "page": "https://projectcostestimator.com/rate-database",
+    "impressions_prev_28d": 138,
+    "impressions_curr_28d": 166,
+    "impressions_delta_pct": 20.3,
+    "position_prev": 12.2,
+    "position_curr": 11.6,
+    "position_delta": -0.6
+   },
+   {
+    "page": "https://projectcostestimator.com/healthcare-website-cost",
+    "impressions_prev_28d": 593,
+    "impressions_curr_28d": 711,
+    "impressions_delta_pct": 19.9,
+    "position_prev": 14.7,
+    "position_curr": 13.2,
+    "position_delta": -1.5
+   },
+   {
+    "page": "https://projectcostestimator.com/calculators",
+    "impressions_prev_28d": 782,
+    "impressions_curr_28d": 626,
+    "impressions_delta_pct": -19.9,
+    "position_prev": 26.1,
+    "position_curr": 34.2,
+    "position_delta": 8.1
+   },
+   {
+    "page": "https://projectcostestimator.com/cost/custom/australia",
+    "impressions_prev_28d": 239,
+    "impressions_curr_28d": 286,
+    "impressions_delta_pct": 19.7,
+    "position_prev": 16.5,
+    "position_curr": 14.8,
+    "position_delta": -1.7
+   },
+   {
+    "page": "https://projectcostestimator.com/blog/web-app-cost-estimation-2026",
+    "impressions_prev_28d": 342,
+    "impressions_curr_28d": 277,
+    "impressions_delta_pct": -19.0,
+    "position_prev": 19.1,
+    "position_curr": 24.0,
+    "position_delta": 4.9
+   },
+   {
+    "page": "https://projectcostestimator.com/blog/cost-estimate-api-2026",
+    "impressions_prev_28d": 220,
+    "impressions_curr_28d": 179,
+    "impressions_delta_pct": -18.6,
+    "position_prev": 13.2,
+    "position_curr": 15.1,
+    "position_delta": 1.9
+   },
+   {
+    "page": "https://projectcostestimator.com/nonprofit-website-cost",
+    "impressions_prev_28d": 2144,
+    "impressions_curr_28d": 2532,
+    "impressions_delta_pct": 18.1,
+    "position_prev": 5.5,
+    "position_curr": 5.9,
+    "position_delta": 0.4
+   },
+   {
+    "page": "https://projectcostestimator.com/",
+    "impressions_prev_28d": 3463,
+    "impressions_curr_28d": 4064,
+    "impressions_delta_pct": 17.4,
+    "position_prev": 12.2,
+    "position_curr": 12.6,
+    "position_delta": 0.4
+   },
+   {
+    "page": "https://projectcostestimator.com/cost/hire",
+    "impressions_prev_28d": 346,
+    "impressions_curr_28d": 406,
+    "impressions_delta_pct": 17.3,
+    "position_prev": 22.1,
+    "position_curr": 24.0,
+    "position_delta": 1.9
+   },
+   {
+    "page": "https://projectcostestimator.com/blog/mailchimp-vs-klaviyo-cost-2026",
+    "impressions_prev_28d": 166,
+    "impressions_curr_28d": 138,
+    "impressions_delta_pct": -16.9,
+    "position_prev": 9.0,
+    "position_curr": 7.9,
+    "position_delta": -1.1
    },
    {
     "page": "https://projectcostestimator.com/blog/webflow-vs-wordpress-cost-2026",
@@ -644,130 +708,103 @@
     "position_delta": 0.3
    },
    {
-    "page": "https://projectcostestimator.com/rate-database",
-    "impressions_prev_28d": 138,
-    "impressions_curr_28d": 161,
-    "impressions_delta_pct": 16.7,
-    "position_prev": 12.2,
-    "position_curr": 11.7,
-    "position_delta": -0.5
-   },
-   {
-    "page": "https://projectcostestimator.com/healthcare-website-cost",
-    "impressions_prev_28d": 593,
-    "impressions_curr_28d": 687,
-    "impressions_delta_pct": 15.9,
-    "position_prev": 14.7,
-    "position_curr": 13.3,
-    "position_delta": -1.4
-   },
-   {
-    "page": "https://projectcostestimator.com/blog/software-development-cost-calculator",
-    "impressions_prev_28d": 955,
-    "impressions_curr_28d": 1104,
-    "impressions_delta_pct": 15.6,
-    "position_prev": 18.5,
-    "position_curr": 18.0,
-    "position_delta": -0.5
-   },
-   {
-    "page": "https://projectcostestimator.com/blog/cost-estimate-api-2026",
-    "impressions_prev_28d": 220,
-    "impressions_curr_28d": 187,
-    "impressions_delta_pct": -15.0,
-    "position_prev": 13.2,
-    "position_curr": 14.9,
-    "position_delta": 1.7
-   },
-   {
-    "page": "https://projectcostestimator.com/api-docs",
-    "impressions_prev_28d": 154,
-    "impressions_curr_28d": 177,
-    "impressions_delta_pct": 14.9,
-    "position_prev": 20.1,
-    "position_curr": 20.6,
-    "position_delta": 0.5
-   },
-   {
-    "page": "https://projectcostestimator.com/blog/chatbot-development-cost-2026",
-    "impressions_prev_28d": 103,
-    "impressions_curr_28d": 118,
-    "impressions_delta_pct": 14.6,
-    "position_prev": 22.3,
-    "position_curr": 20.6,
-    "position_delta": -1.7
-   },
-   {
-    "page": "https://projectcostestimator.com/",
-    "impressions_prev_28d": 3463,
-    "impressions_curr_28d": 3964,
-    "impressions_delta_pct": 14.5,
-    "position_prev": 12.2,
-    "position_curr": 12.5,
-    "position_delta": 0.3
-   },
-   {
-    "page": "https://projectcostestimator.com/nonprofit-website-cost",
-    "impressions_prev_28d": 2144,
-    "impressions_curr_28d": 2451,
-    "impressions_delta_pct": 14.3,
-    "position_prev": 5.5,
-    "position_curr": 5.8,
-    "position_delta": 0.3
+    "page": "https://projectcostestimator.com/cost-index",
+    "impressions_prev_28d": 173,
+    "impressions_curr_28d": 201,
+    "impressions_delta_pct": 16.2,
+    "position_prev": 9.2,
+    "position_curr": 10.2,
+    "position_delta": 1.0
    },
    {
     "page": "https://projectcostestimator.com/saas-tool-pricing",
     "impressions_prev_28d": 253,
-    "impressions_curr_28d": 218,
-    "impressions_delta_pct": -13.8,
+    "impressions_curr_28d": 212,
+    "impressions_delta_pct": -16.2,
     "position_prev": 22.8,
-    "position_curr": 29.3,
-    "position_delta": 6.5
+    "position_curr": 30.2,
+    "position_delta": 7.4
+   },
+   {
+    "page": "https://projectcostestimator.com/api-docs",
+    "impressions_prev_28d": 154,
+    "impressions_curr_28d": 176,
+    "impressions_delta_pct": 14.3,
+    "position_prev": 20.1,
+    "position_curr": 20.8,
+    "position_delta": 0.7
+   },
+   {
+    "page": "https://projectcostestimator.com/blog/software-development-cost-calculator",
+    "impressions_prev_28d": 955,
+    "impressions_curr_28d": 1087,
+    "impressions_delta_pct": 13.8,
+    "position_prev": 18.5,
+    "position_curr": 17.6,
+    "position_delta": -0.9
+   },
+   {
+    "page": "https://projectcostestimator.com/cost/app-like",
+    "impressions_prev_28d": 162,
+    "impressions_curr_28d": 184,
+    "impressions_delta_pct": 13.6,
+    "position_prev": 17.0,
+    "position_curr": 14.4,
+    "position_delta": -2.6
+   },
+   {
+    "page": "https://projectcostestimator.com/blog/chatbot-development-cost-2026",
+    "impressions_prev_28d": 103,
+    "impressions_curr_28d": 117,
+    "impressions_delta_pct": 13.6,
+    "position_prev": 22.3,
+    "position_curr": 20.8,
+    "position_delta": -1.5
+   },
+   {
+    "page": "https://projectcostestimator.com/cost/industry/plumber",
+    "impressions_prev_28d": 310,
+    "impressions_curr_28d": 351,
+    "impressions_delta_pct": 13.2,
+    "position_prev": 7.3,
+    "position_curr": 7.6,
+    "position_delta": 0.3
    },
    {
     "page": "https://projectcostestimator.com/blog/app-development-cost-calculator-australia",
     "impressions_prev_28d": 608,
-    "impressions_curr_28d": 692,
-    "impressions_delta_pct": 13.8,
+    "impressions_curr_28d": 686,
+    "impressions_delta_pct": 12.8,
     "position_prev": 18.8,
-    "position_curr": 17.2,
-    "position_delta": -1.6
+    "position_curr": 17.1,
+    "position_delta": -1.7
    },
    {
-    "page": "https://projectcostestimator.com/blog/web-app-cost-estimation-2026",
-    "impressions_prev_28d": 342,
-    "impressions_curr_28d": 295,
-    "impressions_delta_pct": -13.7,
-    "position_prev": 19.1,
-    "position_curr": 23.1,
-    "position_delta": 4.0
-   },
-   {
-    "page": "https://projectcostestimator.com/blog/mailchimp-vs-klaviyo-cost-2026",
-    "impressions_prev_28d": 166,
-    "impressions_curr_28d": 144,
-    "impressions_delta_pct": -13.3,
-    "position_prev": 9.0,
-    "position_curr": 7.8,
-    "position_delta": -1.2
+    "page": "https://projectcostestimator.com/cost/wordpress/australia",
+    "impressions_prev_28d": 3121,
+    "impressions_curr_28d": 3503,
+    "impressions_delta_pct": 12.2,
+    "position_prev": 12.0,
+    "position_curr": 11.1,
+    "position_delta": -0.9
    },
    {
     "page": "https://projectcostestimator.com/blog/multi-vendor-marketplace-cost-2026",
     "impressions_prev_28d": 163,
-    "impressions_curr_28d": 184,
-    "impressions_delta_pct": 12.9,
-    "position_prev": 9.5,
-    "position_curr": 9.9,
-    "position_delta": 0.4
-   },
-   {
-    "page": "https://projectcostestimator.com/blog/shopify-developer-hourly-rate-calculator-india",
-    "impressions_prev_28d": 103,
-    "impressions_curr_28d": 115,
+    "impressions_curr_28d": 182,
     "impressions_delta_pct": 11.7,
     "position_prev": 9.5,
-    "position_curr": 9.3,
-    "position_delta": -0.2
+    "position_curr": 9.7,
+    "position_delta": 0.2
+   },
+   {
+    "page": "https://projectcostestimator.com/blog/app-development-cost-calculator-india",
+    "impressions_prev_28d": 238,
+    "impressions_curr_28d": 211,
+    "impressions_delta_pct": -11.3,
+    "position_prev": 22.7,
+    "position_curr": 18.0,
+    "position_delta": -4.7
    },
    {
     "page": "https://projectcostestimator.com/blog/wix-website-cost-calculator",
@@ -779,147 +816,102 @@
     "position_delta": -4.8
    },
    {
+    "page": "https://projectcostestimator.com/compare/wordpress-vs-shopify-cost",
+    "impressions_prev_28d": 216,
+    "impressions_curr_28d": 192,
+    "impressions_delta_pct": -11.1,
+    "position_prev": 9.1,
+    "position_curr": 8.8,
+    "position_delta": -0.3
+   },
+   {
     "page": "https://projectcostestimator.com/marketplace-cost-estimator",
     "impressions_prev_28d": 867,
-    "impressions_curr_28d": 960,
-    "impressions_delta_pct": 10.7,
+    "impressions_curr_28d": 961,
+    "impressions_delta_pct": 10.8,
     "position_prev": 10.8,
     "position_curr": 10.1,
     "position_delta": -0.7
    },
    {
+    "page": "https://projectcostestimator.com/blog/website-security-cost-2026",
+    "impressions_prev_28d": 1152,
+    "impressions_curr_28d": 1274,
+    "impressions_delta_pct": 10.6,
+    "position_prev": 10.2,
+    "position_curr": 10.5,
+    "position_delta": 0.3
+   },
+   {
+    "page": "https://projectcostestimator.com/real-estate-website-cost",
+    "impressions_prev_28d": 754,
+    "impressions_curr_28d": 832,
+    "impressions_delta_pct": 10.3,
+    "position_prev": 7.8,
+    "position_curr": 7.6,
+    "position_delta": -0.2
+   },
+   {
+    "page": "https://projectcostestimator.com/blog",
+    "impressions_prev_28d": 262,
+    "impressions_curr_28d": 235,
+    "impressions_delta_pct": -10.3,
+    "position_prev": 18.1,
+    "position_curr": 17.5,
+    "position_delta": -0.6
+   },
+   {
     "page": "https://projectcostestimator.com/agencies/yasaf-digital",
     "impressions_prev_28d": 274,
-    "impressions_curr_28d": 245,
-    "impressions_delta_pct": -10.6,
+    "impressions_curr_28d": 247,
+    "impressions_delta_pct": -9.9,
     "position_prev": 8.6,
     "position_curr": 8.8,
     "position_delta": 0.2
    },
    {
-    "page": "https://projectcostestimator.com/cost/app-like",
-    "impressions_prev_28d": 162,
-    "impressions_curr_28d": 179,
-    "impressions_delta_pct": 10.5,
-    "position_prev": 17.0,
-    "position_curr": 15.0,
-    "position_delta": -2.0
-   },
-   {
-    "page": "https://projectcostestimator.com/cost/wordpress/australia",
-    "impressions_prev_28d": 3121,
-    "impressions_curr_28d": 3444,
-    "impressions_delta_pct": 10.3,
-    "position_prev": 12.0,
-    "position_curr": 11.2,
-    "position_delta": -0.8
-   },
-   {
-    "page": "https://projectcostestimator.com/blog/website-security-cost-2026",
-    "impressions_prev_28d": 1152,
-    "impressions_curr_28d": 1268,
-    "impressions_delta_pct": 10.1,
-    "position_prev": 10.2,
-    "position_curr": 10.4,
-    "position_delta": 0.2
-   },
-   {
-    "page": "https://projectcostestimator.com/blog/website-maintenance-cost-calculator-india",
-    "impressions_prev_28d": 211,
-    "impressions_curr_28d": 232,
-    "impressions_delta_pct": 10.0,
-    "position_prev": 17.1,
-    "position_curr": 15.7,
-    "position_delta": -1.4
-   },
-   {
     "page": "https://projectcostestimator.com/blog/mvp-estimation-guide-2026",
     "impressions_prev_28d": 332,
-    "impressions_curr_28d": 365,
-    "impressions_delta_pct": 9.9,
+    "impressions_curr_28d": 362,
+    "impressions_delta_pct": 9.0,
     "position_prev": 9.5,
     "position_curr": 10.2,
     "position_delta": 0.7
    },
    {
-    "page": "https://projectcostestimator.com/blog",
-    "impressions_prev_28d": 262,
-    "impressions_curr_28d": 236,
-    "impressions_delta_pct": -9.9,
-    "position_prev": 18.1,
-    "position_curr": 17.4,
-    "position_delta": -0.7
+    "page": "https://projectcostestimator.com/blog/shopify-developer-hourly-rate-calculator-india",
+    "impressions_prev_28d": 103,
+    "impressions_curr_28d": 112,
+    "impressions_delta_pct": 8.7,
+    "position_prev": 9.5,
+    "position_curr": 9.3,
+    "position_delta": -0.2
    },
    {
     "page": "https://projectcostestimator.com/blog/progressive-web-app-cost-2026",
     "impressions_prev_28d": 508,
-    "impressions_curr_28d": 458,
-    "impressions_delta_pct": -9.8,
+    "impressions_curr_28d": 468,
+    "impressions_delta_pct": -7.9,
     "position_prev": 7.6,
     "position_curr": 7.4,
     "position_delta": -0.2
-   },
-   {
-    "page": "https://projectcostestimator.com/cost/hire",
-    "impressions_prev_28d": 346,
-    "impressions_curr_28d": 379,
-    "impressions_delta_pct": 9.5,
-    "position_prev": 22.1,
-    "position_curr": 23.1,
-    "position_delta": 1.0
-   },
-   {
-    "page": "https://projectcostestimator.com/cost-index",
-    "impressions_prev_28d": 173,
-    "impressions_curr_28d": 189,
-    "impressions_delta_pct": 9.2,
-    "position_prev": 9.2,
-    "position_curr": 10.5,
-    "position_delta": 1.3
-   },
-   {
-    "page": "https://projectcostestimator.com/blog/stripe-vs-paypal-fees-2026",
-    "impressions_prev_28d": 152,
-    "impressions_curr_28d": 138,
-    "impressions_delta_pct": -9.2,
-    "position_prev": 12.5,
-    "position_curr": 12.3,
-    "position_delta": -0.2
-   },
-   {
-    "page": "https://projectcostestimator.com/compare/free-estimators",
-    "impressions_prev_28d": 608,
-    "impressions_curr_28d": 554,
-    "impressions_delta_pct": -8.9,
-    "position_prev": 22.1,
-    "position_curr": 23.4,
-    "position_delta": 1.3
-   },
-   {
-    "page": "https://projectcostestimator.com/compare/wordpress-vs-shopify-cost",
-    "impressions_prev_28d": 216,
-    "impressions_curr_28d": 197,
-    "impressions_delta_pct": -8.8,
-    "position_prev": 9.1,
-    "position_curr": 8.7,
-    "position_delta": -0.4
    }
   ],
   "queries": [
    {
     "query": "wordpress pricing",
     "impressions_prev_28d": 89,
-    "impressions_curr_28d": 1261,
-    "impressions_delta_pct": 1316.9,
+    "impressions_curr_28d": 1670,
+    "impressions_delta_pct": 1776.4,
     "position_prev": 23.6,
-    "position_curr": 6.8,
-    "position_delta": -16.8
+    "position_curr": 6.4,
+    "position_delta": -17.2
    },
    {
     "query": "woocommerce hosting quote",
     "impressions_prev_28d": 427,
-    "impressions_curr_28d": 1466,
-    "impressions_delta_pct": 243.3,
+    "impressions_curr_28d": 1651,
+    "impressions_delta_pct": 286.7,
     "position_prev": 5.3,
     "position_curr": 5.2,
     "position_delta": -0.1
@@ -927,8 +919,8 @@
    {
     "query": "woocommerce hosting cost",
     "impressions_prev_28d": 1569,
-    "impressions_curr_28d": 4285,
-    "impressions_delta_pct": 173.1,
+    "impressions_curr_28d": 4801,
+    "impressions_delta_pct": 206.0,
     "position_prev": 9.4,
     "position_curr": 8.9,
     "position_delta": -0.5
@@ -936,62 +928,62 @@
    {
     "query": "woocommerce hosting pricing",
     "impressions_prev_28d": 1549,
-    "impressions_curr_28d": 3773,
-    "impressions_delta_pct": 143.6,
+    "impressions_curr_28d": 4194,
+    "impressions_delta_pct": 170.8,
     "position_prev": 9.3,
-    "position_curr": 9.3,
-    "position_delta": 0.0
-   },
-   {
-    "query": "landing page software quote",
-    "impressions_prev_28d": 209,
-    "impressions_curr_28d": 473,
-    "impressions_delta_pct": 126.3,
-    "position_prev": 1.5,
-    "position_curr": 1.8,
-    "position_delta": 0.3
+    "position_curr": 9.2,
+    "position_delta": -0.1
    },
    {
     "query": "landing page software cost",
     "impressions_prev_28d": 1413,
-    "impressions_curr_28d": 3164,
-    "impressions_delta_pct": 123.9,
+    "impressions_curr_28d": 3552,
+    "impressions_delta_pct": 151.4,
     "position_prev": 6.2,
-    "position_curr": 5.5,
-    "position_delta": -0.7
+    "position_curr": 5.3,
+    "position_delta": -0.9
+   },
+   {
+    "query": "landing page software quote",
+    "impressions_prev_28d": 209,
+    "impressions_curr_28d": 486,
+    "impressions_delta_pct": 132.5,
+    "position_prev": 1.5,
+    "position_curr": 1.9,
+    "position_delta": 0.4
    },
    {
     "query": "cloud woocommerce hosting pricing",
     "impressions_prev_28d": 1141,
-    "impressions_curr_28d": 2227,
-    "impressions_delta_pct": 95.2,
+    "impressions_curr_28d": 2457,
+    "impressions_delta_pct": 115.3,
     "position_prev": 8.0,
-    "position_curr": 7.8,
-    "position_delta": -0.2
-   },
-   {
-    "query": "projectcostestimator.com",
-    "impressions_prev_28d": 104,
-    "impressions_curr_28d": 31,
-    "impressions_delta_pct": -70.2,
-    "position_prev": 5.6,
-    "position_curr": 15.8,
-    "position_delta": 10.2
+    "position_curr": 7.6,
+    "position_delta": -0.4
    },
    {
     "query": "website pricing",
     "impressions_prev_28d": 59,
-    "impressions_curr_28d": 96,
-    "impressions_delta_pct": 62.7,
+    "impressions_curr_28d": 110,
+    "impressions_delta_pct": 86.4,
     "position_prev": 19.2,
-    "position_curr": 19.6,
-    "position_delta": 0.4
+    "position_curr": 19.5,
+    "position_delta": 0.3
+   },
+   {
+    "query": "projectcostestimator.com",
+    "impressions_prev_28d": 104,
+    "impressions_curr_28d": 23,
+    "impressions_delta_pct": -77.9,
+    "position_prev": 5.6,
+    "position_curr": 20.9,
+    "position_delta": 15.3
    },
    {
     "query": "web application development pricing",
     "impressions_prev_28d": 2239,
-    "impressions_curr_28d": 3597,
-    "impressions_delta_pct": 60.7,
+    "impressions_curr_28d": 3869,
+    "impressions_delta_pct": 72.8,
     "position_prev": 4.4,
     "position_curr": 4.8,
     "position_delta": 0.4
@@ -999,173 +991,245 @@
    {
     "query": "landing page platform pricing",
     "impressions_prev_28d": 1662,
-    "impressions_curr_28d": 2632,
-    "impressions_delta_pct": 58.4,
+    "impressions_curr_28d": 2771,
+    "impressions_delta_pct": 66.7,
     "position_prev": 6.1,
-    "position_curr": 5.8,
-    "position_delta": -0.3
-   },
-   {
-    "query": "wordpress pricing uk",
-    "impressions_prev_28d": 69,
-    "impressions_curr_28d": 109,
-    "impressions_delta_pct": 58.0,
-    "position_prev": 40.5,
-    "position_curr": 39.6,
-    "position_delta": -0.9
-   },
-   {
-    "query": "how much does a nonprofit website redesign cost?",
-    "impressions_prev_28d": 90,
-    "impressions_curr_28d": 142,
-    "impressions_delta_pct": 57.8,
-    "position_prev": 2.7,
-    "position_curr": 3.9,
-    "position_delta": 1.2
+    "position_curr": 5.7,
+    "position_delta": -0.4
    },
    {
     "query": "wordpress website cost uk",
     "impressions_prev_28d": 70,
-    "impressions_curr_28d": 110,
-    "impressions_delta_pct": 57.1,
+    "impressions_curr_28d": 116,
+    "impressions_delta_pct": 65.7,
     "position_prev": 49.1,
-    "position_curr": 46.8,
-    "position_delta": -2.3
-   },
-   {
-    "query": "woocommerce hosting price",
-    "impressions_prev_28d": 63,
-    "impressions_curr_28d": 96,
-    "impressions_delta_pct": 52.4,
-    "position_prev": 27.3,
-    "position_curr": 19.9,
-    "position_delta": -7.4
+    "position_curr": 46.6,
+    "position_delta": -2.5
    },
    {
     "query": "website prices",
     "impressions_prev_28d": 56,
-    "impressions_curr_28d": 85,
-    "impressions_delta_pct": 51.8,
+    "impressions_curr_28d": 92,
+    "impressions_delta_pct": 64.3,
     "position_prev": 22.3,
-    "position_curr": 23.8,
-    "position_delta": 1.5
+    "position_curr": 23.9,
+    "position_delta": 1.6
+   },
+   {
+    "query": "wordpress pricing uk",
+    "impressions_prev_28d": 69,
+    "impressions_curr_28d": 112,
+    "impressions_delta_pct": 62.3,
+    "position_prev": 40.5,
+    "position_curr": 39.2,
+    "position_delta": -1.3
+   },
+   {
+    "query": "how much does a nonprofit website redesign cost?",
+    "impressions_prev_28d": 90,
+    "impressions_curr_28d": 146,
+    "impressions_delta_pct": 62.2,
+    "position_prev": 2.7,
+    "position_curr": 4.3,
+    "position_delta": 1.6
+   },
+   {
+    "query": "woocommerce hosting price",
+    "impressions_prev_28d": 63,
+    "impressions_curr_28d": 99,
+    "impressions_delta_pct": 57.1,
+    "position_prev": 27.3,
+    "position_curr": 19.8,
+    "position_delta": -7.5
    },
    {
     "query": "wordpress website development cost",
     "impressions_prev_28d": 74,
-    "impressions_curr_28d": 110,
-    "impressions_delta_pct": 48.6,
+    "impressions_curr_28d": 116,
+    "impressions_delta_pct": 56.8,
     "position_prev": 22.7,
-    "position_curr": 21.3,
-    "position_delta": -1.4
-   },
-   {
-    "query": "cost of a project",
-    "impressions_prev_28d": 53,
-    "impressions_curr_28d": 78,
-    "impressions_delta_pct": 47.2,
-    "position_prev": 46.6,
-    "position_curr": 44.2,
-    "position_delta": -2.4
-   },
-   {
-    "query": "shopify store development cost",
-    "impressions_prev_28d": 114,
-    "impressions_curr_28d": 166,
-    "impressions_delta_pct": 45.6,
-    "position_prev": 15.7,
-    "position_curr": 15.2,
-    "position_delta": -0.5
+    "position_curr": 21.2,
+    "position_delta": -1.5
    },
    {
     "query": "wordpress cost",
     "impressions_prev_28d": 430,
-    "impressions_curr_28d": 613,
-    "impressions_delta_pct": 42.6,
+    "impressions_curr_28d": 656,
+    "impressions_delta_pct": 52.6,
     "position_prev": 15.2,
     "position_curr": 15.5,
     "position_delta": 0.3
    },
    {
-    "query": "cost to build a web application",
-    "impressions_prev_28d": 55,
-    "impressions_curr_28d": 75,
-    "impressions_delta_pct": 36.4,
-    "position_prev": 17.6,
-    "position_curr": 16.6,
-    "position_delta": -1.0
+    "query": "shopify store development cost",
+    "impressions_prev_28d": 114,
+    "impressions_curr_28d": 173,
+    "impressions_delta_pct": 51.8,
+    "position_prev": 15.7,
+    "position_curr": 15.4,
+    "position_delta": -0.3
+   },
+   {
+    "query": "cost of a project",
+    "impressions_prev_28d": 53,
+    "impressions_curr_28d": 80,
+    "impressions_delta_pct": 50.9,
+    "position_prev": 46.6,
+    "position_curr": 44.9,
+    "position_delta": -1.7
+   },
+   {
+    "query": "web design estimate",
+    "impressions_prev_28d": 51,
+    "impressions_curr_28d": 72,
+    "impressions_delta_pct": 41.2,
+    "position_prev": 16.6,
+    "position_curr": 13.8,
+    "position_delta": -2.8
+   },
+   {
+    "query": "website design cost calculator",
+    "impressions_prev_28d": 98,
+    "impressions_curr_28d": 135,
+    "impressions_delta_pct": 37.8,
+    "position_prev": 20.3,
+    "position_curr": 23.4,
+    "position_delta": 3.1
+   },
+   {
+    "query": "website redesign cost",
+    "impressions_prev_28d": 362,
+    "impressions_curr_28d": 498,
+    "impressions_delta_pct": 37.6,
+    "position_prev": 39.3,
+    "position_curr": 37.5,
+    "position_delta": -1.8
    },
    {
     "query": "nonprofit website redesign cost",
     "impressions_prev_28d": 55,
-    "impressions_curr_28d": 73,
-    "impressions_delta_pct": 32.7,
+    "impressions_curr_28d": 75,
+    "impressions_delta_pct": 36.4,
     "position_prev": 11.5,
     "position_curr": 12.6,
     "position_delta": 1.1
    },
    {
-    "query": "website design cost calculator",
-    "impressions_prev_28d": 98,
-    "impressions_curr_28d": 130,
-    "impressions_delta_pct": 32.7,
-    "position_prev": 20.3,
-    "position_curr": 23.0,
-    "position_delta": 2.7
-   },
-   {
-    "query": "estimated cost of the project",
-    "impressions_prev_28d": 119,
-    "impressions_curr_28d": 157,
-    "impressions_delta_pct": 31.9,
-    "position_prev": 35.9,
-    "position_curr": 34.5,
-    "position_delta": -1.4
-   },
-   {
-    "query": "website redesign cost",
-    "impressions_prev_28d": 362,
-    "impressions_curr_28d": 477,
-    "impressions_delta_pct": 31.8,
-    "position_prev": 39.3,
-    "position_curr": 37.6,
-    "position_delta": -1.7
-   },
-   {
-    "query": "ecommerce development cost",
-    "impressions_prev_28d": 137,
-    "impressions_curr_28d": 180,
-    "impressions_delta_pct": 31.4,
-    "position_prev": 19.2,
-    "position_curr": 20.9,
-    "position_delta": 1.7
-   },
-   {
     "query": "how much does a nonprofit website cost?",
     "impressions_prev_28d": 53,
-    "impressions_curr_28d": 69,
-    "impressions_delta_pct": 30.2,
+    "impressions_curr_28d": 72,
+    "impressions_delta_pct": 35.8,
     "position_prev": 3.3,
     "position_curr": 3.5,
     "position_delta": 0.2
    },
    {
-    "query": "web design cost calculator",
-    "impressions_prev_28d": 111,
-    "impressions_curr_28d": 144,
-    "impressions_delta_pct": 29.7,
-    "position_prev": 24.6,
-    "position_curr": 26.8,
-    "position_delta": 2.2
+    "query": "shopify website builder cost",
+    "impressions_prev_28d": 53,
+    "impressions_curr_28d": 72,
+    "impressions_delta_pct": 35.8,
+    "position_prev": 29.9,
+    "position_curr": 28.1,
+    "position_delta": -1.8
    },
    {
-    "query": "web design estimate",
-    "impressions_prev_28d": 51,
-    "impressions_curr_28d": 66,
-    "impressions_delta_pct": 29.4,
-    "position_prev": 16.6,
-    "position_curr": 14.3,
-    "position_delta": -2.3
+    "query": "estimated cost of the project",
+    "impressions_prev_28d": 119,
+    "impressions_curr_28d": 161,
+    "impressions_delta_pct": 35.3,
+    "position_prev": 35.9,
+    "position_curr": 34.3,
+    "position_delta": -1.6
+   },
+   {
+    "query": "web design cost calculator",
+    "impressions_prev_28d": 111,
+    "impressions_curr_28d": 148,
+    "impressions_delta_pct": 33.3,
+    "position_prev": 24.6,
+    "position_curr": 27.4,
+    "position_delta": 2.8
+   },
+   {
+    "query": "cost to build a web application",
+    "impressions_prev_28d": 55,
+    "impressions_curr_28d": 73,
+    "impressions_delta_pct": 32.7,
+    "position_prev": 17.6,
+    "position_curr": 16.8,
+    "position_delta": -0.8
+   },
+   {
+    "query": "how much does a landing page cost",
+    "impressions_prev_28d": 71,
+    "impressions_curr_28d": 93,
+    "impressions_delta_pct": 31.0,
+    "position_prev": 21.1,
+    "position_curr": 21.1,
+    "position_delta": 0.0
+   },
+   {
+    "query": "web application pricing guide",
+    "impressions_prev_28d": 93,
+    "impressions_curr_28d": 65,
+    "impressions_delta_pct": -30.1,
+    "position_prev": 9.9,
+    "position_curr": 16.3,
+    "position_delta": 6.4
+   },
+   {
+    "query": "landing page price",
+    "impressions_prev_28d": 50,
+    "impressions_curr_28d": 65,
+    "impressions_delta_pct": 30.0,
+    "position_prev": 10.3,
+    "position_curr": 8.8,
+    "position_delta": -1.5
+   },
+   {
+    "query": "cost of building a marketplace website",
+    "impressions_prev_28d": 67,
+    "impressions_curr_28d": 87,
+    "impressions_delta_pct": 29.9,
+    "position_prev": 13.0,
+    "position_curr": 12.3,
+    "position_delta": -0.7
+   },
+   {
+    "query": "ecommerce development cost",
+    "impressions_prev_28d": 137,
+    "impressions_curr_28d": 178,
+    "impressions_delta_pct": 29.9,
+    "position_prev": 19.2,
+    "position_curr": 21.7,
+    "position_delta": 2.5
+   },
+   {
+    "query": "harga jasa pembuatan website",
+    "impressions_prev_28d": 72,
+    "impressions_curr_28d": 93,
+    "impressions_delta_pct": 29.2,
+    "position_prev": 69.7,
+    "position_curr": 71.3,
+    "position_delta": 1.6
+   },
+   {
+    "query": "website price estimator",
+    "impressions_prev_28d": 59,
+    "impressions_curr_28d": 76,
+    "impressions_delta_pct": 28.8,
+    "position_prev": 23.4,
+    "position_curr": 25.4,
+    "position_delta": 2.0
+   },
+   {
+    "query": "wordpress website cost",
+    "impressions_prev_28d": 962,
+    "impressions_curr_28d": 1239,
+    "impressions_delta_pct": 28.8,
+    "position_prev": 12.8,
+    "position_curr": 12.6,
+    "position_delta": -0.2
    },
    {
     "query": "progressive web app development cost",
@@ -1177,94 +1241,22 @@
     "position_delta": -1.3
    },
    {
-    "query": "website redesign cost calculator",
-    "impressions_prev_28d": 50,
-    "impressions_curr_28d": 64,
-    "impressions_delta_pct": 28.0,
-    "position_prev": 10.7,
-    "position_curr": 12.8,
-    "position_delta": 2.1
+    "query": "online cost estimates",
+    "impressions_prev_28d": 88,
+    "impressions_curr_28d": 113,
+    "impressions_delta_pct": 28.4,
+    "position_prev": 43.4,
+    "position_curr": 45.6,
+    "position_delta": 2.2
    },
    {
-    "query": "harga jasa pembuatan website",
-    "impressions_prev_28d": 72,
-    "impressions_curr_28d": 92,
-    "impressions_delta_pct": 27.8,
-    "position_prev": 69.7,
-    "position_curr": 71.1,
-    "position_delta": 1.4
-   },
-   {
-    "query": "shopify website builder cost",
-    "impressions_prev_28d": 53,
-    "impressions_curr_28d": 67,
-    "impressions_delta_pct": 26.4,
-    "position_prev": 29.9,
-    "position_curr": 28.4,
-    "position_delta": -1.5
-   },
-   {
-    "query": "attorney website cost",
-    "impressions_prev_28d": 211,
-    "impressions_curr_28d": 266,
-    "impressions_delta_pct": 26.1,
-    "position_prev": 13.7,
-    "position_curr": 13.6,
-    "position_delta": -0.1
-   },
-   {
-    "query": "wordpress website cost",
-    "impressions_prev_28d": 962,
-    "impressions_curr_28d": 1213,
-    "impressions_delta_pct": 26.1,
-    "position_prev": 12.8,
-    "position_curr": 12.6,
-    "position_delta": -0.2
-   },
-   {
-    "query": "landing page price",
-    "impressions_prev_28d": 50,
-    "impressions_curr_28d": 63,
-    "impressions_delta_pct": 26.0,
-    "position_prev": 10.3,
-    "position_curr": 8.8,
-    "position_delta": -1.5
-   },
-   {
-    "query": "how much does a landing page cost",
-    "impressions_prev_28d": 71,
-    "impressions_curr_28d": 89,
-    "impressions_delta_pct": 25.4,
-    "position_prev": 21.1,
-    "position_curr": 21,
-    "position_delta": -0.1
-   },
-   {
-    "query": "website price estimator",
-    "impressions_prev_28d": 59,
-    "impressions_curr_28d": 74,
-    "impressions_delta_pct": 25.4,
-    "position_prev": 23.4,
-    "position_curr": 25.1,
-    "position_delta": 1.7
-   },
-   {
-    "query": "how much does an mvp cost",
-    "impressions_prev_28d": 135,
-    "impressions_curr_28d": 101,
-    "impressions_delta_pct": -25.2,
-    "position_prev": 44.9,
-    "position_curr": 42.0,
-    "position_delta": -2.9
-   },
-   {
-    "query": "estimate cost",
-    "impressions_prev_28d": 85,
-    "impressions_curr_28d": 106,
-    "impressions_delta_pct": 24.7,
-    "position_prev": 30.1,
-    "position_curr": 32.2,
-    "position_delta": 2.1
+    "query": "domain price checker",
+    "impressions_prev_28d": 76,
+    "impressions_curr_28d": 97,
+    "impressions_delta_pct": 27.6,
+    "position_prev": 10.1,
+    "position_curr": 10.8,
+    "position_delta": 0.7
    }
   ]
  },
