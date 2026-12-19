@@ -1,63 +1,63 @@
 {
-  "generated_utc": "2026-12-18T16:35:34.002584Z",
+  "generated_utc": "2026-12-19T04:35:13.914946Z",
   "note": "REAL numbers pulled by the desktop for the blind cloud loop. See docs/OS/ledger/KPIS.md for interpretation.",
   "gsc": {
-    "generated": "2026-12-18",
+    "generated": "2026-12-19",
     "totals_28d": {
-      "clicks": 284,
-      "impressions": 118334,
-      "ctr": 0.24,
-      "position": 13.9
+      "clicks": 289,
+      "impressions": 122644,
+      "ctr": 0.236,
+      "position": 13.83
     },
     "totals_7d": {
-      "clicks": 79,
-      "impressions": 41647,
-      "ctr": 0.19,
-      "position": 12.71
+      "clicks": 77,
+      "impressions": 41506,
+      "ctr": 0.186,
+      "position": 12.91
     },
     "totals_90d": {
-      "clicks": 659,
-      "impressions": 205773,
-      "ctr": 0.32,
-      "position": 14.57
+      "clicks": 666,
+      "impressions": 210714,
+      "ctr": 0.316,
+      "position": 14.55
     },
     "totals_28d_prev": {
-      "clicks": 174,
-      "impressions": 44397,
-      "ctr": 0.392,
-      "position": 16.88
+      "clicks": 179,
+      "impressions": 45003,
+      "ctr": 0.398,
+      "position": 16.73
     },
     "totals_7d_prev": {
-      "clicks": 104,
-      "impressions": 34678,
-      "ctr": 0.3,
-      "position": 13.97
+      "clicks": 107,
+      "impressions": 36318,
+      "ctr": 0.295,
+      "position": 13.12
     },
     "windows": {
       "current_28d": [
-        "2026-11-19",
-        "2026-12-16"
+        "2026-11-20",
+        "2026-12-17"
       ],
       "previous_28d": [
-        "2026-10-22",
-        "2026-11-18"
+        "2026-10-23",
+        "2026-11-19"
       ],
       "current_7d": [
-        "2026-12-10",
-        "2026-12-16"
+        "2026-12-11",
+        "2026-12-17"
       ],
       "previous_7d": [
-        "2026-12-03",
-        "2026-12-09"
+        "2026-12-04",
+        "2026-12-10"
       ],
       "current_90d": [
-        "2026-09-18",
-        "2026-12-16"
+        "2026-09-19",
+        "2026-12-17"
       ]
     },
     "junk_28d": {
-      "impressions": 7798,
-      "queries": 211,
+      "impressions": 8003,
+      "queries": 215,
       "sample": [
         "\"ai app development cost",
         "\"how do i estimate total cost including delivery fees, install kits",
@@ -65,9 +65,9 @@
       ]
     },
     "totals_28d_clean": {
-      "clicks": 284,
-      "impressions": 110536,
-      "ctr": 0.257
+      "clicks": 289,
+      "impressions": 114641,
+      "ctr": 0.252
     },
     "citation_floor_alerts": []
   },
@@ -95,20 +95,20 @@
       "sys:lastrun": 11
     },
     "affiliate_clicks": {
-      "total": 591,
-      "last7d": 142,
+      "total": 595,
+      "last7d": 146,
       "by_slug": {
-        "fiverr": 375,
-        "shopify": 151,
+        "fiverr": 376,
+        "shopify": 154,
         "wix": 59,
         "hostinger": 6
       },
-      "rows_before_bot_filter": 691,
-      "excluded_by_is_bot_flag": 100,
+      "rows_before_bot_filter": 697,
+      "excluded_by_is_bot_flag": 102,
       "residual_bot_ua_after_filter": 0,
-      "distinct_ip_hashes": 452,
-      "ip_hash_coverage_pct": 91.0,
-      "note": "user_ip_hash is NULL on 62 of 691 rows (91% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 100 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
+      "distinct_ip_hashes": 457,
+      "ip_hash_coverage_pct": 91.1,
+      "note": "user_ip_hash is NULL on 62 of 697 rows (91% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 102 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
     },
     "scopebit_clicks": {
       "total": 28,
@@ -146,37 +146,37 @@
     },
     "/cost/hire/": {
       "pages_with_data": 9,
-      "impressions": 385,
+      "impressions": 392,
       "clicks": 0
     },
     "/cost/app-like/": {
-      "pages_with_data": 23,
-      "impressions": 69,
+      "pages_with_data": 22,
+      "impressions": 68,
       "clicks": 2
     },
     "/cost/industry/": {
-      "pages_with_data": 119,
-      "impressions": 1934,
-      "clicks": 19
+      "pages_with_data": 120,
+      "impressions": 2077,
+      "clicks": 20
     },
     "/software-development-budget-2027": {
       "pages_with_data": 1,
-      "impressions": 81,
+      "impressions": 92,
       "clicks": 1
     },
     "/freelance-website-cost": {
       "pages_with_data": 1,
-      "impressions": 6291,
-      "clicks": 15
+      "impressions": 6337,
+      "clicks": 16
     },
     "/restaurant-website-cost": {
       "pages_with_data": 1,
-      "impressions": 1585,
-      "clicks": 7
+      "impressions": 1602,
+      "clicks": 6
     },
     "/nonprofit-website-cost": {
       "pages_with_data": 1,
-      "impressions": 2532,
+      "impressions": 2568,
       "clicks": 20
     }
   }
