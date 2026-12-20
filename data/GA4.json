@@ -1,6 +1,6 @@
 {
   "property": "532181981",
-  "generated_utc": "2026-12-19T16:35:40Z",
+  "generated_utc": "2026-12-20T04:35:40Z",
   "channels_7d": [
     {
       "channel": "Direct",
@@ -14,7 +14,7 @@
       "sessions": "83",
       "users": "73",
       "engagementRate": "0.5662650602409639",
-      "avgDuration": "113.70757428915664"
+      "avgDuration": "129.9567231686747"
     },
     {
       "channel": "Referral",
@@ -32,10 +32,10 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": "5",
-      "users": "5",
-      "engagementRate": "0.2",
-      "avgDuration": "205.293967"
+      "sessions": "4",
+      "users": "4",
+      "engagementRate": "0.25",
+      "avgDuration": "256.61745875"
     },
     {
       "channel": "Organic Social",
@@ -48,17 +48,17 @@
   "channels_28d": [
     {
       "channel": "Direct",
-      "sessions": "4615",
+      "sessions": "4618",
       "users": "4176",
-      "engagementRate": "0.36684723726977247",
-      "avgDuration": "49.847480495124586"
+      "engagementRate": "0.36660892161108705",
+      "avgDuration": "49.815097982893029"
     },
     {
       "channel": "Organic Search",
       "sessions": "412",
       "users": "336",
       "engagementRate": "0.52184466019417475",
-      "avgDuration": "107.77933347330097"
+      "avgDuration": "111.05282705825243"
     },
     {
       "channel": "Email",
@@ -72,14 +72,14 @@
       "sessions": "67",
       "users": "50",
       "engagementRate": "0.5074626865671642",
-      "avgDuration": "88.602903597014915"
+      "avgDuration": "88.602903597014929"
     },
     {
       "channel": "Unassigned",
-      "sessions": "49",
-      "users": "48",
-      "engagementRate": "0.10204081632653061",
-      "avgDuration": "193.78893697959185"
+      "sessions": "48",
+      "users": "47",
+      "engagementRate": "0.10416666666666667",
+      "avgDuration": "197.8262065"
     },
     {
       "channel": "AI Assistant",
@@ -117,8 +117,8 @@
   "top_sources_28d": [
     {
       "source": "(direct)",
-      "sessions": "4615",
-      "engagementRate": "0.36684723726977247"
+      "sessions": "4618",
+      "engagementRate": "0.36660892161108705"
     },
     {
       "source": "google",
@@ -137,7 +137,7 @@
     },
     {
       "source": "(not set)",
-      "sessions": "42",
+      "sessions": "41",
       "engagementRate": "0"
     },
     {
@@ -281,8 +281,8 @@
     },
     {
       "landing": "(not set)",
-      "sessions": "201",
-      "engagementRate": "0.03482587064676617"
+      "sessions": "208",
+      "engagementRate": "0.033653846153846152"
     },
     {
       "landing": "/calculator",
