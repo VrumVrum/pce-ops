@@ -1,63 +1,63 @@
 {
-  "generated_utc": "2026-12-23T16:35:15.296629Z",
+  "generated_utc": "2026-12-24T04:35:14.742757Z",
   "note": "REAL numbers pulled by the desktop for the blind cloud loop. See docs/OS/ledger/KPIS.md for interpretation.",
   "gsc": {
-    "generated": "2026-12-23",
+    "generated": "2026-12-24",
     "totals_28d": {
-      "clicks": 289,
-      "impressions": 144641,
-      "ctr": 0.2,
-      "position": 13.45
+      "clicks": 295,
+      "impressions": 151646,
+      "ctr": 0.195,
+      "position": 13.27
     },
     "totals_7d": {
-      "clicks": 69,
-      "impressions": 48643,
-      "ctr": 0.142,
-      "position": 12.47
+      "clicks": 70,
+      "impressions": 52001,
+      "ctr": 0.135,
+      "position": 12.14
     },
     "totals_90d": {
-      "clicks": 678,
-      "impressions": 234183,
-      "ctr": 0.29,
-      "position": 14.34
+      "clicks": 682,
+      "impressions": 241976,
+      "ctr": 0.282,
+      "position": 14.22
     },
     "totals_28d_prev": {
-      "clicks": 177,
-      "impressions": 46997,
-      "ctr": 0.377,
-      "position": 16.24
+      "clicks": 179,
+      "impressions": 47872,
+      "ctr": 0.374,
+      "position": 16.13
     },
     "totals_7d_prev": {
-      "clicks": 80,
-      "impressions": 40667,
-      "ctr": 0.197,
-      "position": 12.77
+      "clicks": 76,
+      "impressions": 41230,
+      "ctr": 0.184,
+      "position": 12.75
     },
     "windows": {
       "current_28d": [
-        "2026-11-24",
-        "2026-12-21"
+        "2026-11-25",
+        "2026-12-22"
       ],
       "previous_28d": [
-        "2026-10-27",
-        "2026-11-23"
+        "2026-10-28",
+        "2026-11-24"
       ],
       "current_7d": [
-        "2026-12-15",
-        "2026-12-21"
+        "2026-12-16",
+        "2026-12-22"
       ],
       "previous_7d": [
-        "2026-12-08",
-        "2026-12-14"
+        "2026-12-09",
+        "2026-12-15"
       ],
       "current_90d": [
-        "2026-09-23",
-        "2026-12-21"
+        "2026-09-24",
+        "2026-12-22"
       ]
     },
     "junk_28d": {
-      "impressions": 9188,
-      "queries": 226,
+      "impressions": 9366,
+      "queries": 232,
       "sample": [
         "\"ai app development cost",
         "\"how do i estimate total cost including delivery fees, install kits",
@@ -65,19 +65,19 @@
       ]
     },
     "totals_28d_clean": {
-      "clicks": 289,
-      "impressions": 135453,
-      "ctr": 0.213
+      "clicks": 295,
+      "impressions": 142280,
+      "ctr": 0.207
     },
     "citation_floor_alerts": []
   },
   "supabase": {
-    "leads_total": 35817,
+    "leads_total": 35818,
     "leads_by_context": {
-      "unsub": 32,
+      "unsub": 33,
       "sys:lastrun": 16,
       "quotes": 3,
-      "sponsor-offer": 949
+      "sponsor-offer": 948
     },
     "real_human_leads": 3,
     "api_keys": 0,
@@ -91,24 +91,24 @@
     "real_human_leads_note": "real_human_leads (3) is the ORIGINAL field and still counts every lead-context row regardless of who sent it. real_human_leads_strict (3) additionally drops every row whose user_agent is shared across >=5 distinct ip_hash values, i.e. a bot fleet. 0.0% of the headline was that fleet. Quote the strict number as the conversion KPI; the gross number is kept only so the two can be compared over time.",
     "build_intent_count": 0,
     "drip_stages": {
-      "sponsor-offer": 949,
+      "sponsor-offer": 948,
       "sys:lastrun": 16
     },
     "affiliate_clicks": {
-      "total": 639,
+      "total": 641,
       "last7d": 61,
       "by_slug": {
-        "fiverr": 402,
-        "shopify": 171,
+        "fiverr": 403,
+        "shopify": 172,
         "wix": 60,
         "hostinger": 6
       },
-      "rows_before_bot_filter": 747,
+      "rows_before_bot_filter": 749,
       "excluded_by_is_bot_flag": 108,
       "residual_bot_ua_after_filter": 0,
-      "distinct_ip_hashes": 504,
+      "distinct_ip_hashes": 506,
       "ip_hash_coverage_pct": 91.7,
-      "note": "user_ip_hash is NULL on 62 of 747 rows (92% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 108 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
+      "note": "user_ip_hash is NULL on 62 of 749 rows (92% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 108 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
     },
     "scopebit_clicks": {
       "total": 29,
@@ -126,7 +126,7 @@
   "shipped_asset_performance": {
     "/tools/rfp-generator": {
       "pages_with_data": 2,
-      "impressions": 10,
+      "impressions": 11,
       "clicks": 0
     },
     "/tools/freelancer-quote-generator": {
@@ -146,38 +146,38 @@
     },
     "/cost/hire/": {
       "pages_with_data": 9,
-      "impressions": 419,
+      "impressions": 444,
       "clicks": 0
     },
     "/cost/app-like/": {
       "pages_with_data": 21,
-      "impressions": 75,
+      "impressions": 78,
       "clicks": 2
     },
     "/cost/industry/": {
-      "pages_with_data": 123,
-      "impressions": 2573,
+      "pages_with_data": 125,
+      "impressions": 2701,
       "clicks": 21
     },
     "/software-development-budget-2027": {
       "pages_with_data": 1,
-      "impressions": 102,
+      "impressions": 109,
       "clicks": 2
     },
     "/freelance-website-cost": {
       "pages_with_data": 1,
-      "impressions": 6675,
-      "clicks": 17
+      "impressions": 6835,
+      "clicks": 19
     },
     "/restaurant-website-cost": {
       "pages_with_data": 1,
-      "impressions": 1654,
+      "impressions": 1658,
       "clicks": 6
     },
     "/nonprofit-website-cost": {
       "pages_with_data": 1,
-      "impressions": 2734,
-      "clicks": 17
+      "impressions": 2768,
+      "clicks": 16
     }
   }
 }
