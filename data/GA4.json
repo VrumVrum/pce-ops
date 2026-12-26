@@ -1,27 +1,20 @@
 {
   "property": "532181981",
-  "generated_utc": "2026-12-25T16:35:41Z",
+  "generated_utc": "2026-12-26T04:35:38Z",
   "channels_7d": [
     {
       "channel": "Direct",
-      "sessions": "360",
+      "sessions": "359",
       "users": "323",
-      "engagementRate": "0.2388888888888889",
-      "avgDuration": "43.08478321388889"
+      "engagementRate": "0.24233983286908078",
+      "avgDuration": "45.162921852367688"
     },
     {
       "channel": "Organic Search",
       "sessions": "81",
       "users": "64",
-      "engagementRate": "0.4567901234567901",
-      "avgDuration": "87.249304259259262"
-    },
-    {
-      "channel": "Unassigned",
-      "sessions": "9",
-      "users": "8",
-      "engagementRate": "0.22222222222222221",
-      "avgDuration": "5.8198223333333328"
+      "engagementRate": "0.46913580246913578",
+      "avgDuration": "90.840538555555554"
     },
     {
       "channel": "Referral",
@@ -29,6 +22,13 @@
       "users": "4",
       "engagementRate": "0.5",
       "avgDuration": "14.053620666666667"
+    },
+    {
+      "channel": "Unassigned",
+      "sessions": "6",
+      "users": "5",
+      "engagementRate": "0.33333333333333331",
+      "avgDuration": "8.7297335"
     },
     {
       "channel": "AI Assistant",
@@ -41,17 +41,17 @@
   "channels_28d": [
     {
       "channel": "Direct",
-      "sessions": "4621",
+      "sessions": "4608",
       "users": "4139",
-      "engagementRate": "0.35208829257736418",
-      "avgDuration": "48.252655495996542"
+      "engagementRate": "0.3532986111111111",
+      "avgDuration": "48.54133854926215"
     },
     {
       "channel": "Organic Search",
-      "sessions": "404",
+      "sessions": "405",
       "users": "331",
-      "engagementRate": "0.49752475247524752",
-      "avgDuration": "97.436300378712872"
+      "engagementRate": "0.49876543209876545",
+      "avgDuration": "97.913963780246917"
     },
     {
       "channel": "Referral",
@@ -62,10 +62,10 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": "51",
-      "users": "49",
-      "engagementRate": "0.098039215686274508",
-      "avgDuration": "132.34685558823529"
+      "sessions": "48",
+      "users": "46",
+      "engagementRate": "0.10416666666666667",
+      "avgDuration": "140.6185340625"
     },
     {
       "channel": "Email",
@@ -110,13 +110,13 @@
   "top_sources_28d": [
     {
       "source": "(direct)",
-      "sessions": "4621",
-      "engagementRate": "0.35208829257736418"
+      "sessions": "4608",
+      "engagementRate": "0.3532986111111111"
     },
     {
       "source": "google",
-      "sessions": "345",
-      "engagementRate": "0.5043478260869565"
+      "sessions": "346",
+      "engagementRate": "0.5057803468208093"
     },
     {
       "source": "drip",
@@ -124,14 +124,14 @@
       "engagementRate": "0.32653061224489793"
     },
     {
-      "source": "(not set)",
-      "sessions": "43",
-      "engagementRate": "0"
-    },
-    {
       "source": "bing",
       "sessions": "43",
       "engagementRate": "0.39534883720930231"
+    },
+    {
+      "source": "(not set)",
+      "sessions": "40",
+      "engagementRate": "0"
     },
     {
       "source": "chatgpt.com",
@@ -284,8 +284,8 @@
     },
     {
       "landing": "(not set)",
-      "sessions": "200",
-      "engagementRate": "0.025"
+      "sessions": "202",
+      "engagementRate": "0.024752475247524754"
     },
     {
       "landing": "/calculator",
