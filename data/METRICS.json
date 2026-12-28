@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28T10:05:01.518935Z",
+  "generated_utc": "2026-12-28T16:35:14.849403Z",
   "note": "REAL numbers pulled by the desktop for the blind cloud loop. See docs/OS/ledger/KPIS.md for interpretation.",
   "gsc": {
     "generated": "2026-12-28",
@@ -96,25 +96,25 @@
       "sys:lastrun": 21
     },
     "affiliate_clicks": {
-      "total": 675,
-      "last7d": 62,
+      "total": 677,
+      "last7d": 58,
       "by_slug": {
-        "fiverr": 430,
+        "fiverr": 431,
         "shopify": 176,
-        "wix": 63,
+        "wix": 64,
         "hostinger": 6
       },
-      "rows_before_bot_filter": 791,
+      "rows_before_bot_filter": 793,
       "excluded_by_is_bot_flag": 116,
       "residual_bot_ua_after_filter": 0,
-      "distinct_ip_hashes": 543,
+      "distinct_ip_hashes": 545,
       "ip_hash_coverage_pct": 92.2,
-      "note": "user_ip_hash is NULL on 62 of 791 rows (92% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 116 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
+      "note": "user_ip_hash is NULL on 62 of 793 rows (92% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 116 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
     },
     "scopebit_clicks": {
       "total": 29,
       "last7d": 1,
-      "last28d": 23,
+      "last28d": 22,
       "by_placement": {
         "footer": 27,
         "about": 1,
