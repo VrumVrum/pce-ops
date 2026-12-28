@@ -1,13 +1,13 @@
 {
   "property": "532181981",
-  "generated_utc": "2026-12-27T16:35:42Z",
+  "generated_utc": "2026-12-28T04:35:40Z",
   "channels_7d": [
     {
       "channel": "Direct",
-      "sessions": "376",
+      "sessions": "375",
       "users": "326",
-      "engagementRate": "0.24202127659574468",
-      "avgDuration": "48.153353138297881"
+      "engagementRate": "0.25066666666666665",
+      "avgDuration": "76.681910341333335"
     },
     {
       "channel": "Organic Search",
@@ -18,10 +18,10 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": "7",
-      "users": "5",
-      "engagementRate": "0.14285714285714285",
-      "avgDuration": "619.16068557142864"
+      "sessions": "4",
+      "users": "3",
+      "engagementRate": "0.25",
+      "avgDuration": "5.935482"
     },
     {
       "channel": "AI Assistant",
@@ -41,17 +41,17 @@
   "channels_28d": [
     {
       "channel": "Direct",
-      "sessions": "4642",
+      "sessions": "4635",
       "users": "4131",
-      "engagementRate": "0.34920292977165013",
-      "avgDuration": "47.908134428694524"
+      "engagementRate": "0.35059331175836028",
+      "avgDuration": "50.27823422135922"
     },
     {
       "channel": "Organic Search",
       "sessions": "394",
       "users": "322",
       "engagementRate": "0.5",
-      "avgDuration": "96.244276829949229"
+      "avgDuration": "96.244276829949257"
     },
     {
       "channel": "Referral",
@@ -62,10 +62,10 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": "50",
-      "users": "47",
-      "engagementRate": "0.1",
-      "avgDuration": "221.47103239999996"
+      "sessions": "47",
+      "users": "45",
+      "engagementRate": "0.10638297872340426",
+      "avgDuration": "143.89720742553192"
     },
     {
       "channel": "AI Assistant",
@@ -115,8 +115,8 @@
   "top_sources_28d": [
     {
       "source": "(direct)",
-      "sessions": "4642",
-      "engagementRate": "0.34920292977165013"
+      "sessions": "4635",
+      "engagementRate": "0.35059331175836028"
     },
     {
       "source": "google",
@@ -124,14 +124,14 @@
       "engagementRate": "0.50887573964497046"
     },
     {
-      "source": "(not set)",
-      "sessions": "43",
-      "engagementRate": "0"
-    },
-    {
       "source": "bing",
       "sessions": "41",
       "engagementRate": "0.41463414634146339"
+    },
+    {
+      "source": "(not set)",
+      "sessions": "40",
+      "engagementRate": "0"
     },
     {
       "source": "drip",
@@ -294,8 +294,8 @@
     },
     {
       "landing": "(not set)",
-      "sessions": "204",
-      "engagementRate": "0.024509803921568627"
+      "sessions": "205",
+      "engagementRate": "0.024390243902439025"
     },
     {
       "landing": "/calculator",
@@ -315,7 +315,7 @@
     {
       "landing": "/for-agencies",
       "sessions": "76",
-      "engagementRate": "0.631578947368421"
+      "engagementRate": "0.67105263157894735"
     },
     {
       "landing": "/blog/d2Vic2l0ZS",

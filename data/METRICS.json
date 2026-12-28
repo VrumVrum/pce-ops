@@ -1,86 +1,87 @@
 {
-  "generated_utc": "2026-12-27T16:35:15.541933Z",
+  "generated_utc": "2026-12-28T04:35:15.046431Z",
   "note": "REAL numbers pulled by the desktop for the blind cloud loop. See docs/OS/ledger/KPIS.md for interpretation.",
   "gsc": {
-    "generated": "2026-12-27",
+    "generated": "2026-12-28",
     "totals_28d": {
-      "clicks": 300,
-      "impressions": 168273,
-      "ctr": 0.178,
-      "position": 12.87
+      "clicks": 297,
+      "impressions": 174417,
+      "ctr": 0.17,
+      "position": 12.78
     },
     "totals_7d": {
-      "clicks": 57,
-      "impressions": 59949,
-      "ctr": 0.095,
-      "position": 11.55
+      "clicks": 58,
+      "impressions": 63095,
+      "ctr": 0.092,
+      "position": 11.46
     },
     "totals_90d": {
-      "clicks": 691,
-      "impressions": 264960,
-      "ctr": 0.261,
-      "position": 14.01
+      "clicks": 688,
+      "impressions": 273075,
+      "ctr": 0.252,
+      "position": 13.97
     },
     "totals_28d_prev": {
-      "clicks": 186,
-      "impressions": 53718,
-      "ctr": 0.346,
-      "position": 15.93
+      "clicks": 190,
+      "impressions": 55665,
+      "ctr": 0.341,
+      "position": 15.89
     },
     "totals_7d_prev": {
-      "clicks": 74,
-      "impressions": 41630,
-      "ctr": 0.178,
-      "position": 13.17
+      "clicks": 75,
+      "impressions": 42400,
+      "ctr": 0.177,
+      "position": 13.25
     },
     "windows": {
       "current_28d": [
-        "2026-11-28",
-        "2026-12-25"
+        "2026-11-29",
+        "2026-12-26"
       ],
       "previous_28d": [
-        "2026-10-31",
-        "2026-11-27"
+        "2026-11-01",
+        "2026-11-28"
       ],
       "current_7d": [
-        "2026-12-19",
-        "2026-12-25"
+        "2026-12-20",
+        "2026-12-26"
       ],
       "previous_7d": [
-        "2026-12-12",
-        "2026-12-18"
+        "2026-12-13",
+        "2026-12-19"
       ],
       "current_90d": [
-        "2026-09-27",
-        "2026-12-25"
+        "2026-09-28",
+        "2026-12-26"
       ]
     },
     "junk_28d": {
-      "impressions": 10016,
-      "queries": 247,
+      "impressions": 10297,
+      "queries": 269,
       "sample": [
         "\"wordpress maintenance cost\"",
-        "per-prospect lookup fees for non-profits\"",
-        "yasaf - ag\u00eancia de sites e marketing digital, tr\u00e1fego pago, \"saas,\" cria\u00e7\u00e3o de sites e app"
+        "(\"sap commerce\" or \"sap hybris\" or \"adobe commerce\" or \"magento\" or \"end of life\" or \"end of support\") (migration or replatforming or \"platform migration\" or \"legacy migration\") (retailer or manufacturer or \"b2b\" or enterprise) (germany or austria or switzerland or dach or europe) -site:linkedin.com -site:twitter.com",
+        "per-prospect lookup fees for non-profits\""
       ]
     },
     "totals_28d_clean": {
-      "clicks": 300,
-      "impressions": 158257,
-      "ctr": 0.19
+      "clicks": 297,
+      "impressions": 164120,
+      "ctr": 0.181
     },
     "citation_floor_alerts": []
   },
   "supabase": {
-    "leads_total": 35822,
+    "leads_total": 35824,
     "leads_by_context": {
+      "api_key": 2,
       "sys:lastrun": 20,
       "unsub": 33,
       "quotes": 3,
-      "sponsor-offer": 944
+      "sponsor-offer": 942
     },
     "real_human_leads": 3,
-    "api_keys": 0,
+    "api_keys": 2,
     "real_human_leads_strict": 3,
     "bot_lead_share": 0.0,
     "bot_leads": 0,
@@ -91,12 +92,12 @@
     "real_human_leads_note": "real_human_leads (3) is the ORIGINAL field and still counts every lead-context row regardless of who sent it. real_human_leads_strict (3) additionally drops every row whose user_agent is shared across >=5 distinct ip_hash values, i.e. a bot fleet. 0.0% of the headline was that fleet. Quote the strict number as the conversion KPI; the gross number is kept only so the two can be compared over time.",
     "build_intent_count": 0,
     "drip_stages": {
-      "sponsor-offer": 944,
+      "sponsor-offer": 942,
       "sys:lastrun": 20
     },
     "affiliate_clicks": {
       "total": 671,
-      "last7d": 70,
+      "last7d": 63,
       "by_slug": {
         "fiverr": 426,
         "shopify": 176,
@@ -146,7 +147,7 @@
     },
     "/cost/hire/": {
       "pages_with_data": 9,
-      "impressions": 445,
+      "impressions": 450,
       "clicks": 0
     },
     "/cost/app-like/": {
@@ -155,28 +156,28 @@
       "clicks": 2
     },
     "/cost/industry/": {
-      "pages_with_data": 116,
-      "impressions": 3075,
+      "pages_with_data": 113,
+      "impressions": 3190,
       "clicks": 22
     },
     "/software-development-budget-2027": {
       "pages_with_data": 1,
-      "impressions": 113,
+      "impressions": 115,
       "clicks": 1
     },
     "/freelance-website-cost": {
       "pages_with_data": 1,
-      "impressions": 6704,
-      "clicks": 17
+      "impressions": 6682,
+      "clicks": 18
     },
     "/restaurant-website-cost": {
       "pages_with_data": 1,
-      "impressions": 1798,
+      "impressions": 1830,
       "clicks": 5
     },
     "/nonprofit-website-cost": {
       "pages_with_data": 1,
-      "impressions": 2864,
+      "impressions": 2895,
       "clicks": 16
     }
   }
