@@ -1,64 +1,57 @@
 {
   "property": "532181981",
-  "generated_utc": "2026-12-29T04:35:37Z",
+  "generated_utc": "2026-12-29T16:35:37Z",
   "channels_7d": [
     {
       "channel": "Direct",
-      "sessions": "385",
-      "users": "336",
-      "engagementRate": "0.2779220779220779",
-      "avgDuration": "81.4466021090909"
+      "sessions": "403",
+      "users": "350",
+      "engagementRate": "0.28287841191067",
+      "avgDuration": "74.683644987593055"
     },
     {
       "channel": "Organic Search",
-      "sessions": "70",
-      "users": "61",
-      "engagementRate": "0.51428571428571423",
-      "avgDuration": "87.435284857142861"
-    },
-    {
-      "channel": "Unassigned",
-      "sessions": "4",
-      "users": "3",
-      "engagementRate": "0.25",
-      "avgDuration": "5.935482"
+      "sessions": "68",
+      "users": "64",
+      "engagementRate": "0.54411764705882348",
+      "avgDuration": "101.63730504411764"
     },
     {
       "channel": "Referral",
-      "sessions": "3",
-      "users": "2",
-      "engagementRate": "0.33333333333333331",
-      "avgDuration": "4.2960266666666671"
+      "sessions": "4",
+      "users": "3",
+      "engagementRate": "0.25",
+      "avgDuration": "3.22202"
     },
     {
-      "channel": "AI Assistant",
-      "sessions": "1",
-      "users": "1",
-      "engagementRate": "0",
-      "avgDuration": "1.33266"
+      "channel": "Unassigned",
+      "sessions": "3",
+      "users": "3",
+      "engagementRate": "0.33333333333333331",
+      "avgDuration": "7.9139760000000008"
     }
   ],
   "channels_28d": [
     {
       "channel": "Direct",
-      "sessions": "4639",
-      "users": "4130",
-      "engagementRate": "0.35072213839189481",
-      "avgDuration": "49.554041665876269"
+      "sessions": "4607",
+      "users": "4115",
+      "engagementRate": "0.35120468851747338",
+      "avgDuration": "48.687897980464513"
     },
     {
       "channel": "Organic Search",
-      "sessions": "387",
-      "users": "319",
-      "engagementRate": "0.50387596899224807",
-      "avgDuration": "98.704586684754531"
+      "sessions": "381",
+      "users": "314",
+      "engagementRate": "0.5065616797900262",
+      "avgDuration": "101.67550854068242"
     },
     {
       "channel": "Referral",
-      "sessions": "66",
-      "users": "48",
-      "engagementRate": "0.48484848484848486",
-      "avgDuration": "85.134911287878779"
+      "sessions": "67",
+      "users": "49",
+      "engagementRate": "0.47761194029850745",
+      "avgDuration": "83.86424097014924"
     },
     {
       "channel": "Unassigned",
@@ -69,17 +62,17 @@
     },
     {
       "channel": "AI Assistant",
-      "sessions": "29",
-      "users": "25",
-      "engagementRate": "0.58620689655172409",
-      "avgDuration": "114.97052200000002"
+      "sessions": "25",
+      "users": "22",
+      "engagementRate": "0.56",
+      "avgDuration": "105.65487112000001"
     },
     {
       "channel": "Email",
-      "sessions": "14",
-      "users": "11",
+      "sessions": "6",
+      "users": "4",
       "engagementRate": "0.5",
-      "avgDuration": "13.5074115"
+      "avgDuration": "24.031198833333335"
     },
     {
       "channel": "Organic Social",
@@ -92,13 +85,13 @@
   "ai_sources_28d": [
     {
       "source": "chatgpt.com",
-      "sessions": "19",
-      "engagementRate": "0.73684210526315785"
+      "sessions": "16",
+      "engagementRate": "0.75"
     },
     {
       "source": "gemini.google.com",
-      "sessions": "9",
-      "engagementRate": "0.22222222222222221"
+      "sessions": "8",
+      "engagementRate": "0.125"
     },
     {
       "source": "claude.ai",
@@ -111,22 +104,17 @@
       "engagementRate": "1"
     }
   ],
-  "ai_sessions_28d": 30,
+  "ai_sessions_28d": 26,
   "top_sources_28d": [
     {
       "source": "(direct)",
-      "sessions": "4639",
-      "engagementRate": "0.35072213839189481"
+      "sessions": "4607",
+      "engagementRate": "0.35120468851747338"
     },
     {
       "source": "google",
-      "sessions": "332",
-      "engagementRate": "0.51204819277108438"
-    },
-    {
-      "source": "bing",
-      "sessions": "40",
-      "engagementRate": "0.4"
+      "sessions": "329",
+      "engagementRate": "0.51063829787234039"
     },
     {
       "source": "(not set)",
@@ -134,9 +122,9 @@
       "engagementRate": "0"
     },
     {
-      "source": "chatgpt.com",
-      "sessions": "19",
-      "engagementRate": "0.73684210526315785"
+      "source": "bing",
+      "sessions": "37",
+      "engagementRate": "0.43243243243243246"
     },
     {
       "source": "mail.google.com",
@@ -144,19 +132,19 @@
       "engagementRate": "0.52631578947368418"
     },
     {
-      "source": "drip",
-      "sessions": "14",
-      "engagementRate": "0.5"
-    },
-    {
-      "source": "gemini.google.com",
-      "sessions": "9",
-      "engagementRate": "0.22222222222222221"
+      "source": "chatgpt.com",
+      "sessions": "16",
+      "engagementRate": "0.75"
     },
     {
       "source": "duckduckgo",
       "sessions": "8",
       "engagementRate": "0.75"
+    },
+    {
+      "source": "gemini.google.com",
+      "sessions": "8",
+      "engagementRate": "0.125"
     },
     {
       "source": "link.edgepilot.com",
@@ -169,6 +157,11 @@
       "engagementRate": "0.14285714285714285"
     },
     {
+      "source": "drip",
+      "sessions": "6",
+      "engagementRate": "0.5"
+    },
+    {
       "source": "mailscout.mimeld.com",
       "sessions": "4",
       "engagementRate": "0.5"
@@ -178,17 +171,17 @@
     {
       "source": "chatgpt.com",
       "landing": "/",
-      "sessions": "4"
-    },
-    {
-      "source": "chatgpt.com",
-      "landing": "(not set)",
       "sessions": "3"
     },
     {
       "source": "chatgpt.com",
       "landing": "/for-agencies",
       "sessions": "3"
+    },
+    {
+      "source": "chatgpt.com",
+      "landing": "(not set)",
+      "sessions": "2"
     },
     {
       "source": "chatgpt.com",
@@ -226,11 +219,6 @@
       "sessions": "1"
     },
     {
-      "source": "chatgpt.com",
-      "landing": "/nonprofit-website-cost",
-      "sessions": "1"
-    },
-    {
       "source": "claude.ai",
       "landing": "/blog/veterinarian-website-cost-2026",
       "sessions": "1"
@@ -243,11 +231,6 @@
     {
       "source": "gemini.google.com",
       "landing": "/",
-      "sessions": "1"
-    },
-    {
-      "source": "gemini.google.com",
-      "landing": "/blog/bubble-io-cost-2026",
       "sessions": "1"
     },
     {
@@ -279,33 +262,33 @@
   "top_landing_28d": [
     {
       "landing": "/",
-      "sessions": "841",
-      "engagementRate": "0.48394768133174793"
+      "sessions": "842",
+      "engagementRate": "0.48218527315914489"
     },
     {
       "landing": "/?subject=hafhcfdevcf",
-      "sessions": "499",
-      "engagementRate": "0.39078156312625251"
+      "sessions": "493",
+      "engagementRate": "0.39148073022312374"
     },
     {
       "landing": "/blog/klaviyo-cost-2026",
-      "sessions": "300",
-      "engagementRate": "0.49666666666666665"
+      "sessions": "291",
+      "engagementRate": "0.50171821305841924"
     },
     {
       "landing": "(not set)",
-      "sessions": "204",
-      "engagementRate": "0.029411764705882353"
+      "sessions": "201",
+      "engagementRate": "0.029850746268656716"
     },
     {
       "landing": "/calculator",
-      "sessions": "139",
-      "engagementRate": "0.43884892086330934"
+      "sessions": "137",
+      "engagementRate": "0.43795620437956206"
     },
     {
       "landing": "/blog/a2xhdml5by",
-      "sessions": "135",
-      "engagementRate": "0.362962962962963"
+      "sessions": "133",
+      "engagementRate": "0.36090225563909772"
     },
     {
       "landing": "/blog/Y3JtLWNvc3",
@@ -314,8 +297,8 @@
     },
     {
       "landing": "/for-agencies",
-      "sessions": "80",
-      "engagementRate": "0.6875"
+      "sessions": "79",
+      "engagementRate": "0.68354430379746833"
     },
     {
       "landing": "/blog/d2Vic2l0ZS",
@@ -329,8 +312,8 @@
     },
     {
       "landing": "/blog/ZWNvbW1lcm",
-      "sessions": "61",
-      "engagementRate": "0.065573770491803282"
+      "sessions": "60",
+      "engagementRate": "0.066666666666666666"
     },
     {
       "landing": "/blog/c29mdHdhcm",
@@ -344,8 +327,8 @@
     },
     {
       "landing": "/blog/c2hvcGlmeS",
-      "sessions": "52",
-      "engagementRate": "0.076923076923076927"
+      "sessions": "51",
+      "engagementRate": "0.0784313725490196"
     },
     {
       "landing": "/blog/erp-cost-calculator",
@@ -364,18 +347,18 @@
     },
     {
       "landing": "/freelance-website-cost",
-      "sessions": "40",
-      "engagementRate": "0.375"
-    },
-    {
-      "landing": "/blog/webflow-website-cost-calculator",
-      "sessions": "36",
-      "engagementRate": "0.61111111111111116"
+      "sessions": "38",
+      "engagementRate": "0.31578947368421051"
     },
     {
       "landing": "/blog/website-cost-calculator-europe",
       "sessions": "35",
       "engagementRate": "0.7142857142857143"
+    },
+    {
+      "landing": "/blog/framer-website-cost-2026",
+      "sessions": "34",
+      "engagementRate": "0.44117647058823528"
     }
   ],
   "ai_wow_alerts": [],
@@ -387,13 +370,12 @@
         "step": 1,
         "event": "begin_checkout",
         "means": "opened the calculator (wizard_started)",
-        "events": 496,
-        "users": 450,
+        "events": 490,
+        "users": 448,
         "users_from_prev_pct": null,
         "events_from_prev_pct": null,
         "fired_on_days": 28,
         "by_date": {
-          "20261130": 8,
           "20261201": 6,
           "20261202": 9,
           "20261203": 31,
@@ -420,7 +402,8 @@
           "20261224": 4,
           "20261225": 4,
           "20261226": 3,
-          "20261227": 3
+          "20261227": 3,
+          "20261228": 2
         },
         "users_from_top_pct": 100.0
       },
@@ -428,13 +411,12 @@
         "step": 2,
         "event": "step_completed",
         "means": "advanced past a wizard step",
-        "events": 547,
+        "events": 535,
         "users": 128,
-        "users_from_prev_pct": 28.4,
-        "events_from_prev_pct": 110.3,
-        "fired_on_days": 21,
+        "users_from_prev_pct": 28.6,
+        "events_from_prev_pct": 109.2,
+        "fired_on_days": 20,
         "by_date": {
-          "20261130": 12,
           "20261201": 7,
           "20261202": 6,
           "20261203": 74,
@@ -456,19 +438,18 @@
           "20261225": 5,
           "20261227": 5
         },
-        "users_from_top_pct": 28.4
+        "users_from_top_pct": 28.6
       },
       {
         "step": 3,
         "event": "view_item",
         "means": "reached a result screen (results_viewed)",
-        "events": 237,
-        "users": 212,
-        "users_from_prev_pct": 165.6,
-        "events_from_prev_pct": 43.3,
+        "events": 225,
+        "users": 201,
+        "users_from_prev_pct": 157.0,
+        "events_from_prev_pct": 42.1,
         "fired_on_days": 24,
         "by_date": {
-          "20261130": 13,
           "20261201": 7,
           "20261202": 3,
           "20261203": 18,
@@ -491,9 +472,10 @@
           "20261223": 8,
           "20261224": 2,
           "20261225": 1,
-          "20261227": 2
+          "20261227": 2,
+          "20261228": 1
         },
-        "users_from_top_pct": 47.1
+        "users_from_top_pct": 44.9
       },
       {
         "step": 4,
@@ -501,8 +483,8 @@
         "means": "submitted an email (email_capture_submitted)",
         "events": 2,
         "users": 2,
-        "users_from_prev_pct": 0.9,
-        "events_from_prev_pct": 0.8,
+        "users_from_prev_pct": 1.0,
+        "events_from_prev_pct": 0.9,
         "fired_on_days": 2,
         "by_date": {
           "20261207": 1,
@@ -528,7 +510,7 @@
       "to": "purchase",
       "users_pct": 0.0
     },
-    "headline": "begin_checkout 450 users (496 ev) -> step_completed 128 users (547 ev) -> view_item 212 users (237 ev) -> generate_lead 2 users (2 ev) -> purchase 0 users (0 ev)",
+    "headline": "begin_checkout 448 users (490 ev) -> step_completed 128 users (535 ev) -> view_item 201 users (225 ev) -> generate_lead 2 users (2 ev) -> purchase 0 users (0 ev)",
     "note": "Users are DISTINCT per window (separate undated query); events are raw counts. A step with 0 is a genuine zero: the query succeeded and GA4 has no such event in the window. Percentages are of the step immediately above, null where that step is itself 0."
   },
   "funnel_7d": {
@@ -545,13 +527,13 @@
         "events_from_prev_pct": null,
         "fired_on_days": 7,
         "by_date": {
-          "20261221": 2,
           "20261222": 3,
           "20261223": 8,
           "20261224": 4,
           "20261225": 4,
           "20261226": 3,
-          "20261227": 3
+          "20261227": 3,
+          "20261228": 2
         },
         "users_from_top_pct": 100.0
       },
@@ -577,20 +559,20 @@
         "step": 3,
         "event": "view_item",
         "means": "reached a result screen (results_viewed)",
-        "events": 19,
-        "users": 17,
-        "users_from_prev_pct": 212.5,
-        "events_from_prev_pct": 42.2,
+        "events": 16,
+        "users": 14,
+        "users_from_prev_pct": 175.0,
+        "events_from_prev_pct": 35.6,
         "fired_on_days": 6,
         "by_date": {
-          "20261221": 4,
           "20261222": 2,
           "20261223": 8,
           "20261224": 2,
           "20261225": 1,
-          "20261227": 2
+          "20261227": 2,
+          "20261228": 1
         },
-        "users_from_top_pct": 65.4
+        "users_from_top_pct": 53.8
       },
       {
         "step": 4,
@@ -622,7 +604,7 @@
       "to": "generate_lead",
       "users_pct": 0.0
     },
-    "headline": "begin_checkout 26 users (27 ev) -> step_completed 8 users (45 ev) -> view_item 17 users (19 ev) -> generate_lead 0 users (0 ev) -> purchase 0 users (0 ev)",
+    "headline": "begin_checkout 26 users (27 ev) -> step_completed 8 users (45 ev) -> view_item 14 users (16 ev) -> generate_lead 0 users (0 ev) -> purchase 0 users (0 ev)",
     "note": "Users are DISTINCT per window (separate undated query); events are raw counts. A step with 0 is a genuine zero: the query succeeded and GA4 has no such event in the window. Percentages are of the step immediately above, null where that step is itself 0."
   },
   "funnel_28d_human": {
@@ -633,13 +615,12 @@
         "step": 1,
         "event": "begin_checkout",
         "means": "opened the calculator (wizard_started)",
-        "events": 322,
-        "users": 287,
+        "events": 317,
+        "users": 285,
         "users_from_prev_pct": null,
         "events_from_prev_pct": null,
         "fired_on_days": 26,
         "by_date": {
-          "20261130": 6,
           "20261201": 4,
           "20261202": 9,
           "20261203": 23,
@@ -664,7 +645,8 @@
           "20261224": 1,
           "20261225": 3,
           "20261226": 2,
-          "20261227": 1
+          "20261227": 1,
+          "20261228": 1
         },
         "users_from_top_pct": 100.0
       },
@@ -672,13 +654,12 @@
         "step": 2,
         "event": "step_completed",
         "means": "advanced past a wizard step",
-        "events": 306,
+        "events": 294,
         "users": 65,
-        "users_from_prev_pct": 22.6,
-        "events_from_prev_pct": 95.0,
-        "fired_on_days": 18,
+        "users_from_prev_pct": 22.8,
+        "events_from_prev_pct": 92.7,
+        "fired_on_days": 17,
         "by_date": {
-          "20261130": 12,
           "20261201": 5,
           "20261202": 6,
           "20261203": 51,
@@ -697,19 +678,18 @@
           "20261223": 21,
           "20261225": 5
         },
-        "users_from_top_pct": 22.6
+        "users_from_top_pct": 22.8
       },
       {
         "step": 3,
         "event": "view_item",
         "means": "reached a result screen (results_viewed)",
-        "events": 147,
-        "users": 130,
-        "users_from_prev_pct": 200.0,
-        "events_from_prev_pct": 48.0,
+        "events": 136,
+        "users": 119,
+        "users_from_prev_pct": 183.1,
+        "events_from_prev_pct": 46.3,
         "fired_on_days": 23,
         "by_date": {
-          "20261130": 12,
           "20261201": 5,
           "20261202": 3,
           "20261203": 13,
@@ -731,9 +711,10 @@
           "20261223": 7,
           "20261224": 1,
           "20261225": 1,
-          "20261227": 1
+          "20261227": 1,
+          "20261228": 1
         },
-        "users_from_top_pct": 45.3
+        "users_from_top_pct": 41.8
       },
       {
         "step": 4,
@@ -741,8 +722,8 @@
         "means": "submitted an email (email_capture_submitted)",
         "events": 2,
         "users": 2,
-        "users_from_prev_pct": 1.5,
-        "events_from_prev_pct": 1.4,
+        "users_from_prev_pct": 1.7,
+        "events_from_prev_pct": 1.5,
         "fired_on_days": 2,
         "by_date": {
           "20261207": 1,
@@ -768,7 +749,7 @@
       "to": "purchase",
       "users_pct": 0.0
     },
-    "headline": "begin_checkout 287 users (322 ev) -> step_completed 65 users (306 ev) -> view_item 130 users (147 ev) -> generate_lead 2 users (2 ev) -> purchase 0 users (0 ev)",
+    "headline": "begin_checkout 285 users (317 ev) -> step_completed 65 users (294 ev) -> view_item 119 users (136 ev) -> generate_lead 2 users (2 ev) -> purchase 0 users (0 ev)",
     "note": "Users are DISTINCT per window (separate undated query); events are raw counts. A step with 0 is a genuine zero: the query succeeded and GA4 has no such event in the window. Percentages are of the step immediately above, null where that step is itself 0."
   },
   "funnel_7d_human": {
@@ -779,19 +760,19 @@
         "step": 1,
         "event": "begin_checkout",
         "means": "opened the calculator (wizard_started)",
-        "events": 18,
-        "users": 17,
+        "events": 17,
+        "users": 16,
         "users_from_prev_pct": null,
         "events_from_prev_pct": null,
         "fired_on_days": 7,
         "by_date": {
-          "20261221": 2,
           "20261222": 2,
           "20261223": 7,
           "20261224": 1,
           "20261225": 3,
           "20261226": 2,
-          "20261227": 1
+          "20261227": 1,
+          "20261228": 1
         },
         "users_from_top_pct": 100.0
       },
@@ -801,34 +782,34 @@
         "means": "advanced past a wizard step",
         "events": 36,
         "users": 5,
-        "users_from_prev_pct": 29.4,
-        "events_from_prev_pct": 200.0,
+        "users_from_prev_pct": 31.2,
+        "events_from_prev_pct": 211.8,
         "fired_on_days": 3,
         "by_date": {
           "20261222": 10,
           "20261223": 21,
           "20261225": 5
         },
-        "users_from_top_pct": 29.4
+        "users_from_top_pct": 31.2
       },
       {
         "step": 3,
         "event": "view_item",
         "means": "reached a result screen (results_viewed)",
-        "events": 15,
-        "users": 13,
-        "users_from_prev_pct": 260.0,
-        "events_from_prev_pct": 41.7,
+        "events": 13,
+        "users": 11,
+        "users_from_prev_pct": 220.0,
+        "events_from_prev_pct": 36.1,
         "fired_on_days": 6,
         "by_date": {
-          "20261221": 3,
           "20261222": 2,
           "20261223": 7,
           "20261224": 1,
           "20261225": 1,
-          "20261227": 1
+          "20261227": 1,
+          "20261228": 1
         },
-        "users_from_top_pct": 76.5
+        "users_from_top_pct": 68.8
       },
       {
         "step": 4,
@@ -860,7 +841,7 @@
       "to": "generate_lead",
       "users_pct": 0.0
     },
-    "headline": "begin_checkout 17 users (18 ev) -> step_completed 5 users (36 ev) -> view_item 13 users (15 ev) -> generate_lead 0 users (0 ev) -> purchase 0 users (0 ev)",
+    "headline": "begin_checkout 16 users (17 ev) -> step_completed 5 users (36 ev) -> view_item 11 users (13 ev) -> generate_lead 0 users (0 ev) -> purchase 0 users (0 ev)",
     "note": "Users are DISTINCT per window (separate undated query); events are raw counts. A step with 0 is a genuine zero: the query succeeded and GA4 has no such event in the window. Percentages are of the step immediately above, null where that step is itself 0."
   }
 }
