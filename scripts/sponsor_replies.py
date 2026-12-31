@@ -270,6 +270,16 @@ def main():
                 r['sent'] = m[1]
     except Exception as e:  # noqa: BLE001
         print('markers unreadable, using the csv only:', str(e)[:100])
+    # Companies that wrote first, through the form on /sponsorships (31 Dec 2026: the owner ended the cold offers).
+    # sponsor_inbound makes each such message a row of the list, so the loop below answers it like any reply.
+    inbound = None
+    try:
+        import sponsor_inbound as inbound
+        for q in inbound.take_in(rows, fields, seen_ids(), DRY):
+            print('inquiry:', q['company'], '|', q['page'], '|', q['how'])
+            notify_owner(f"[PCE sponsor] Cerere noua de pe site: {q['company']} - {q['page']}", q['owner_lines'])
+    except Exception as e:  # noqa: BLE001
+        print('inquiries unreadable:', str(e)[:100])
     sent = [r for r in rows if r.get('sent') and r.get('email')]
     by_addr = {r['email'].lower(): r for r in sent}
     by_dom = {r['email'].split('@')[1].lower(): r for r in sent if r['email'].split('@')[1].lower() not in ('gmail.com', 'outlook.com', 'yahoo.com', 'hotmail.com', 'icloud.com')}
@@ -303,6 +313,9 @@ def main():
             # the subject on one line: a long one arrives folded, and a line break in it makes the mail service refuse the reply (422)
             frm = dec(m.get('From', '')); addr = email.utils.parseaddr(frm)[1].lower(); subj = ' '.join(dec(m.get('Subject', '')).split())
             text = body_of(m)
+            if inbound:
+                # a request from the site's form arrives from our own address; its sender is the company in Reply-To
+                addr = inbound.asker(mid, addr)
             row = by_addr.get(addr) or by_dom.get(addr.split('@')[-1])
             if not row and BOUNCE.search(frm + ' ' + subj):
                 hit = next((r for r in sent if r['email'].lower() in text.lower()), None)
@@ -335,6 +348,8 @@ def main():
             # standard prices, so it leaves the answer to the owner's session and only marks the thread
             row['status'] = 'held'; print('held:', row['name'], '- answered by hand (special terms)'); continue
         _subj, offer_body = original_offer(row['email'])
+        if inbound and it['mid'] in inbound.ACCEPTED and not offer_body:
+            offer_body = inbound.NO_OFFER
         ans = ask_model(row, it, thread_so_far(ck), offer_body)
         if not ans:
             row['status'] = 'held'; row['note'] = 'model gave no usable answer'

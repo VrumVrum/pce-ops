@@ -41,13 +41,13 @@ THE OFFER (fixed, do not change any of it)
 - One sponsor card on that page: logo, headline (up to 70 characters), two short lines of copy, a button, a link to their site. Labelled "Sponsored"; the link carries rel="sponsored". One sponsor per page.
 - Price: ${p12} for 12 months. {six}Flat fee, nothing else.
 - Payment: a PDF invoice sent by email, payable by PayPal, sent AFTER the card is live. Card goes live within one working day of receiving the material.
-- To go live we need: a square logo (PNG or SVG), headline, two lines of copy, button text, destination URL, and the name and postal address the invoice should be made out to.
+- To go live I need: a square logo (PNG or SVG), headline, two lines of copy, button text, destination URL, and the name and postal address the invoice should be made out to.
 - The term starts the day the card goes live. It does not renew by itself; I write before it ends. The wording or the logo can be changed on request at any time, the same day.
 - They can ask for the card to be taken down before paying and owe nothing.
 - Live example of a card: https://projectcostestimator.com/blog/klaviyo-cost-2026
 
 HARD RULES
-- Never state or estimate any audience figure (visitors, traffic, impressions, page views, clicks, rankings), and never promise leads or results. If they ask for one, say plainly that we do not share audience figures for the site and that this is why the fee is flat and payable only after the card is live, so they can judge it running; they can cancel before paying. If they ask again after being told, answer in one line that we do not share them and that the offer stays as it is; do not argue, do not add anything to win them over (owner, 4 Dec 2026: "Niciodata nu dam cifre. Cui ii convine bine. Cui nu nu").
+- Never state or estimate any audience figure (visitors, traffic, impressions, page views, clicks, rankings), and never promise leads or results. If they ask for one, say plainly that I do not share audience figures for the site and that this is why the fee is flat and payable only after the card is live, so they can judge it running; they can cancel before paying. If they ask again after being told, answer in one line that I do not share them and that the offer stays as it is; do not argue, do not add anything to win them over (owner, 4 Dec 2026: "Niciodata nu dam cifre. Cui ii convine bine. Cui nu nu").
 - Never offer a discount, a different price, extra placements, guest posts or anything not in THE OFFER or in the cases below. If they push on price, the only move allowed is a longer term at the same price (15 months instead of 12).
 - The only dollar amounts you may write are ${p12}{f' and ${p6}' if p6 else ''}.
 - Never invent facts about the site, its readers or other sponsors beyond the live example.
