@@ -1,47 +1,66 @@
 {
-  "generated_utc": "2026-12-31T04:36:30.835Z",
+  "generated_utc": "2026-12-31T06:07:18.853Z",
   "status": "red",
   "threshold_pct": 5,
   "viewport": "1280x800",
   "comparator": "pixelmatch@5 (pure JS; per-pixel threshold 0.1)",
   "alerts": [
     {
+      "page": "/",
+      "diff_pct": null,
+      "ts": "2026-12-31T06:07:18.853Z",
+      "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/\nCall log:\n\u001b[2m  - navigating to \"https"
+    },
+    {
+      "page": "/calculator",
+      "diff_pct": null,
+      "ts": "2026-12-31T06:07:18.853Z",
+      "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/calculator\nCall log:\n\u001b[2m  - navigating"
+    },
+    {
       "page": "/website-cost",
-      "diff_pct": 8.06,
-      "ts": "2026-12-31T04:36:30.835Z"
+      "diff_pct": null,
+      "ts": "2026-12-31T06:07:18.853Z",
+      "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/website-cost\nCall log:\n\u001b[2m  - navigati"
+    },
+    {
+      "page": "/pricing",
+      "diff_pct": null,
+      "ts": "2026-12-31T06:07:18.853Z",
+      "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/pricing\nCall log:\n\u001b[2m  - navigating to"
+    },
+    {
+      "page": "/website-costs-2026-report",
+      "diff_pct": null,
+      "ts": "2026-12-31T06:07:18.853Z",
+      "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/website-costs-2026-report\nCall log:\n\u001b[2"
     }
   ],
   "pages": [
     {
       "page": "/",
       "name": "home",
-      "seeded": false,
-      "diff_pct": 0.79
+      "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/\nCall log:\n\u001b[2m  - navigating to \"https"
     },
     {
       "page": "/calculator",
       "name": "calculator",
-      "seeded": false,
-      "diff_pct": 0.7
+      "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/calculator\nCall log:\n\u001b[2m  - navigating"
     },
     {
       "page": "/website-cost",
       "name": "website-cost",
-      "seeded": false,
-      "diff_pct": 8.06,
-      "alert": true
+      "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/website-cost\nCall log:\n\u001b[2m  - navigati"
     },
     {
       "page": "/pricing",
       "name": "pricing",
-      "seeded": false,
-      "diff_pct": 0
+      "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/pricing\nCall log:\n\u001b[2m  - navigating to"
     },
     {
       "page": "/website-costs-2026-report",
       "name": "website-costs-2026-report",
-      "seeded": false,
-      "diff_pct": 0
+      "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/website-costs-2026-report\nCall log:\n\u001b[2"
     }
   ],
   "note": "Pixel diff of money pages vs committed baseline. status=red -> a page changed >5% visually (or failed to shoot); baseline is kept until re-seeded via workflow_dispatch reseed=true. Supervisor: treat red as a finding — text gates cannot see rendering."

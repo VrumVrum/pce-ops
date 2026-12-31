@@ -1,83 +1,83 @@
 {
-  "generated_utc": "2026-12-31T04:36:30.473Z",
-  "passed": 15,
+  "generated_utc": "2026-12-31T06:07:18.125Z",
+  "passed": 0,
   "total": 15,
-  "all_green": true,
+  "all_green": false,
   "checks": [
     {
       "name": "load /",
-      "ok": true,
-      "detail": "HTTP 200, 10855 chars, 0 JS err"
+      "ok": false,
+      "detail": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/\nCall log"
     },
     {
       "name": "load /calculator",
-      "ok": true,
-      "detail": "HTTP 200, 2041 chars, 0 JS err"
+      "ok": false,
+      "detail": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/calculato"
     },
     {
       "name": "load /tools/rfp-generator",
-      "ok": true,
-      "detail": "HTTP 200, 9459 chars, 0 JS err"
+      "ok": false,
+      "detail": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/tools/rfp"
     },
     {
       "name": "load /tools/freelancer-quote-generator",
-      "ok": true,
-      "detail": "HTTP 200, 8698 chars, 0 JS err"
+      "ok": false,
+      "detail": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/tools/fre"
     },
     {
       "name": "load /cost/industry/dentist",
-      "ok": true,
-      "detail": "HTTP 200, 6000 chars, 0 JS err"
+      "ok": false,
+      "detail": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/cost/indu"
     },
     {
       "name": "load /cost/app-like/uber",
-      "ok": true,
-      "detail": "HTTP 200, 6240 chars, 0 JS err"
+      "ok": false,
+      "detail": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/cost/app-"
     },
     {
       "name": "load /cost/hire/india",
-      "ok": true,
-      "detail": "HTTP 200, 9923 chars, 0 JS err"
+      "ok": false,
+      "detail": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/cost/hire"
     },
     {
       "name": "uber calculator reacts to clicks",
-      "ok": true,
-      "detail": "$57,500–$131,000 -> $18,500–$42,500"
+      "ok": false,
+      "detail": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostestimator.com/cost/app-"
     },
     {
       "name": "mobile menu iPhone SE /",
-      "ok": true,
-      "detail": "drawer=true links=14"
+      "ok": false,
+      "detail": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostest"
     },
     {
       "name": "mobile menu iPhone SE /calculator",
-      "ok": true,
-      "detail": "drawer=true links=14"
+      "ok": false,
+      "detail": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostest"
     },
     {
       "name": "mobile menu iPhone SE /cost/industry/dentist",
-      "ok": true,
-      "detail": "drawer=true links=14"
+      "ok": false,
+      "detail": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostest"
     },
     {
       "name": "mobile menu iPhone 14 /",
-      "ok": true,
-      "detail": "drawer=true links=14"
+      "ok": false,
+      "detail": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostest"
     },
     {
       "name": "mobile menu iPhone 14 /calculator",
-      "ok": true,
-      "detail": "drawer=true links=14"
+      "ok": false,
+      "detail": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostest"
     },
     {
       "name": "mobile menu iPhone 14 /cost/industry/dentist",
-      "ok": true,
-      "detail": "drawer=true links=14"
+      "ok": false,
+      "detail": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://projectcostest"
     },
     {
       "name": "llms-coverage",
-      "ok": true,
-      "detail": "all 12 clusters cited"
+      "ok": false,
+      "detail": "TypeError: fetch failed"
     }
   ],
   "note": "Desktop functional smoke test (real browser). The cloud loop reads this to know functionality status without being able to reach production."
