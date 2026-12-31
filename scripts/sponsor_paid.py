@@ -136,10 +136,9 @@ def confirm_receipt(job):
     payload = {'from': 'Florin Florea (Project Cost Estimator) <hello@projectcostestimator.com>', 'to': [to], 'bcc': ['hello@projectcostestimator.com'], 'reply_to': 'hello@projectcostestimator.com',
                'subject': subj, 'text': with_signature(body)[0], 'html': with_signature(body)[1], 'headers': {'In-Reply-To': mid, 'References': ' '.join(((hit.get('References') or '') + ' ' + mid).split())},
                'tags': [{'name': 'campaign', 'value': 'sponsor-reply'}]}
-    req = urllib.request.Request('https://api.resend.com/emails', data=json.dumps(payload).encode(),
-                                 headers={'Authorization': 'Bearer ' + resend_key(), 'Content-Type': 'application/json', 'User-Agent': 'pce-outreach/1.0'}, method='POST')
+    import pce_mail  # Brevo when its key is present, Resend otherwise (see pce_mail.py)
     try:
-        res = json.loads(urllib.request.urlopen(req, timeout=30).read())
+        res = pce_mail.send(payload, user_agent='pce-outreach/1.0')
     except Exception as ex:  # noqa: BLE001
         return 'receipt not sent: ' + str(ex)[:120]
     with io.open(THREADS, 'a', encoding='utf-8') as f:

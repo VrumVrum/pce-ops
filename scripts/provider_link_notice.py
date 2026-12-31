@@ -13,8 +13,16 @@ import datetime, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib
 sys.stdout.reconfigure(encoding='utf-8')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE = os.path.join(ROOT, 'data', 'provider-link-notice.json')
+# This script sends when it is run with no arguments, so an argument it does not know stops it.
+# On 31 Dec 2026 it was started with "--help" to read its usage and it mailed 15 listings instead.
+_unknown = [a for a in sys.argv[1:] if a.startswith('-') and a not in ('--dry', '--max')]
+if _unknown:
+    sys.exit('unknown option ' + ' '.join(_unknown) + '. Usage: python provider_link_notice.py [--dry] [--max N]. Nothing was sent.')
 DRY = '--dry' in sys.argv
 MAX = int(sys.argv[sys.argv.index('--max') + 1]) if '--max' in sys.argv else 15
+# The notice describes a change ("until today the link was a normal link"). That is only true for listings
+# that existed before the rule; a listing approved from this day on reads the rule in its approval email.
+RULE_DATE = '2026-12-02'
 env = open('C:/Users/Flo/Downloads/scopebit/.env.vercel', encoding='utf-8').read()
 
 
@@ -80,6 +88,8 @@ def same_inbox_same_site(p):
 told = {same_inbox_same_site(p) for p in providers if p['id'] in state['sent']}
 todo = []
 for p in providers:
+    if (p.get('verified_at') or '') >= RULE_DATE:
+        continue
     if (p['id'] in state['sent'] or p['id'] in linking or '@' not in (p.get('contact_email') or '')
             or (p.get('contact_email') or '').strip().lower() in unsub or same_inbox_same_site(p) in told):
         continue
@@ -97,14 +107,13 @@ for p in todo[:MAX]:
         continue
     payload = {'from': SENDER, 'to': [p['contact_email'].strip()], 'reply_to': 'hello@projectcostestimator.com', 'subject': SUBJECT,
                'text': text, 'tags': [{'name': 'campaign', 'value': 'provider-link-rule'}]}
-    req = urllib.request.Request('https://api.resend.com/emails', data=json.dumps(payload).encode(), method='POST',
-                                 headers={'Authorization': 'Bearer ' + RESEND, 'Content-Type': 'application/json', 'User-Agent': 'pce-outreach/1.0'})
+    # A notice to agencies already listed on the site (they applied themselves): product mail, so it goes
+    # through the one mail helper (Brevo since 31 Dec 2026; see pce_mail.py).
+    import pce_mail
     try:
-        res = json.loads(urllib.request.urlopen(req, timeout=30).read())
-    except urllib.error.HTTPError as e:
-        print('send refused, stopping this run:', e.code, e.read().decode('utf-8', 'replace')[:160]); break
-    except Exception as e:  # network trouble: try again on the next run
-        print('send failed, stopping this run:', str(e)[:160]); break
+        res = pce_mail.send(payload, user_agent='pce-outreach/1.0')
+    except RuntimeError as e:  # refused or network trouble: try again on the next run
+        print('send failed, stopping this run:', str(e)[:200]); break
     state['sent'][p['id']] = {'name': p['name'], 'at': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'resend_id': res.get('id')}
     with io.open(STATE, 'w', encoding='utf-8') as f:
         json.dump(state, f, ensure_ascii=False, indent=1)

@@ -76,10 +76,10 @@ def resend(to, subject, body, headers=None, tag='sponsor-reply'):
         # the designed signature (pce_signature.py) on an HTML part; the thread record keeps the text as written
         import pce_signature
         payload['text'], payload['html'] = pce_signature.with_signature(body)
-    req = urllib.request.Request('https://api.resend.com/emails', data=json.dumps(payload).encode(),
-                                 headers={'Authorization': 'Bearer ' + key(), 'Content-Type': 'application/json', 'User-Agent': 'pce-outreach/1.0'}, method='POST')
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read())
+    # Answers to people who wrote first, and the note to the owner: through the one mail helper
+    # (Brevo since 31 Dec 2026, when Resend had kept the account suspended for three weeks).
+    import pce_mail
+    return pce_mail.send(payload, user_agent='pce-outreach/1.0')
 
 
 def dec(v):

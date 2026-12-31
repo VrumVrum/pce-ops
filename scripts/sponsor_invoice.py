@@ -116,13 +116,11 @@ text_part, html_part = with_signature(body)
 payload = {'from': SENDER, 'to': [to], 'bcc': ['hello@projectcostestimator.com'], 'reply_to': 'hello@projectcostestimator.com', 'subject': subj, 'text': text_part, 'html': html_part,
            'headers': {'In-Reply-To': mid, 'References': refs}, 'tags': [{'name': 'campaign', 'value': 'sponsor-invoice'}],
            'attachments': [{'filename': 'Invoice-' + number + '.pdf', 'content': base64.b64encode(data).decode()}]}
-req = urllib.request.Request('https://api.resend.com/emails', data=json.dumps(payload).encode(),
-                             headers={'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json', 'User-Agent': 'pce-outreach/1.0'}, method='POST')
+import pce_mail  # Brevo when its key is present, Resend otherwise (see pce_mail.py)
 try:
-    res = json.loads(urllib.request.urlopen(req, timeout=45).read())
-except Exception as ex:
-    detail = ex.read().decode('utf-8', 'replace')[:300] if hasattr(ex, 'read') else ''
-    sys.exit(f'SEND FAILED: {ex} {detail}')
+    res = pce_mail.send(payload, timeout=45, user_agent='pce-outreach/1.0')
+except RuntimeError as ex:
+    sys.exit(f'SEND FAILED: {ex}')
 with io.open(THREADS, 'a', encoding='utf-8') as f:
     f.write(json.dumps({'dir': 'out', 'company_key': job['company_key'], 'company': job['company'], 'page_slug': job['page_slug'],
                         'message_id': 'out-' + str(res.get('id')), 'subject': subj,
