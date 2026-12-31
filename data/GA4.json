@@ -1,27 +1,20 @@
 {
   "property": "532181981",
-  "generated_utc": "2026-12-30T16:35:37Z",
+  "generated_utc": "2026-12-31T04:35:37Z",
   "channels_7d": [
     {
       "channel": "Direct",
-      "sessions": "421",
+      "sessions": "422",
       "users": "371",
-      "engagementRate": "0.28028503562945367",
-      "avgDuration": "70.199974719714973"
+      "engagementRate": "0.28436018957345971",
+      "avgDuration": "77.722853945497633"
     },
     {
       "channel": "Organic Search",
       "sessions": "70",
       "users": "64",
       "engagementRate": "0.52857142857142858",
-      "avgDuration": "92.213947114285716"
-    },
-    {
-      "channel": "Unassigned",
-      "sessions": "5",
-      "users": "5",
-      "engagementRate": "0.2",
-      "avgDuration": "2.6960708"
+      "avgDuration": "92.2139471142857"
     },
     {
       "channel": "Referral",
@@ -36,15 +29,22 @@
       "users": "1",
       "engagementRate": "0",
       "avgDuration": "0"
+    },
+    {
+      "channel": "Unassigned",
+      "sessions": "1",
+      "users": "1",
+      "engagementRate": "1",
+      "avgDuration": "13.480354"
     }
   ],
   "channels_28d": [
     {
       "channel": "Direct",
-      "sessions": "4634",
+      "sessions": "4614",
       "users": "4133",
-      "engagementRate": "0.34937419076391885",
-      "avgDuration": "47.833649181053083"
+      "engagementRate": "0.35110533159947982",
+      "avgDuration": "48.744253427178151"
     },
     {
       "channel": "Organic Search",
@@ -62,10 +62,10 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": "50",
-      "users": "48",
-      "engagementRate": "0.1",
-      "avgDuration": "106.06687076"
+      "sessions": "46",
+      "users": "44",
+      "engagementRate": "0.10869565217391304",
+      "avgDuration": "115.29007691304348"
     },
     {
       "channel": "AI Assistant",
@@ -108,8 +108,8 @@
   "top_sources_28d": [
     {
       "source": "(direct)",
-      "sessions": "4634",
-      "engagementRate": "0.34937419076391885"
+      "sessions": "4614",
+      "engagementRate": "0.35110533159947982"
     },
     {
       "source": "google",
@@ -118,7 +118,7 @@
     },
     {
       "source": "(not set)",
-      "sessions": "43",
+      "sessions": "39",
       "engagementRate": "0"
     },
     {
@@ -262,8 +262,8 @@
   "top_landing_28d": [
     {
       "landing": "/",
-      "sessions": "839",
-      "engagementRate": "0.48152562574493446"
+      "sessions": "838",
+      "engagementRate": "0.4821002386634845"
     },
     {
       "landing": "/?subject=hafhcfdevcf",
@@ -277,8 +277,8 @@
     },
     {
       "landing": "(not set)",
-      "sessions": "196",
-      "engagementRate": "0.030612244897959183"
+      "sessions": "201",
+      "engagementRate": "0.029850746268656716"
     },
     {
       "landing": "/calculator",
