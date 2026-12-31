@@ -63,12 +63,19 @@ def _addrs(value):
     return [a for a in (_addr(v) for v in items) if a]
 
 
+# Brevo's free plan sends every <a href> through its click-tracking domain and that cannot be switched off
+# (seen 31 Dec 2026 on the first test). A link whose visible text is the address itself would then show one
+# address and open another, which mail programs flag as a scam. Such links go out as plain text instead;
+# the reader's mail program makes them clickable by itself.
+BARE_LINK = re.compile(r'<a\s+href="(https?://[^"]+)"[^>]*>\s*\1\s*</a>', re.I)
+
+
 def to_brevo(p):
     """Resend's /emails payload -> Brevo's /v3/smtp/email payload."""
     out = {'sender': _addr(p.get('from')) or {'email': 'hello@projectcostestimator.com', 'name': 'Project Cost Estimator'},
            'to': _addrs(p.get('to')), 'subject': p.get('subject') or ''}
     if p.get('html'):
-        out['htmlContent'] = p['html']
+        out['htmlContent'] = BARE_LINK.sub(r'\1', p['html'])
     if p.get('text'):
         out['textContent'] = p['text']
     for src, dst in (('cc', 'cc'), ('bcc', 'bcc')):
