@@ -1,63 +1,63 @@
 {
-  "generated_utc": "2027-01-01T16:35:12.686079Z",
+  "generated_utc": "2027-01-02T04:35:14.385584Z",
   "note": "REAL numbers pulled by the desktop for the blind cloud loop. See docs/OS/ledger/KPIS.md for interpretation.",
   "gsc": {
-    "generated": "2027-01-01",
+    "generated": "2027-01-02",
     "totals_28d": {
-      "clicks": 306,
-      "impressions": 192194,
-      "ctr": 0.159,
-      "position": 12.53
+      "clicks": 297,
+      "impressions": 194929,
+      "ctr": 0.152,
+      "position": 12.37
     },
     "totals_7d": {
-      "clicks": 59,
-      "impressions": 61696,
-      "ctr": 0.096,
-      "position": 12.19
+      "clicks": 52,
+      "impressions": 60560,
+      "ctr": 0.086,
+      "position": 12.21
     },
     "totals_90d": {
-      "clicks": 695,
-      "impressions": 302520,
-      "ctr": 0.23,
-      "position": 13.86
+      "clicks": 693,
+      "impressions": 308966,
+      "ctr": 0.224,
+      "position": 13.79
     },
     "totals_28d_prev": {
-      "clicks": 196,
-      "impressions": 66089,
-      "ctr": 0.297,
-      "position": 15.51
+      "clicks": 199,
+      "impressions": 69516,
+      "ctr": 0.286,
+      "position": 15.59
     },
     "totals_7d_prev": {
-      "clicks": 64,
-      "impressions": 54173,
-      "ctr": 0.118,
-      "position": 11.87
+      "clicks": 61,
+      "impressions": 56545,
+      "ctr": 0.108,
+      "position": 11.66
     },
     "windows": {
       "current_28d": [
-        "2026-12-03",
-        "2026-12-30"
+        "2026-12-04",
+        "2026-12-31"
       ],
       "previous_28d": [
-        "2026-11-05",
-        "2026-12-02"
+        "2026-11-06",
+        "2026-12-03"
       ],
       "current_7d": [
-        "2026-12-24",
-        "2026-12-30"
+        "2026-12-25",
+        "2026-12-31"
       ],
       "previous_7d": [
-        "2026-12-17",
-        "2026-12-23"
+        "2026-12-18",
+        "2026-12-24"
       ],
       "current_90d": [
-        "2026-10-02",
-        "2026-12-30"
+        "2026-10-03",
+        "2026-12-31"
       ]
     },
     "junk_28d": {
-      "impressions": 11563,
-      "queries": 332,
+      "impressions": 11904,
+      "queries": 337,
       "sample": [
         "\"redsentry.net\" -site:redsentry.net -site:onesecureasia.com -site:facebook.com -site:instagram.com -site:threads.com -site:threads.net -site:linkedin.com -site:x.com -site:twitter.com -site:tiktok.com -site:youtube.com -site:youtu.be -site:reddit.com -site:t.me -site:telegram.me -site:telegram.org -site:pinterest.com -site:vimeo.com",
         "\"support.redsentry.net\" -site:support.redsentry.net -site:onesecureasia.com -site:facebook.com -site:instagram.com -site:threads.com -site:threads.net -site:linkedin.com -site:x.com -site:twitter.com -site:tiktok.com -site:youtube.com -site:youtu.be -site:reddit.com -site:t.me -site:telegram.me -site:telegram.org -site:pinterest.com -site:vimeo.com",
@@ -65,9 +65,9 @@
       ]
     },
     "totals_28d_clean": {
-      "clicks": 306,
-      "impressions": 180631,
-      "ctr": 0.169
+      "clicks": 297,
+      "impressions": 183025,
+      "ctr": 0.162
     },
     "citation_floor_alerts": []
   },
@@ -96,20 +96,20 @@
       "sys:lastrun": 25
     },
     "affiliate_clicks": {
-      "total": 716,
-      "last7d": 62,
+      "total": 719,
+      "last7d": 64,
       "by_slug": {
-        "fiverr": 460,
-        "shopify": 182,
+        "fiverr": 461,
+        "shopify": 184,
         "wix": 68,
         "hostinger": 6
       },
-      "rows_before_bot_filter": 839,
-      "excluded_by_is_bot_flag": 123,
+      "rows_before_bot_filter": 845,
+      "excluded_by_is_bot_flag": 126,
       "residual_bot_ua_after_filter": 0,
-      "distinct_ip_hashes": 586,
-      "ip_hash_coverage_pct": 92.6,
-      "note": "user_ip_hash is NULL on 62 of 839 rows (93% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 123 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
+      "distinct_ip_hashes": 591,
+      "ip_hash_coverage_pct": 92.7,
+      "note": "user_ip_hash is NULL on 62 of 845 rows (93% coverage), so these clicks CANNOT be de-duplicated per visitor: \"total\" is click events, never unique people, and no unique-clicker number can honestly be derived until the /go route starts stamping the hash. is_bot excluded 126 row(s); 0 row(s) still carry a non-browser user_agent after that filter."
     },
     "scopebit_clicks": {
       "total": 29,
@@ -147,38 +147,38 @@
     },
     "/cost/hire/": {
       "pages_with_data": 9,
-      "impressions": 450,
+      "impressions": 448,
       "clicks": 2
     },
     "/cost/app-like/": {
       "pages_with_data": 21,
-      "impressions": 113,
+      "impressions": 107,
       "clicks": 1
     },
     "/cost/industry/": {
       "pages_with_data": 110,
-      "impressions": 3527,
+      "impressions": 3585,
       "clicks": 18
     },
     "/software-development-budget-2027": {
       "pages_with_data": 1,
-      "impressions": 113,
+      "impressions": 114,
       "clicks": 1
     },
     "/freelance-website-cost": {
       "pages_with_data": 1,
-      "impressions": 6297,
+      "impressions": 6190,
       "clicks": 18
     },
     "/restaurant-website-cost": {
       "pages_with_data": 1,
-      "impressions": 1818,
-      "clicks": 6
+      "impressions": 1790,
+      "clicks": 5
     },
     "/nonprofit-website-cost": {
       "pages_with_data": 1,
-      "impressions": 2915,
-      "clicks": 15
+      "impressions": 2907,
+      "clicks": 13
     }
   }
 }
